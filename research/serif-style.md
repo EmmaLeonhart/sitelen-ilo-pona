@@ -55,7 +55,7 @@ settings plus small skeleton tweaks, not 100 new drawings each.
 ## Serifs and terminals
 
 - **Bracketed serifs** where a vertical or near-vertical stroke ends on the baseline or the body
-  top line: total length 2.4 × the stroke width, 26 thick (= the hairline), with a 30-unit curved
+  top line: total length 1.9 × the stroke width, 26 thick (= the hairline), with a 30-unit curved
   bracket into the stem. Feet are symmetric on free stems, one-sided at corners.
 - Horizontal stroke ends (e bar, l and p feet) get a small **vertical beak** serif, 70 tall, like
   the arms of Times E and T.

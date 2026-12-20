@@ -1,0 +1,315 @@
+"""
+Skeleton + pen: turn stroke skeletons into glyph outlines in a chosen style.
+
+A skeleton is a list of items in font units (em 1000, baseline y=0, y up):
+
+    ('stroke', 'M x y L x y C x1 y1 x2 y2 x y ...', start_tag, end_tag)
+    ('dot', cx, cy)            filled round dot
+    ('ring', cx, cy)           small open ring
+    ('tilde', cx, cy)          the nasal tilde
+
+End tags: 'flat', 'round', 'serif' (both sides), 'serifL' / 'serifR' (one side, left/right as seen
+walking out of the stroke end), 'beak+' / 'beak-' (small perpendicular serif to the left/right
+of the end direction), 'ball' (ball terminal), 'join' (meets another stroke: plain end).
+
+A pen decides widths and how tags are drawn: see PENS. The result is merged with skia-pathops
+and written as an SVG (y flipped, 1000 x 1000 viewBox, top = y 800) with data-advance giving
+the proportional advance width. See research/serif-style.md.
+"""
+import math
+import re
+from pathlib import Path
+
+import pathops
+
+ASCENT = 800
+SIDE_BEARING = 60
+
+
+# ---------------------------------------------------------------- path parsing / sampling
+
+def parse(d):
+    toks = re.findall(r'[MLC]|-?\d+(?:\.\d+)?', d)
+    segs, cur, i = [], None, 0
+    while i < len(toks):
+        op = toks[i]; i += 1
+        if op == 'M':
+            cur = (float(toks[i]), float(toks[i + 1])); i += 2
+        elif op == 'L':
+            p = (float(toks[i]), float(toks[i + 1])); i += 2
+            segs.append(('L', cur, p)); cur = p
+        elif op == 'C':
+            a = [float(t) for t in toks[i:i + 6]]; i += 6
+            segs.append(('C', cur, (a[0], a[1]), (a[2], a[3]), (a[4], a[5]))); cur = (a[4], a[5])
+    return segs
+
+
+def sample(segs, step=3.0):
+    """Points along the path with unit tangents: [(x, y, tx, ty)]."""
+    out = []
+    for s in segs:
+        if s[0] == 'L':
+            (x0, y0), (x1, y1) = s[1], s[2]
+            n = max(2, int(math.hypot(x1 - x0, y1 - y0) / step))
+            tx, ty = x1 - x0, y1 - y0
+            L = math.hypot(tx, ty) or 1
+            for k in range(n + 1):
+                u = k / n
+                out.append((x0 + tx * u, y0 + ty * u, tx / L, ty / L))
+        else:
+            p0, p1, p2, p3 = s[1:]
+            approx = (math.dist(p0, p1) + math.dist(p1, p2) + math.dist(p2, p3))
+            n = max(4, int(approx / step))
+            for k in range(n + 1):
+                u = k / n; v = 1 - u
+                x = v**3*p0[0] + 3*v*v*u*p1[0] + 3*v*u*u*p2[0] + u**3*p3[0]
+                y = v**3*p0[1] + 3*v*v*u*p1[1] + 3*v*u*u*p2[1] + u**3*p3[1]
+                dx = 3*v*v*(p1[0]-p0[0]) + 6*v*u*(p2[0]-p1[0]) + 3*u*u*(p3[0]-p2[0])
+                dy = 3*v*v*(p1[1]-p0[1]) + 6*v*u*(p2[1]-p1[1]) + 3*u*u*(p3[1]-p2[1])
+                L = math.hypot(dx, dy)
+                if L < 1e-9:
+                    dx, dy = (p3[0]-p0[0]), (p3[1]-p0[1]); L = math.hypot(dx, dy) or 1
+                out.append((x, y, dx / L, dy / L))
+    # drop duplicates where segments meet
+    clean = [out[0]]
+    for p in out[1:]:
+        if math.hypot(p[0] - clean[-1][0], p[1] - clean[-1][1]) > 0.01:
+            clean.append(p)
+    return clean
+
+
+def circle(cx, cy, r, n=48):
+    return [(cx + r * math.cos(2 * math.pi * k / n), cy + r * math.sin(2 * math.pi * k / n)) for k in range(n)]
+
+
+# ---------------------------------------------------------------- pens
+
+class Pen:
+    """Constant-width pen with round ends (geometric monoline)."""
+    name = 'mono'
+
+    def __init__(self, width=80):
+        self.w = width
+
+    def width(self, tx, ty):
+        return self.w
+
+    def end(self, tag, x, y, dx, dy, w):
+        """Shapes added at a stroke end. (dx, dy) points out of the stroke."""
+        if tag in ('flat', 'join'):
+            return []
+        return [circle(x, y, w / 2)]
+
+    def dot(self, cx, cy):
+        return [circle(cx, cy, self.w * 0.75)]
+
+    def ring_path(self, cx, cy):
+        r = 48
+        k = 0.5523 * r
+        return (f'M {cx} {cy - r} C {cx + k} {cy - r} {cx + r} {cy - k} {cx + r} {cy} '
+                f'C {cx + r} {cy + k} {cx + k} {cy + r} {cx} {cy + r} '
+                f'C {cx - k} {cy + r} {cx - r} {cy + k} {cx - r} {cy} '
+                f'C {cx - r} {cy - k} {cx - k} {cy - r} {cx} {cy - r}')
+
+    def tilde_path(self, cx, cy):
+        return (f'M {cx - 130} {cy - 20} C {cx - 100} {cy + 45} {cx - 50} {cy + 40} {cx} {cy} '
+                f'C {cx + 50} {cy - 40} {cx + 100} {cy - 45} {cx + 130} {cy + 20}')
+
+    ring_scale = 0.55
+    tilde_scale = 0.6
+
+
+class SerifPen(Pen):
+    """Broad-nib pen with bracketed serifs and ball terminals (Times-like)."""
+    name = 'serif'
+
+    def __init__(self, W=88, t=26, angle=10):
+        self.W, self.t, self.a = W, t, math.radians(angle)
+        self.w = W + t
+
+    def width(self, tx, ty):
+        th = math.atan2(ty, tx)
+        return self.t + self.W * abs(math.sin(th - self.a))
+
+    def end(self, tag, x, y, dx, dy, w):
+        nx, ny = -dy, dx            # left normal of the outward direction
+        t = self.t
+        shapes = []
+        if tag.startswith('serif'):
+            L = 1.9 * w
+            sides = {'serif': (1, -1), 'serifL': (1,), 'serifR': (-1,)}[tag]
+            for s in sides:
+                # slab from the stem edge out to L/2 on this side
+                far = L / 2
+                p1 = (x + nx * s * far, y + ny * s * far)
+                p2 = (p1[0] - dx * t, p1[1] - dy * t)
+                p0 = (x - nx * s * w / 2, y - ny * s * w / 2)
+                p3 = (p0[0] - dx * t, p0[1] - dy * t)
+                shapes.append([p0, p1, p2, p3])
+                # bracket: curve from the stem side down to the slab
+                B = 30
+                e = (x + nx * s * w / 2, y + ny * s * w / 2)
+                A = (e[0] - dx * (t + B), e[1] - dy * (t + B))
+                C = (e[0] - dx * t + nx * s * B, e[1] - dy * t + ny * s * B)
+                K = (e[0] - dx * t, e[1] - dy * t)
+                curve = [((1-u)**2*A[0] + 2*(1-u)*u*K[0] + u*u*C[0],
+                          (1-u)**2*A[1] + 2*(1-u)*u*K[1] + u*u*C[1]) for u in [k / 10 for k in range(11)]]
+                inner = (x - nx * s * 0 - dx * (t + B), y - ny * s * 0 - dy * (t + B))
+                shapes.append([inner, *curve, (x, y)])
+            # square off the stem end
+            shapes.append([(x + nx * w / 2, y + ny * w / 2), (x - nx * w / 2, y - ny * w / 2),
+                           (x - nx * w / 2 - dx * t, y - ny * w / 2 - dy * t),
+                           (x + nx * w / 2 - dx * t, y + ny * w / 2 - dy * t)])
+        elif tag.startswith('beak'):
+            s = 1 if tag == 'beak+' else -1
+            h, th = 70, self.t + self.W * 0.55
+            q0 = (x - nx * s * w / 2, y - ny * s * w / 2)
+            q1 = (x + nx * s * h, y + ny * s * h)
+            shapes.append([q0, q1, (q1[0] - dx * th, q1[1] - dy * th), (q0[0] - dx * th, q0[1] - dy * th)])
+        elif tag == 'ball':
+            r = max(w, self.W * 0.95) * 0.55
+            cx, cy = x - dx * (r - w / 2) * 0.5, y - dy * (r - w / 2) * 0.5
+            shapes.append(circle(cx, cy, r))
+        return shapes
+
+    def dot(self, cx, cy):
+        return [circle(cx, cy, 60)]
+
+
+class SquarePen(Pen):
+    """Wide constant pen, flat ends, curves cut into straight facets (low-poly)."""
+    name = 'square'
+
+    def __init__(self, width=110, facet=60):
+        self.w, self.facet = width, facet
+
+    def end(self, tag, x, y, dx, dy, w):
+        return []
+
+    def dot(self, cx, cy):
+        return [circle(cx, cy, 62, n=9)]
+
+
+PENS = {'serif': SerifPen, 'mono': Pen, 'square': SquarePen}
+
+
+# ---------------------------------------------------------------- outline building
+
+def stroke_outline(d, pen, start_tag, end_tag, step=3.0):
+    pts = sample(parse(d), step if not isinstance(pen, SquarePen) else pen.facet)
+    left, right = [], []
+    for (x, y, tx, ty) in pts:
+        w = pen.width(tx, ty)
+        nx, ny = -ty, tx
+        left.append((x + nx * w / 2, y + ny * w / 2))
+        right.append((x - nx * w / 2, y - ny * w / 2))
+    polys = [left + right[::-1]]
+    # quads between consecutive samples keep tight curves filled after the union
+    for i in range(len(pts) - 1):
+        polys.append([left[i], left[i + 1], right[i + 1], right[i]])
+    x0, y0, tx0, ty0 = pts[0]
+    x1, y1, tx1, ty1 = pts[-1]
+    polys += pen.end(start_tag, x0, y0, -tx0, -ty0, pen.width(tx0, ty0))
+    polys += pen.end(end_tag, x1, y1, tx1, ty1, pen.width(tx1, ty1))
+    return polys
+
+
+def outline(skel, pen):
+    polys = []
+    for item in skel:
+        kind = item[0]
+        if kind == 'stroke':
+            polys += stroke_outline(item[1], pen, item[2], item[3])
+        elif kind == 'dot':
+            polys += pen.dot(item[1], item[2])
+        elif kind == 'ring':
+            polys += stroke_outline(pen.ring_path(item[1], item[2]), _Scaled(pen, pen.ring_scale), 'join', 'join')
+        elif kind == 'tilde':
+            polys += stroke_outline(pen.tilde_path(item[1], item[2]), _Scaled(pen, pen.tilde_scale), 'flat', 'flat')
+    path = pathops.Path()
+    for poly in polys:
+        if len(poly) < 3:
+            continue
+        # one winding direction for every polygon, so the union fills all of them
+        area = sum(poly[i][0] * poly[(i + 1) % len(poly)][1] - poly[(i + 1) % len(poly)][0] * poly[i][1]
+                   for i in range(len(poly)))
+        if area < 0:
+            poly = poly[::-1]
+        path.moveTo(*poly[0])
+        for p in poly[1:]:
+            path.lineTo(*p)
+        path.close()
+    path.fillType = pathops.FillType.WINDING
+    return pathops.simplify(path, fix_winding=True)
+
+
+class _Scaled(Pen):
+    """A pen at a fraction of another pen's width (for the small ring and tilde)."""
+    def __init__(self, base, k):
+        self.base, self.k = base, k
+        self.facet = getattr(base, 'facet', 3)
+
+    def width(self, tx, ty):
+        return self.base.width(tx, ty) * self.k
+
+    def end(self, *a):
+        return []
+
+
+def contours(path):
+    """Polygons of a pathops path, as lists of (x, y)."""
+    out, cur = [], []
+    for verb, pts in path.segments:
+        if verb == 'moveTo':
+            cur = [pts[0]]
+        elif verb in ('lineTo', 'qCurveTo', 'curveTo'):
+            cur.extend(pts)
+        elif verb in ('closePath', 'endPath'):
+            if len(cur) > 2:
+                out.append(cur)
+            cur = []
+    return out
+
+
+def simplify_poly(poly, tol=0.6):
+    """Douglas-Peucker on a closed polygon."""
+    if len(poly) < 8:
+        return poly
+
+    def dp(pts):
+        if len(pts) < 3:
+            return pts
+        (x0, y0), (x1, y1) = pts[0], pts[-1]
+        L = math.hypot(x1 - x0, y1 - y0) or 1e-9
+        best, idx = 0, 0
+        for i in range(1, len(pts) - 1):
+            x, y = pts[i]
+            dist = abs((x1 - x0) * (y0 - y) - (x0 - x) * (y1 - y0)) / L
+            if dist > best:
+                best, idx = dist, i
+        if best <= tol:
+            return [pts[0], pts[-1]]
+        return dp(pts[:idx + 1])[:-1] + dp(pts[idx:])
+
+    half = len(poly) // 2
+    return dp(poly[:half + 1])[:-1] + dp(poly[half:] + [poly[0]])[:-1]
+
+
+def to_svg(path, title=''):
+    polys = [simplify_poly(p) for p in contours(path)]
+    xs = [x for p in polys for x, _ in p] or [0]
+    shift = SIDE_BEARING - min(xs)
+    advance = round(max(xs) - min(xs) + 2 * SIDE_BEARING)
+    d = ' '.join('M ' + ' L '.join(f'{x + shift:.1f},{ASCENT - y:.1f}' for x, y in p) + ' Z' for p in polys)
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {max(1000, advance)} 1000" '
+            f'width="{max(1000, advance)}" height="1000" data-advance="{advance}">\n'
+            f'  <title>{title}</title>\n  <path d="{d}" fill="#000"/>\n</svg>\n')
+
+
+def render_style(skeletons, style, out_dir):
+    pen = PENS[style]()
+    out_dir = Path(out_dir)
+    out_dir.mkdir(parents=True, exist_ok=True)
+    for syl, skel in skeletons.items():
+        (out_dir / f'{syl}.svg').write_text(to_svg(outline(skel, pen), syl), encoding='utf-8')
+    return out_dir

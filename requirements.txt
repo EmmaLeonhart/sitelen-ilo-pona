@@ -1,2 +1,6 @@
 fonttools
 requests
+skia-pathops
+resvg-py
+pillow
+brotli
