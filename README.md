@@ -10,8 +10,11 @@ This repository also contains scripts that use
 (by KreativeKorp) to generate composite SVG images for Wikidata/Wikimedia Commons.
 That font is not part of this project.
 
-**In progress:** more styles of the syllable font: a typeset serif version, and versions
-drawn to match the Toki Pona fonts on Wikimedia Commons.
+**Styles:** the original hand-drawn font, and **Sitelen Kalama Pona Serif**, a typeset serif
+version (below). In progress: versions drawn to match the Toki Pona fonts on Wikimedia Commons
+(see `research/commons-fonts.md`).
+
+![Sitelen Kalama Pona Serif: all 100 syllables](styles/serif/specimen.png)
 
 ---
 
@@ -23,6 +26,8 @@ The font files are in the [`fonts/`](fonts/) directory:
 |------|--------|-------------|
 | [`sitelen-kalama-pona.otf`](fonts/sitelen-kalama-pona.otf) | OTF | Sitelen Kalama Pona — desktop use |
 | [`sitelen-kalama-pona.woff2`](fonts/sitelen-kalama-pona.woff2) | WOFF2 | Sitelen Kalama Pona — web use |
+| [`sitelen-kalama-pona-serif.otf`](fonts/sitelen-kalama-pona-serif.otf) | OTF | Sitelen Kalama Pona Serif — desktop use |
+| [`sitelen-kalama-pona-serif.woff2`](fonts/sitelen-kalama-pona-serif.woff2) | WOFF2 | Sitelen Kalama Pona Serif — web use |
 | (original repo) | - | [Sitelen Seli Kiwen](https://github.com/kreativekorp/sitelen-seli-kiwen) |
 
 ---
@@ -117,6 +122,16 @@ python scripts/build_font.py
 ```
 
 This outputs `fonts/sitelen-kalama-pona.otf` and `fonts/sitelen-kalama-pona.woff2`.
+
+The other styles are built from the stroke skeletons in `styles/skeletons.py` with a "pen" per
+style (`scripts/skeleton.py`; method in `research/serif-style.md`):
+
+```bash
+pip install -r requirements.txt
+python scripts/make_style.py serif "Sitelen Kalama Pona Serif" sitelen-kalama-pona-serif
+```
+
+This writes `styles/serif/glyphs/`, `styles/serif/specimen.png` and `fonts/sitelen-kalama-pona-serif.otf/.woff2`.
 
 To re-extract the Sitelen Seli Kiwen word glyphs into `sitelen_seli_kiwen_svgs/`, download
 the font from [kreativekorp/sitelen-seli-kiwen](https://github.com/kreativekorp/sitelen-seli-kiwen)

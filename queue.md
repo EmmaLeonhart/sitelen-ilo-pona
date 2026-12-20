@@ -20,8 +20,7 @@ See the `queue-driven-workflow` skill (`.claude/skills/queue-driven-workflow/SKI
 
 Goal (Emma, 2026-12-20): new versions of the 100-syllable Sitelen Kalama Pona font. (1) A typeset, serif version, "more like Times New Roman", less handwritten. (2) An extension for each Toki Pona font on Wikimedia Commons: our syllable glyphs drawn in that font's style, so they work alongside it.
 
-1. **Build and publish the serif font.** Run the pipeline, put `sitelen-kalama-pona-serif.otf/.woff2` in `fonts/`, add it to README's download table and the landing page (`index.html`).
-2. **Plan the per-font extensions.** From the survey, take every extendable font and add one queue item per font here: "Draw the 100 syllables in <font>'s style and build `<font>` extension", ordered by how widely used the font is.
+1. **Plan the per-font extensions.** From the survey, take every extendable font and add one queue item per font here: "Draw the 100 syllables in <font>'s style and build `<font>` extension", ordered by how widely used the font is.
 
 ---
 

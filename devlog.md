@@ -73,3 +73,9 @@ The consonant rows are built from 9 cores (the i forms, 400 high) plus the share
 off the current glyphs: a = arch on the left, e = top bar, i = dot, o = ring, u = cup on the left,
 -n = tilde. `styles/skeletons.py` now covers all 100; `fonts/sitelen-kalama-pona-serif.otf` has
 100 glyphs. Fixed k so its feet take flat serifs.
+
+## 2026-12-20 — Sitelen Kalama Pona Serif published
+
+`fonts/sitelen-kalama-pona-serif.otf` / `.woff2` (100 glyphs, PUA U+E100-E163) added to the README
+download table and build notes, and as a card with the specimen on the landing page. Checked by
+typing all 100 code points with the OTF (`styles/serif/otf-test.png`).
