@@ -21,3 +21,13 @@
 - **needs:** attention
 - **question:** May I add two steps to the weekly Wikidata workflow, 'python scripts/batch_generate_svgs.py --style serif' and the same with '--style sans', and have the bot commit output_serif/ and output_sans/ along with output/?
 - **default:** Leave the workflow as it is until you say yes
+
+## NE-3: January 1: Emma's big upload of the generated items
+- **kind:** action
+- **do:** Upload the items we made, signed into the right account
+- **blocks:** Getting the generated SVGs (and fonts) onto Commons
+- **where:** output/, output_serif/, output_sans/ (each SVG has a .wiki.txt description sidecar); she is signed into the wrong account until then
+- **raised:** 2026-12-20
+- **status:** hold until 2027-01-01
+- **needs:** body
+- **notes:** Emma via pc-manager, 2026-12-20: 'I am planning on doing a massive upload of the items we made. But on January 1, since I am currently signed into the wrong account to do this uploading.'
