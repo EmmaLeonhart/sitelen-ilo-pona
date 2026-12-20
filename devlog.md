@@ -99,3 +99,7 @@ Measured from `Nasin nanpa - akesi.svg`: monoline ~11% of glyph height, round ca
 ## 2026-12-20 — Extension: Sitelen Kalama Pona for sitelen seli kiwen
 
 Measured from the font's own glyphs in `sitelen_seli_kiwen_svgs/` (not the traced Commons SVGs): monoline ~10.5% of glyph height, round ends, slight irregularity. Added a smooth, repeatable wobble option to MonoPen; style `sitelen-seli-kiwen` (width 74, wobble 9, width jitter 14%); built the OTF/WOFF2; README and landing page, credited to Rebecca Bettencourt (KreativeKorp).
+
+## 2026-12-20 — Extension: Sitelen Kalama Pona for linja lipamanka
+
+From `Linja lipamanka - akesi.svg` on Commons: bold rounded strokes, round ends, soft irregularity. Style `linja-lipamanka` (MonoPen width 100, wobble 4); first try at width 84 looked too close to the seli kiwen version, so made heavier. Built the OTF/WOFF2; README and landing page, credited to lipamanka.

@@ -230,6 +230,10 @@ PENS = {
     # glyph height, round ends, slight wobble.
     'sitelen-seli-kiwen': lambda: MonoPen(width=74, caps='round', dot_k=0.7, ring_k=0.7, tilde_k=0.75,
                                           wobble=9, width_jitter=0.14),
+    # linja lipamanka: bold rounded strokes (~9-10% of glyph height), round ends, soft irregularity
+    # like cut paper (from `Linja lipamanka - akesi.svg`).
+    'linja-lipamanka': lambda: MonoPen(width=100, caps='round', dot_k=0.68, ring_k=0.55, tilde_k=0.62,
+                                       wobble=4, width_jitter=0.06),
 }
 
 
