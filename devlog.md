@@ -39,3 +39,9 @@ Committed the cleanvibe scaffold. Emma set the goal: a serif ("Times New Roman"-
 of Sitelen Kalama Pona and extensions matching each Toki Pona font on Wikimedia Commons; planned
 into `queue.md`. Filled CLAUDE.md's description and architecture, backfilled this devlog, and
 added the goal to README.
+
+## 2026-12-20 — Commons font survey
+
+Wrote `research/commons-fonts.md`: 9 sitelen pona fonts on Commons in 4 style groups (geometric
+monoline 4, hand-drawn 3 incl. ours, brush contrast 1, low-poly 1), none serif. Licences recorded
+(4 OFL, 1 PD, 3 unstated). Extensions will be style-matched drawings, not copied outlines.
