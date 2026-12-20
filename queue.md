@@ -16,6 +16,23 @@ See the `queue-driven-workflow` skill (`.claude/skills/queue-driven-workflow/SKI
 
 ---
 
+## Active — Sitelen Kalama Pona styles: fix series, then Wikidata versions
+
+Emma, 2026-12-20: everything made so far stays. The rows are featural series (p-t-k, j-w); the
+serif must follow the originals' structure. Wikidata SVGs will be made in serif, sans serif and
+handwritten (the current one), possibly later in every style.
+
+1. **j-w series.** Render `scripts/render_compare.py serif ... j w --all`; w is j plus a cup. Fix `styles/skeletons.py` so every vowel form keeps the series and matches the original's structure (as `ptk()` does). Rebuild all styles, send Emma the comparison.
+2. **Check the other rows (m, n, l, s) against the originals.** Same comparison; fix structural misses only (where the shape changed, not just the style). Rebuild, send the comparison.
+3. **Sans serif style.** Decision (made in the loop, 2026-12-20, Emma's question unanswered): a dedicated "Sitelen Kalama Pona Sans" style, monoline with flat ends at a text weight (Helvetica-like), separate from the linja pona extension so each can change on its own. Build, README, landing page.
+4. **Wikidata SVGs in serif and sans.** Make `generate_sitelen_kalama_pona.py` / `batch_generate_svgs.py` take a syllable style (default: the hand-drawn `uniform_syllables/`), produce square syllable SVGs for serif and sans, and generate the extra sets into their own folders (file names marked with the style). Hand-drawn output unchanged. Nothing is uploaded to Commons. Check repo size before committing thousands of files; if over ~200 MB, record NEEDS-DECISION for Emma instead.
+
+---
+
+## Always last` section below and the `autonomous-loop` skill (`.claude/skills/autonomous-loop/SKILL.md`)). Entering planning mode also disables the crons; their restart lives at the end of the queue.
+
+---
+
 ## Active — Sitelen Kalama Pona in more font styles
 
 Goal (Emma, 2026-12-20): new versions of the 100-syllable Sitelen Kalama Pona font. (1) A typeset, serif version, "more like Times New Roman", less handwritten. (2) An extension for each Toki Pona font on Wikimedia Commons: our syllable glyphs drawn in that font's style, so they work alongside it.
