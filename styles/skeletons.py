@@ -152,3 +152,74 @@ def consonant(c, v):
 for _c in CORES:
     for _v in 'aeiou':
         add(_c + _v, consonant(_c, _v))
+
+
+# ---------------------------------------------------------------- the p-t-k series (redrawn)
+#
+# Emma, 2026-12-20: p, t, k are one featural series built on a C-like frame.
+#   t  the bare frame: top bar crossing the stem, stem curving into a foot on the right
+#   p  the frame with a tick hanging from the bar (bar starts at the stem)
+#   k  a round c with a small chevron (>) on its back: "a C combined with a K", not an X
+# The vowel parts reuse the frame: in pa/ta the arch flows into the top bar; in pe/te there is one
+# bar with a curl at its left end; in ka the arch's falling leg is the chevron's upper arm; in ke
+# the bar's diagonal is that arm; in ku the cup's rising arm is the chevron's lower arm.
+
+def _stem(x, top):
+    return ('stroke', f'M {x} {top} L {x} 110 C {x} 30 {x + 50} 0 {x + 130} 0 L {x + 280} 0', 'join', 'beak+')
+
+
+def ptk(c, v):
+    tall = v in 'aeu'
+    H = 600 if tall else 400
+    mark = []
+    if v == 'i':
+        mark = [('dot', 150 if c != 'k' else 160, DOT_Y)]
+    elif v == 'o':
+        mark = [('ring', 150 if c != 'k' else 160, RING_Y)]
+
+    if c in 'pt':
+        tick = [('stroke', f'M 170 {H} L 170 {H - 130}', 'join', 'flat')] if c == 'p' else []
+        if v in 'io':
+            bar_start = -70 if c == 't' else 0
+            return [('stroke', f'M {bar_start} {H} L 300 {H}', 'flat' if c == 't' else 'join', 'flat'),
+                    _stem(0, H)] + tick + mark
+        if v == 'a':
+            # the arch rises on the left and flows into the top bar
+            start = 'M -320 0 L -220 0 L -220 430' if c == 't' else 'M -220 0 L -220 430'
+            return [('stroke', f'{start} C -220 560 -150 {H} -50 {H} L 300 {H}',
+                     'flat' if c == 't' else 'serif', 'flat'),
+                    _stem(0, H)] + tick
+        if v == 'e':
+            # one bar, hooking down past the stem at its left end; the stem drops from the bar
+            return [('stroke', f'M 300 {H} L -40 {H} C -100 {H} -120 {H - 50} -90 {H - 80}', 'flat', 'ball'),
+                    _stem(0, H)] + tick
+        if v == 'u':
+            # a cup on the left whose right arm is the stem
+            return [('stroke', f'M -220 {H} L -220 170 C -220 -40 0 -40 0 170', 'serif', 'join'),
+                    ('stroke', f'M 0 {H} L 300 {H}', 'join', 'flat'),
+                    _stem(0, H)] + tick
+
+    # k: round c (open to the right); the chevron's point touches its back low down (B),
+    # with a long upper arm and a short lower arm
+    s = H / 400
+    bx, by = 60, 140 * s
+    c_arc = ('stroke', f'M 400 {360 * s:.0f} C 260 {440 * s:.0f} 110 {360 * s:.0f} 110 {200 * s:.0f} '
+                       f'C 110 {50 * s:.0f} 250 {-30 * s:.0f} 400 {30 * s:.0f}', 'flat', 'flat')
+    upper = ('stroke', f'M -90 {370 * s:.0f} L {bx} {by:.0f}', 'ball', 'join')
+    lower = ('stroke', f'M {bx} {by:.0f} L -30 0', 'join', 'serif')
+    if v in 'io':
+        return [c_arc, upper, lower] + mark
+    if v == 'a':
+        arch = ('stroke', f'M -300 0 L -300 {H - 180} C -300 {H + 40} -120 {H + 20} -80 {H - 160} '
+                          f'L {bx} {by:.0f}', 'serif', 'join')
+        return [arch, c_arc, lower]
+    if v == 'e':
+        return [('stroke', f'M 380 {H} L -160 {H} L {bx} {by:.0f}', 'flat', 'join'), c_arc, lower]
+    if v == 'u':
+        cup = ('stroke', f'M -260 {H} L -260 160 C -260 -40 -60 -30 {bx} {by:.0f}', 'serif', 'join')
+        return [cup, c_arc, upper]
+
+
+for _c in 'ptk':
+    for _v in 'aeiou':
+        add(_c + _v, ptk(_c, _v))

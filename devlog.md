@@ -127,3 +127,12 @@ starts a ~10,000-label fetch, and this session pushed a dozen times in minutes. 
 now has a paths filter (only the pipeline's scripts, glyph folders and the workflow) and a
 concurrency group that cancels a superseded run. The weekly schedule is unchanged (Saturday
 17:00 BCDT).
+
+## 2026-12-20 — p-t-k redrawn as a featural series
+
+Emma: p, t, k are one series on a C-like frame (t bare frame, p frame + tick, k = round c with a
+chevron on its back, "a C combined with a K", not an X); j-w is a series too. Redrew `ptk()` in
+`styles/skeletons.py`: arch flows into the top bar in pa/ta, one curled bar in pe/te, the arch /
+bar / cup replace a chevron arm in ka/ke/ku. Rebuilt the serif font and all 8 extensions (they
+share the skeletons). Added `scripts/render_compare.py` (original vs style, side by side).
+Decision recorded in CLAUDE.md: Wikidata SVGs stay hand-drawn.
