@@ -174,3 +174,12 @@ of the deleted Jan Sinpo We file was restored or fetched. With it every label ge
 (2,994 of 2,994 locally, against 904 in this morning's CI run). Generated `output_serif/` (47 MB)
 and `output_sans/` (44 MB); `styles/wikidata-styles-sample.png` shows all three. The weekly
 workflow doesn't build the styled sets yet: that edit waits on Emma's yes (needs file).
+
+## 2026-12-20 — All three Wikidata sets regenerated from the current list
+
+The push with the cartouche fix didn't start the SVG workflow: it changed about 6,000 files, and
+GitHub checks path filters against only the first 300. So I ran the pipeline's own local steps
+(batch, QuickStatements, gallery) on the committed 9,989-label list: hand-drawn 9,989 of 9,989;
+serif and sans 9,988 each (one very long label goes past Windows' path limit with the longer file
+name). The serif and sans sets made earlier had used a stale 2,994-label list. Repo pack is now
+138 MB. Untracked `scripts/__pycache__`.
