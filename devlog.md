@@ -111,3 +111,7 @@ From `Linja suwi specimen.svg` and the glyph repertoire on Commons: soft rounded
 ## 2026-12-20 — Extension: Sitelen Kalama Pona for linja sike
 
 From `Linja sike specimen.svg` on Commons: rounded geometric monoline. Style `linja-sike` (MonoPen width 68, round ends and joins). The font's author and licence are not stated on Commons (only the specimen's maker, JnpoJuwan, CC0); the page says so rather than guessing.
+
+## 2026-12-20 — Extension: Sitelen Kalama Pona for linja luka
+
+From `Linja luka specimen.svg` on Commons: brush contrast. Added `BrushPen` (broad nib W 92, t 12, angle 35 degrees, round ends, wobble 6, width jitter 18%); first try was too even, so strengthened. Author and licence not stated on Commons; style-matched drawing.

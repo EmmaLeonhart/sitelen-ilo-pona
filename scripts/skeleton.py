@@ -199,6 +199,25 @@ class SquarePen(Pen):
         return [circle(cx, cy, 62, n=9)]
 
 
+class BrushPen(SerifPen):
+    """Slanted broad nib with soft round ends and no serifs (brush / calligraphic contrast)."""
+    name = 'brush'
+    caps = 'round'
+
+    wobble, width_jitter = 6, 0.18
+
+    def __init__(self, W=92, t=12, angle=35):
+        super().__init__(W, t, angle)
+
+    def end(self, tag, x, y, dx, dy, w):
+        if tag == 'join':
+            return []
+        return [circle(x, y, w / 2)]
+
+    ring_scale = 0.45
+    tilde_scale = 0.7
+
+
 class MonoPen(Pen):
     """Constant-width pen with a chosen end style, for matching geometric monoline fonts."""
 
@@ -238,6 +257,8 @@ PENS = {
     'linja-suwi': lambda: MonoPen(width=58, caps='round', dot_k=0.95, ring_k=0.8, tilde_k=0.85),
     # linja sike: rounded monoline, a little heavier than linja suwi.
     'linja-sike': lambda: MonoPen(width=68, caps='round', dot_k=0.85, ring_k=0.72, tilde_k=0.8),
+    # linja luka: brush strokes, thick and thin by direction (nib ~35 degrees), blunt round ends.
+    'linja-luka': BrushPen,
 }
 
 
