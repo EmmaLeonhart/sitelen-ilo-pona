@@ -136,3 +136,10 @@ chevron on its back, "a C combined with a K", not an X); j-w is a series too. Re
 bar / cup replace a chevron arm in ka/ke/ku. Rebuilt the serif font and all 8 extensions (they
 share the skeletons). Added `scripts/render_compare.py` (original vs style, side by side).
 Decision recorded in CLAUDE.md: Wikidata SVGs stay hand-drawn.
+
+## 2026-12-20 — j-w redrawn as a series
+
+`jw()` in `styles/skeletons.py`: ja/wa arch flows into the first cup's arm; je/we one curled bar
+with the cups below and the stem from the bar; ju/wu one big U whose right arm is the stem, with
+a short inner hook at the top (wu wider and flatter). All styles rebuilt; comparison in
+`styles/serif/compare-jw.png`.

@@ -223,3 +223,59 @@ def ptk(c, v):
 for _c in 'ptk':
     for _v in 'aeiou':
         add(_c + _v, ptk(_c, _v))
+
+
+# ---------------------------------------------------------------- the j-w series (redrawn)
+#
+# Emma, 2026-12-20: j and w are a featural series: w is j with one more cup.
+#   i/o  cup(s), the last arm running down into a foot on the left
+#   a    the arch flows down into the first cup's left arm
+#   e    one bar with a curl at its left end; the cups hang below it; the stem drops from the bar
+#   u    one big U whose right arm is the stem (no foot); w adds a small cup at its top
+
+def jw(c, v):
+    cups = 1 if c == 'j' else 2
+    cw = 170 if c == 'j' else 150
+    stem_x = cw * cups
+    mark = []
+    if v == 'i':
+        mark = [('dot', stem_x / 2, DOT_Y)]
+    elif v == 'o':
+        mark = [('ring', stem_x / 2, RING_Y)]
+
+    def cup_row(top, first_start=None):
+        """The cups between x = 0 and stem_x, arms up to `top`; returns strokes."""
+        out = []
+        for i in range(cups):
+            x0, x1 = i * cw, (i + 1) * cw
+            start = f'M {x0} {top} L {x0} 300' if (i > 0 or first_start is None) else first_start
+            tag = 'serif' if (i == 0 and first_start is None) else 'join'
+            out.append(('stroke', f'{start} C {x0} 180 {x1} 180 {x1} 300', tag, 'join'))
+        return out
+
+    def stem(top, start_tag):
+        return ('stroke', f'M {stem_x} {top} L {stem_x} 110 C {stem_x} 30 {stem_x - 50} 0 {stem_x - 120} 0 '
+                          f'L {stem_x - 260} 0', start_tag, 'beak-')
+
+    if v in 'io':
+        return cup_row(400) + [stem(400, 'serif')] + mark
+    if v == 'a':
+        arch = 'M -220 0 L -220 400 C -220 640 0 640 0 420 L 0 300'
+        return cup_row(420, first_start=arch) + [stem(420, 'serif')]
+    if v == 'e':
+        bar = ('stroke', f'M {stem_x + 120} 600 L -20 600 C -80 600 -100 550 -70 520', 'flat', 'ball')
+        return [bar] + cup_row(470) + [stem(600, 'join')]
+    if v == 'u':
+        w = 340 if c == 'j' else 400
+        deep = -60 if c == 'j' else 20
+        u = [('stroke', f'M 0 600 L 0 200 C 0 {deep} {w} {deep} {w} 200 L {w} 600', 'serif', 'serif')]
+        # both have a short inner arm hooking into the right arm at the top (as in the originals);
+        # w's U is wider and flatter
+        u.append(('stroke', f'M {w / 2 - 30} 600 L {w / 2 - 30} 500 C {w / 2 - 30} 390 {w - 10} 390 {w} 470',
+                  'serif', 'join'))
+        return u
+
+
+for _c in 'jw':
+    for _v in 'aeiou':
+        add(_c + _v, jw(_c, _v))
