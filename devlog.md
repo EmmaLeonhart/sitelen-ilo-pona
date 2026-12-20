@@ -79,3 +79,8 @@ off the current glyphs: a = arch on the left, e = top bar, i = dot, o = ring, u 
 `fonts/sitelen-kalama-pona-serif.otf` / `.woff2` (100 glyphs, PUA U+E100-E163) added to the README
 download table and build notes, and as a card with the specimen on the landing page. Checked by
 typing all 100 code points with the OTF (`styles/serif/otf-test.png`).
+
+## 2026-12-20 — Per-font extensions planned
+
+Queued 8 extensions from `research/commons-fonts.md`, in its suggested order: linja pona, nasin
+nanpa, sitelen seli kiwen, linja lipamanka, linja suwi, linja sike, linja luka, Nishiki-teki.
