@@ -31,3 +31,15 @@
 - **status:** hold until 2027-01-01
 - **needs:** body
 - **notes:** Emma via pc-manager, 2026-12-20: 'I am planning on doing a massive upload of the items we made. But on January 1, since I am currently signed into the wrong account to do this uploading.'
+
+## NE-4: Rename the existing Wikidata output files
+- **kind:** decision
+- **do:** Say which naming you want for the existing output/ files
+- **blocks:** Renaming output/ (permission given 2026-12-20)
+- **where:** output/ (hand-drawn set, files named 'sitelen ilo pona - <label>.svg')
+- **raised:** 2026-12-20
+- **status:** open
+- **needs:** attention
+- **question:** You gave me permission to rename the existing output files. Do you want the hand-drawn set to say its style in the name (for example 'sitelen ilo pona handwritten - jan sewi, amatelasu.svg', to match the serif and sans sets), or do you want names that spell out what the sentence says (for example 'sitelen ilo pona - jan sewi Amatelasu (deity Amaterasu).svg')?
+- **default:** Add 'handwritten' to the hand-drawn names, to match the serif and sans sets
+- **notes:** Emma, 2026-12-20: 'for the existing output, I give you the permission to rename all of it to ones that emphasize the serif, or to ones that make it clear what the sentence is, basically.'

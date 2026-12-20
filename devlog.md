@@ -183,3 +183,9 @@ GitHub checks path filters against only the first 300. So I ran the pipeline's o
 serif and sans 9,988 each (one very long label goes past Windows' path limit with the longer file
 name). The serif and sans sets made earlier had used a stale 2,994-label list. Repo pack is now
 138 MB. Untracked `scripts/__pycache__`.
+
+## 2026-12-20 — Weekly workflow builds all three Wikidata sets
+
+With Emma's yes (NE-2), `generate-svgs.yml` also runs `batch_generate_svgs.py --style serif` and
+`--style sans` and commits `output_serif/` and `output_sans/`. First run: success, 9,990 of 9,990
+labels in each set. Rename of the existing output asked as NE-4 (which naming she means).
