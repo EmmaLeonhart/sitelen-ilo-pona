@@ -45,3 +45,11 @@ added the goal to README.
 Wrote `research/commons-fonts.md`: 9 sitelen pona fonts on Commons in 4 style groups (geometric
 monoline 4, hand-drawn 3 incl. ours, brush contrast 1, low-poly 1), none serif. Licences recorded
 (4 OFL, 1 PD, 3 unstated). Extensions will be style-matched drawings, not copied outlines.
+
+## 2026-12-20 — Serif style spec
+
+Wrote `research/serif-style.md`: the glyphs are a featural abugida (consonant shape x vowel
+treatment: a full, e flat bar, i dot, o ring, u cup, -n tilde). Decided to build the serif face
+from stroke skeletons expanded with a broad-nib pen (W 88, t 26, nib 10 degrees), so the same
+skeletons serve every later style. Proportional widths. Added `scripts/render_glyph_sheet.py`
+and `research/current-glyph-sheet.png`.
