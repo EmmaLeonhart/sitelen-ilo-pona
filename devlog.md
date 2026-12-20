@@ -84,3 +84,10 @@ typing all 100 code points with the OTF (`styles/serif/otf-test.png`).
 
 Queued 8 extensions from `research/commons-fonts.md`, in its suggested order: linja pona, nasin
 nanpa, sitelen seli kiwen, linja lipamanka, linja suwi, linja sike, linja luka, Nishiki-teki.
+
+## 2026-12-20 — Extension: Sitelen Kalama Pona for linja pona
+
+Measured linja pona from its Commons SVGs (`Linja pona - ku.svg`, logo): monoline, flat ends,
+sharp corners, stroke ~7% of glyph height. Added `MonoPen` and the `linja-pona` style (width 60,
+flat caps); built `fonts/sitelen-kalama-pona-linja-pona.otf/.woff2`; README and landing page,
+credited to jan Same & David A. Roberts.

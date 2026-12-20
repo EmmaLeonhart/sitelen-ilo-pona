@@ -199,7 +199,30 @@ class SquarePen(Pen):
         return [circle(cx, cy, 62, n=9)]
 
 
-PENS = {'serif': SerifPen, 'mono': Pen, 'square': SquarePen}
+class MonoPen(Pen):
+    """Constant-width pen with a chosen end style, for matching geometric monoline fonts."""
+
+    def __init__(self, width=60, caps='round', dot_k=0.75, ring_k=0.55, tilde_k=0.6):
+        self.w, self.caps, self.dot_k = width, caps, dot_k
+        self.ring_scale, self.tilde_scale = ring_k, tilde_k
+
+    def end(self, tag, x, y, dx, dy, w):
+        if self.caps == 'flat' or tag in ('flat', 'join'):
+            return []
+        return [circle(x, y, w / 2)]
+
+    def dot(self, cx, cy):
+        return [circle(cx, cy, self.w * self.dot_k)]
+
+
+PENS = {
+    'serif': SerifPen,
+    'mono': Pen,
+    'square': SquarePen,
+    # Per-font extensions (research/commons-fonts.md): measured from each font's glyphs on Commons.
+    # linja pona: monoline, flat ends, sharp corners, stroke ~7% of glyph height, dot ~2x stroke.
+    'linja-pona': lambda: MonoPen(width=60, caps='flat', dot_k=1.0, ring_k=0.8, tilde_k=0.8),
+}
 
 
 # ---------------------------------------------------------------- outline building
