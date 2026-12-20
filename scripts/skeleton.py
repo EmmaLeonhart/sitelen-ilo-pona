@@ -202,8 +202,10 @@ class SquarePen(Pen):
 class MonoPen(Pen):
     """Constant-width pen with a chosen end style, for matching geometric monoline fonts."""
 
-    def __init__(self, width=60, caps='round', dot_k=0.75, ring_k=0.55, tilde_k=0.6):
+    def __init__(self, width=60, caps='round', dot_k=0.75, ring_k=0.55, tilde_k=0.6,
+                 wobble=0, width_jitter=0):
         self.w, self.caps, self.dot_k = width, caps, dot_k
+        self.wobble, self.width_jitter = wobble, width_jitter
         self.ring_scale, self.tilde_scale = ring_k, tilde_k
 
     def end(self, tag, x, y, dx, dy, w):
@@ -224,6 +226,10 @@ PENS = {
     'linja-pona': lambda: MonoPen(width=60, caps='flat', dot_k=1.0, ring_k=0.8, tilde_k=0.8),
     # nasin nanpa: heavier monoline (~11% of glyph height), round ends, round dots.
     'nasin-nanpa': lambda: MonoPen(width=80, caps='round', dot_k=0.8, ring_k=0.6, tilde_k=0.7),
+    # sitelen seli kiwen (the font, not the traced Commons SVGs): marker-like monoline ~10.5% of
+    # glyph height, round ends, slight wobble.
+    'sitelen-seli-kiwen': lambda: MonoPen(width=74, caps='round', dot_k=0.7, ring_k=0.7, tilde_k=0.75,
+                                          wobble=9, width_jitter=0.14),
 }
 
 
@@ -238,6 +244,13 @@ def stroke_outline(d, pen, start_tag, end_tag, step=3.0):
         for (x, y, tx, ty) in pts:
             w = pen.width(tx, ty)
             nx, ny = -ty, tx
+            wob = getattr(pen, 'wobble', 0)
+            if wob:
+                # smooth, repeatable hand-drawn irregularity: offset across the stroke + width jitter
+                n1 = math.sin(x / 150 + 1.3) * math.cos(y / 130 + 0.7) + 0.5 * math.sin((x + y) / 90 + 2.1)
+                n2 = math.sin(x / 110 + 0.4) * math.sin(y / 170 + 1.9)
+                x, y = x + nx * wob * n1, y + ny * wob * n1
+                w = w * (1 + pen.width_jitter * n2)
             left.append((x + nx * w / 2, y + ny * w / 2))
             right.append((x - nx * w / 2, y - ny * w / 2))
         # quads between consecutive samples keep tight curves filled after the union
