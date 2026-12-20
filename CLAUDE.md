@@ -1,19 +1,5 @@
 # sitelen-ilo-pona (Sitelen Kalama Pona)
 
-## Skills
-
-Workflow behaviors live as skills in `.claude/skills/` (auto-discovered by Claude Code):
-`emergency-stop`, `cron-is-local`, `autonomous-loop`, `queue-driven-workflow`,
-`research-practice`, `writing-style`, `cleanvibe-update-check`, `browser-persistence`, `needs-user`, `session-procedures`. They are vendored into this repo and kept
-current by the `cleanvibe-update-check` skill.
-
-**Web pages:** when a fetch fails or a task needs a website, follow `browser-persistence`: open
-it in Claude in Chrome before giving up, try different approaches before stopping, and hand a
-step to the user by leaving its tab open (say which window) instead of closing it.
-
-- **Last cleanvibe update check:** `never`
-- **Updates source:** <https://cleanvibe.emmaleonhart.com/updates.md>
-
 ## Project Description
 Emma Leonhart's **Sitelen Kalama Pona**: a phonetic syllable font for Toki Pona. Each of the
 100 syllables (consonants '', m, n, p, t, k, w, j, l, s × vowels a, an, e, en, i, in, o, on,
@@ -41,21 +27,24 @@ style. See `queue.md`.
 - `index.html`, `gallery.html`, `404.html` — the GitHub Pages site.
 - New font styles go under `styles/<style>/glyphs/` (100 SVGs named like `uniform_syllables/`).
 
-## Long command series run in strict order
-When the user gives a long series of commands, treat it as a long series of commands to be
-executed in relatively STRICT ORDER, one after another, EVEN IF the order seems not to make
-sense or seems inefficient. The sequencing is intentional — the user organizes the steps so
-states change in the order they want. Do not reorder, merge, or skip steps.
+## Repository name
+Create the GitHub repository as *Publishing* says, named `sitelen-ilo-pona`:
+the folder name, which the user chose. Keep it; do not replace it with a
+longer descriptive name.
 
-## Not-done taxonomy (never "deliberately deferred")
-When work is NOT done, tag it with exactly ONE of: **NEEDS-DECISION** (name the decision +
-who decides), **BLOCKED-ON-USER-ACTION** (a real-world action only the user can take — name
-it), **BLOCKED-ON-EXTERNAL** (CI / a remote / a third party / another session's unpushed
-commit — name it + the unblock signal), **NEEDS-INVESTIGATION** (not understood yet — a
-to-do for the next tick, never a resting place), **UNSAFE-TO-GUESS** (could cause damage —
-name the risk + what makes it safe), or **OUT-OF-SCOPE** (another repo's job — name it).
-LOAD-BEARING DEFAULT: if it fits none of these with a specifically-named blocker, it is NOT
-deferred — DO IT NOW. Bare "deliberately not done" / "blocked on <person>" is banned.
+## This project's own rules
+_Rules, conventions and constraints for this project only go here, not in
+`.claude/cleanvibe/RULES.md`: cleanvibe replaces that file whole when it updates._
+
+## The rules cleanvibe ships
+How every cleanvibe project works, from chat mode to the work loop. Kept in
+their own file so updates never overwrite this one:
+
+@.claude/cleanvibe/RULES.md
+
+## Skills
+- **Last cleanvibe update check:** `2026-12-20`
+- **Updates source:** <https://cleanvibe.emmaleonhart.com/updates.md>
 
 # currentDate
 Today's date is 2026-12-20.
