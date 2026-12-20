@@ -66,3 +66,10 @@ Tested: four sample glyphs in all three pens; a test OTF renders correctly with 
 Skeletons for xa/xe/xi/xo/xu (+ -n forms) in `styles/skeletons.py`, rendered with the serif pen.
 Added bevel joins, horizontal serifs on slanted stems, lighter ring; set weight to Times regular
 (stem ~85, hairline ~33). Partial font: `fonts/sitelen-kalama-pona-serif.otf` (10 glyphs).
+
+## 2026-12-20 — All 100 serif glyphs
+
+The consonant rows are built from 9 cores (the i forms, 400 high) plus the shared vowel parts read
+off the current glyphs: a = arch on the left, e = top bar, i = dot, o = ring, u = cup on the left,
+-n = tilde. `styles/skeletons.py` now covers all 100; `fonts/sitelen-kalama-pona-serif.otf` has
+100 glyphs. Fixed k so its feet take flat serifs.
