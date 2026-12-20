@@ -104,7 +104,7 @@ class Pen:
         return [circle(cx, cy, self.w * 0.75)]
 
     def ring_path(self, cx, cy):
-        r = 48
+        r = 60
         k = 0.5523 * r
         return (f'M {cx} {cy - r} C {cx + k} {cy - r} {cx + r} {cy - k} {cx + r} {cy} '
                 f'C {cx + r} {cy + k} {cx + k} {cy + r} {cx} {cy + r} '
@@ -115,7 +115,7 @@ class Pen:
         return (f'M {cx - 130} {cy - 20} C {cx - 100} {cy + 45} {cx - 50} {cy + 40} {cx} {cy} '
                 f'C {cx + 50} {cy - 40} {cx + 100} {cy - 45} {cx + 130} {cy + 20}')
 
-    ring_scale = 0.55
+    ring_scale = 0.34
     tilde_scale = 0.6
 
 
@@ -123,7 +123,7 @@ class SerifPen(Pen):
     """Broad-nib pen with bracketed serifs and ball terminals (Times-like)."""
     name = 'serif'
 
-    def __init__(self, W=88, t=26, angle=10):
+    def __init__(self, W=64, t=22, angle=10):
         self.W, self.t, self.a = W, t, math.radians(angle)
         self.w = W + t
 
@@ -135,6 +135,15 @@ class SerifPen(Pen):
         nx, ny = -dy, dx            # left normal of the outward direction
         t = self.t
         shapes = []
+        if tag.startswith('serif') and abs(dy) > abs(dx):
+            # a mostly vertical stem: the serif lies flat (horizontal), as on a Times A.
+            # Move the serif out to the stem's outermost corner, so the slab covers the slant cut.
+            sgn = 1 if dy > 0 else -1
+            dip = abs(ny) * w / 2  # ny equals the stem's original dx
+            y = y + sgn * dip
+            w = w / abs(dy)          # horizontal width of a slanted stem
+            dx, dy = 0.0, float(sgn)
+            nx, ny = -dy, dx
         if tag.startswith('serif'):
             L = 1.9 * w
             sides = {'serif': (1, -1), 'serifL': (1,), 'serifR': (-1,)}[tag]
@@ -196,19 +205,29 @@ PENS = {'serif': SerifPen, 'mono': Pen, 'square': SquarePen}
 # ---------------------------------------------------------------- outline building
 
 def stroke_outline(d, pen, start_tag, end_tag, step=3.0):
-    pts = sample(parse(d), step if not isinstance(pen, SquarePen) else pen.facet)
-    left, right = [], []
-    for (x, y, tx, ty) in pts:
-        w = pen.width(tx, ty)
-        nx, ny = -ty, tx
-        left.append((x + nx * w / 2, y + ny * w / 2))
-        right.append((x - nx * w / 2, y - ny * w / 2))
-    polys = [left + right[::-1]]
-    # quads between consecutive samples keep tight curves filled after the union
-    for i in range(len(pts) - 1):
-        polys.append([left[i], left[i + 1], right[i + 1], right[i]])
-    x0, y0, tx0, ty0 = pts[0]
-    x1, y1, tx1, ty1 = pts[-1]
+    step = step if not isinstance(pen, SquarePen) else pen.facet
+    polys, prev, first, last = [], None, None, None
+    for seg in parse(d):
+        pts = sample([seg], step)
+        left, right = [], []
+        for (x, y, tx, ty) in pts:
+            w = pen.width(tx, ty)
+            nx, ny = -ty, tx
+            left.append((x + nx * w / 2, y + ny * w / 2))
+            right.append((x - nx * w / 2, y - ny * w / 2))
+        # quads between consecutive samples keep tight curves filled after the union
+        for i in range(len(pts) - 1):
+            polys.append([left[i], left[i + 1], right[i + 1], right[i]])
+        if prev:
+            # bevel join where two segments meet at an angle
+            P = (pts[0][0], pts[0][1])
+            polys.append([P, prev[0], left[0]])
+            polys.append([P, prev[1], right[0]])
+        prev = (left[-1], right[-1])
+        first = first or pts[0]
+        last = pts[-1]
+    x0, y0, tx0, ty0 = first
+    x1, y1, tx1, ty1 = last
     polys += pen.end(start_tag, x0, y0, -tx0, -ty0, pen.width(tx0, ty0))
     polys += pen.end(end_tag, x1, y1, tx1, ty1, pen.width(tx1, ty1))
     return polys

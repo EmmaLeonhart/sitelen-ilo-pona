@@ -20,10 +20,9 @@ See the `queue-driven-workflow` skill (`.claude/skills/queue-driven-workflow/SKI
 
 Goal (Emma, 2026-12-20): new versions of the 100-syllable Sitelen Kalama Pona font. (1) A typeset, serif version, "more like Times New Roman", less handwritten. (2) An extension for each Toki Pona font on Wikimedia Commons: our syllable glyphs drawn in that font's style, so they work alongside it.
 
-1. **Draw the serif glyphs, vowels first.** Write skeletons for the 10 vowel-only syllables (a, an, e, en, i, in, o, on, u, un) in `styles/skeletons.py`, and render them with `python scripts/make_style.py serif "Sitelen Kalama Pona Serif" sitelen-kalama-pona-serif`. Render a specimen and check it against the spec.
-2. **Draw the remaining 90 serif glyphs.** One consonant row at a time (m, n, p, t, k, w, j, l, s); render the specimen after each row.
-3. **Build and publish the serif font.** Run the pipeline, put `sitelen-kalama-pona-serif.otf/.woff2` in `fonts/`, add it to README's download table and the landing page (`index.html`).
-4. **Plan the per-font extensions.** From the survey, take every extendable font and add one queue item per font here: "Draw the 100 syllables in <font>'s style and build `<font>` extension", ordered by how widely used the font is.
+1. **Draw the remaining 90 serif glyphs.** One consonant row at a time (m, n, p, t, k, w, j, l, s) in `styles/skeletons.py`, with `add()` making each -n form; run `make_style.py serif ...` and check `styles/serif/specimen.png` after each row.
+2. **Build and publish the serif font.** Run the pipeline, put `sitelen-kalama-pona-serif.otf/.woff2` in `fonts/`, add it to README's download table and the landing page (`index.html`).
+3. **Plan the per-font extensions.** From the survey, take every extendable font and add one queue item per font here: "Draw the 100 syllables in <font>'s style and build `<font>` extension", ordered by how widely used the font is.
 
 ---
 

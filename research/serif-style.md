@@ -30,8 +30,8 @@ built **from stroke skeletons**, not drawn outline by outline.
    with each stroke end tagged `serif`, `ball`, `taper` or `join`. Shared parts (the dot, ring,
    tilde, the u cup, the e bar) are defined once and reused.
 2. A **pen** turns the skeleton into outlines. The serif pen is a broad nib: width at stroke
-   direction θ is `t + W·|sin(θ − α)|`, with `W = 88`, `t = 26`, nib angle `α = 10°`. Verticals
-   come out thick (~114), horizontals thin (~41), strokes running down-right thicker than up-right,
+   direction θ is `t + W·|sin(θ − α)|`, with `W = 64`, `t = 22`, nib angle `α = 10°`. Verticals
+   come out thick (~85, Times regular weight), horizontals thin (~33), strokes running down-right thicker than up-right,
    as in Times.
 3. Overlapping stroke outlines are merged (union), giving clean font contours.
 
@@ -55,7 +55,7 @@ settings plus small skeleton tweaks, not 100 new drawings each.
 ## Serifs and terminals
 
 - **Bracketed serifs** where a vertical or near-vertical stroke ends on the baseline or the body
-  top line: total length 1.9 × the stroke width, 26 thick (= the hairline), with a 30-unit curved
+  top line: total length 1.9 × the stroke width, 22 thick (= the hairline), with a 30-unit curved
   bracket into the stem. Feet are symmetric on free stems, one-sided at corners.
 - Horizontal stroke ends (e bar, l and p feet) get a small **vertical beak** serif, 70 tall, like
   the arms of Times E and T.
