@@ -13,6 +13,7 @@ import json
 import sys
 from pathlib import Path
 
+import generate_sitelen_kalama_pona as gen
 from generate_sitelen_kalama_pona import generate
 
 SCRIPT_DIR = Path(__file__).parent
@@ -20,6 +21,9 @@ ROOT_DIR = SCRIPT_DIR.parent
 
 
 def main():
+    # --style serif|sans: syllables in that style, output to output_<style>/ (default: hand-drawn)
+    style = sys.argv[sys.argv.index('--style') + 1] if '--style' in sys.argv else None
+    gen.set_style(style)
     csv_file = ROOT_DIR / 'data' / 'wikidata_tok_labels.csv'
     if not csv_file.exists():
         print(f'Missing {csv_file} - run fetch_wikidata_sparql.py first',
@@ -54,7 +58,7 @@ def main():
             failed.append((label, str(exc)))
         print()
 
-    index_path = ROOT_DIR / 'data' / 'output_index.json'
+    index_path = ROOT_DIR / 'data' / (f'output_index_{style}.json' if style else 'output_index.json')
     with open(index_path, 'w', encoding='utf-8') as f:
         json.dump(index, f, ensure_ascii=False, indent=None)
     print(f'Wrote {index_path} ({len(index)} entries)')

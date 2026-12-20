@@ -26,6 +26,21 @@ if sys.stdout and hasattr(sys.stdout, 'buffer'):
 SCRIPT_DIR = Path(__file__).parent
 ROOT_DIR = SCRIPT_DIR.parent
 SYLLABLES_DIR = ROOT_DIR / 'uniform_syllables'
+OUTPUT_DIR = ROOT_DIR / 'output'
+STYLE = None   # None = the original hand-drawn syllables; else a style from styles/ (serif, sans)
+REPO_URL = 'https://github.com/EmmaLeonhart/sitelen-ilo-pona'
+
+
+def set_style(style):
+    """Use a style's syllables (styles/<style>/square/) and write to output_<style>/."""
+    global SYLLABLES_DIR, OUTPUT_DIR, STYLE
+    STYLE = style or None
+    if STYLE:
+        SYLLABLES_DIR = ROOT_DIR / 'styles' / STYLE / 'square'
+        OUTPUT_DIR = ROOT_DIR / f'output_{STYLE}'
+    else:
+        SYLLABLES_DIR = ROOT_DIR / 'uniform_syllables'
+        OUTPUT_DIR = ROOT_DIR / 'output'
 WORD_SVGS_DIR = ROOT_DIR / 'sitelen_seli_kiwen_svgs'
 
 # Special Commons filenames that don't follow the standard pattern
@@ -430,7 +445,10 @@ def generate(text):
                 'viewbox': vb,
                 'scale': scale,
             })
-            sources.append(f'{syl}: {syllable_commons_url(syl)}')
+            if STYLE:
+                sources.append(f'{syl}: Sitelen Kalama Pona {STYLE.title()} ({REPO_URL})')
+            else:
+                sources.append(f'{syl}: {syllable_commons_url(syl)}')
             print(f'  Loaded syllable: {syl}')
         else:
             print(f'  Warning: could not load syllable "{syl}"')
@@ -551,7 +569,8 @@ def generate(text):
         )
 
     description_lines = [
-        f'Representation of "{text}" in sitelen ilo pona.',
+        f'Representation of "{text}" in sitelen ilo pona'
+        + (f' (syllables in the Sitelen Kalama Pona {STYLE.title()} style).' if STYLE else '.'),
         'Sources: ' + '; '.join(sources) if sources else 'Sources: (none)',
     ]
 
@@ -674,7 +693,7 @@ def generate(text):
     svg_parts.append('</svg>')
     svg_content = '\n'.join(svg_parts) + '\n'
 
-    output_dir = ROOT_DIR / 'output'
+    output_dir = OUTPUT_DIR
     output_dir.mkdir(exist_ok=True)
     if word_tokens and sound_name:
         filename_text = f'{" ".join(word_tokens)}, {sound_name.lower()}'
@@ -682,7 +701,8 @@ def generate(text):
         filename_text = f', {sound_name.lower()}'
     else:
         filename_text = text
-    output_name = f'sitelen ilo pona - {safe_filename(filename_text)}.svg'
+    prefix = f'sitelen ilo pona {STYLE}' if STYLE else 'sitelen ilo pona'
+    output_name = f'{prefix} - {safe_filename(filename_text)}.svg'
     output_path = output_dir / output_name
     with open(str(output_path), 'w', encoding='utf-8') as f:
         f.write(svg_content)
@@ -703,5 +723,9 @@ if __name__ == '__main__':
         print('Usage: python generate_sitelen_kalama_pona.py "jan sewi Amatelasu"')
         sys.exit(1)
 
-    text = sys.argv[1]
-    generate(text)
+    args = sys.argv[1:]
+    if '--style' in args:
+        i = args.index('--style')
+        set_style(args[i + 1])
+        del args[i:i + 2]
+    generate(args[0])

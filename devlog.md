@@ -157,3 +157,11 @@ Emma asked for serif, sans serif and handwritten. Her question on whether the li
 could be the sans went unanswered, so I made the call: a dedicated sans, kept separate so each can
 change on its own. `SansPen` (slight contrast W 26 / t 62, flat ends, no serifs); built
 `fonts/sitelen-kalama-pona-sans.otf/.woff2`; README and landing page.
+
+## 2026-12-20 — Style option for the Wikidata SVG generator; cartouche bug found
+
+Added `make_square_syllables.py` and a `--style` option to the generator and batch script
+(default output verified byte-identical). Found that `Jan_Sinpo_We_(Jimbo_Wales_in_Sitelen_Pona).svg`,
+the cartouche template, was deleted from the repo on 2026-02-20/21; since then every label with a
+name fails (this morning: 904 succeeded, 2,090 failed). Not restored, since Emma deleted it
+herself; recorded as NE-1.

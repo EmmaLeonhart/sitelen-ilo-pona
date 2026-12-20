@@ -22,7 +22,7 @@ Emma, 2026-12-20: everything made so far stays. The rows are featural series (p-
 serif must follow the originals' structure. Wikidata SVGs will be made in serif, sans serif and
 handwritten (the current one), possibly later in every style.
 
-1. **Wikidata SVGs in serif and sans.** Make `generate_sitelen_kalama_pona.py` / `batch_generate_svgs.py` take a syllable style (default: the hand-drawn `uniform_syllables/`), produce square syllable SVGs for serif and sans, and generate the extra sets into their own folders (file names marked with the style). Hand-drawn output unchanged. Nothing is uploaded to Commons. Check repo size before committing thousands of files; if over ~200 MB, record NEEDS-DECISION for Emma instead.
+1. **Wikidata SVGs in serif and sans.** Done so far: `scripts/make_square_syllables.py` (styles/<style>/square/), `set_style()` / `--style` in `generate_sitelen_kalama_pona.py` and `batch_generate_svgs.py` (output_<style>/, file names "sitelen ilo pona <style> - ...", own index file); default hand-drawn output verified unchanged. Remaining: the cartouche template is missing (NE-1), so every name fails and the styled sets would have no syllables. Once NE-1 is settled (or, unanswered, take its default: draw our own cartouche brackets): fix the cartouche, run the batch for serif and sans, check repo size (limit ~200 MB pack), add both runs to the workflow (`git add output_serif/ output_sans/`).
 
 ---
 
