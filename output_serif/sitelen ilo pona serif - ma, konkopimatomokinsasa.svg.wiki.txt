@@ -1,0 +1,14 @@
+Representation of "ma Konko pi ma tomo Kinsasa" in sitelen ilo pona (syllables in the Sitelen Kalama Pona Serif style).
+Sources: ma: https://commons.wikimedia.org/wiki/File:Sitelen_seli_kiwen_-_ma.svg; kon: Sitelen Kalama Pona Serif (https://github.com/EmmaLeonhart/sitelen-ilo-pona); ko: Sitelen Kalama Pona Serif (https://github.com/EmmaLeonhart/sitelen-ilo-pona); pi: Sitelen Kalama Pona Serif (https://github.com/EmmaLeonhart/sitelen-ilo-pona); ma: Sitelen Kalama Pona Serif (https://github.com/EmmaLeonhart/sitelen-ilo-pona); to: Sitelen Kalama Pona Serif (https://github.com/EmmaLeonhart/sitelen-ilo-pona); mo: Sitelen Kalama Pona Serif (https://github.com/EmmaLeonhart/sitelen-ilo-pona); kin: Sitelen Kalama Pona Serif (https://github.com/EmmaLeonhart/sitelen-ilo-pona); sa: Sitelen Kalama Pona Serif (https://github.com/EmmaLeonhart/sitelen-ilo-pona); sa: Sitelen Kalama Pona Serif (https://github.com/EmmaLeonhart/sitelen-ilo-pona)
+
+[[Category:Sitelen kalama pona]]
+[[Category:Toki Pona text containing ma]]
+[[Category:Toki Pona text containing sound symbol Kon]]
+[[Category:Toki Pona text containing sound symbol Ko]]
+[[Category:Toki Pona text containing sound symbol Pi]]
+[[Category:Toki Pona text containing sound symbol Ma]]
+[[Category:Toki Pona text containing sound symbol To]]
+[[Category:Toki Pona text containing sound symbol Mo]]
+[[Category:Toki Pona text containing sound symbol Kin]]
+[[Category:Toki Pona text containing sound symbol Sa]]
+[[Category:Toki Pona text containing sound symbol Sa]]

@@ -1,0 +1,6 @@
+Representation of "nasin sitelen I" in sitelen ilo pona (syllables in the Sitelen Kalama Pona Sans style).
+Sources: nasin-sitelen: https://commons.wikimedia.org/wiki/File:Sitelen_seli_kiwen_-_nasin-sitelen.svg; i: Sitelen Kalama Pona Sans (https://github.com/EmmaLeonhart/sitelen-ilo-pona)
+
+[[Category:Sitelen kalama pona]]
+[[Category:Toki Pona text containing nasin sitelen]]
+[[Category:Toki Pona text containing sound symbol I]]

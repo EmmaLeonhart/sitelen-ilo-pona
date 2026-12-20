@@ -1,0 +1,8 @@
+Representation of "kulupu toki Tamasi" in sitelen ilo pona (syllables in the Sitelen Kalama Pona Sans style).
+Sources: kulupu: https://commons.wikimedia.org/wiki/File:Sitelen_seli_kiwen_-_kulupu.svg; toki: https://commons.wikimedia.org/wiki/File:Sitelen_seli_kiwen_-_toki.svg; ta: Sitelen Kalama Pona Sans (https://github.com/EmmaLeonhart/sitelen-ilo-pona); ma: Sitelen Kalama Pona Sans (https://github.com/EmmaLeonhart/sitelen-ilo-pona); si: Sitelen Kalama Pona Sans (https://github.com/EmmaLeonhart/sitelen-ilo-pona)
+
+[[Category:Sitelen kalama pona]]
+[[Category:Toki Pona text containing kulupu toki]]
+[[Category:Toki Pona text containing sound symbol Ta]]
+[[Category:Toki Pona text containing sound symbol Ma]]
+[[Category:Toki Pona text containing sound symbol Si]]

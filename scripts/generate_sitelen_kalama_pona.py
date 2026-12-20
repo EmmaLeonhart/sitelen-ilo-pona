@@ -51,7 +51,7 @@ SPECIAL_COMMONS = {
 CONSONANTS = set('mnptkwjls')
 TARGET_HEIGHT = 1000
 SPACING = 80
-CARTOUCHE_SVG = ROOT_DIR / 'Jan_Sinpo_We_(Jimbo_Wales_in_Sitelen_Pona).svg'
+CARTOUCHE_SVG = ROOT_DIR / 'assets' / 'cartouche.svg'   # our own; the Jan Sinpo We file was removed in Feb
 
 
 def get_available_compounds():

@@ -1,0 +1,6 @@
+Representation of "Wape" in sitelen ilo pona (syllables in the Sitelen Kalama Pona Sans style).
+Sources: wa: Sitelen Kalama Pona Sans (https://github.com/EmmaLeonhart/sitelen-ilo-pona); pe: Sitelen Kalama Pona Sans (https://github.com/EmmaLeonhart/sitelen-ilo-pona)
+
+[[Category:Sitelen kalama pona]]
+[[Category:Toki Pona text containing sound symbol Wa]]
+[[Category:Toki Pona text containing sound symbol Pe]]

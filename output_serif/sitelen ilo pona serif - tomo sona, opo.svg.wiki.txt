@@ -1,0 +1,7 @@
+Representation of "tomo sona Opo" in sitelen ilo pona (syllables in the Sitelen Kalama Pona Serif style).
+Sources: tomo-sona: https://commons.wikimedia.org/wiki/File:Sitelen_seli_kiwen_-_tomo-sona.svg; o: Sitelen Kalama Pona Serif (https://github.com/EmmaLeonhart/sitelen-ilo-pona); po: Sitelen Kalama Pona Serif (https://github.com/EmmaLeonhart/sitelen-ilo-pona)
+
+[[Category:Sitelen kalama pona]]
+[[Category:Toki Pona text containing tomo sona]]
+[[Category:Toki Pona text containing sound symbol O]]
+[[Category:Toki Pona text containing sound symbol Po]]

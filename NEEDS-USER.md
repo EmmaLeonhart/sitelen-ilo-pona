@@ -10,3 +10,14 @@
 - **needs:** attention
 - **question:** You deleted the Jan Sinpo We cartouche file from the repo in February, and since then the weekly run fails on every name (2,090 of 2,994 this morning). Should the generator download that cartouche from Commons each run without storing it in the repo, or should I draw our own cartouche brackets instead?
 - **default:** Draw our own cartouche brackets (nothing of anyone else's stored or fetched)
+
+## NE-2: Add serif/sans runs to the weekly Wikidata workflow
+- **kind:** decision
+- **do:** Say yes (or no) to this workflow edit
+- **blocks:** Weekly regeneration of output_serif/ and output_sans/ (they are generated once, locally, for now)
+- **where:** .github/workflows/generate-svgs.yml
+- **raised:** 2026-12-20
+- **status:** open
+- **needs:** attention
+- **question:** May I add two steps to the weekly Wikidata workflow, 'python scripts/batch_generate_svgs.py --style serif' and the same with '--style sans', and have the bot commit output_serif/ and output_sans/ along with output/?
+- **default:** Leave the workflow as it is until you say yes

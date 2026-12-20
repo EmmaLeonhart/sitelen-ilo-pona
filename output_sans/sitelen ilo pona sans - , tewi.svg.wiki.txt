@@ -1,0 +1,6 @@
+Representation of "Tewi" in sitelen ilo pona (syllables in the Sitelen Kalama Pona Sans style).
+Sources: te: Sitelen Kalama Pona Sans (https://github.com/EmmaLeonhart/sitelen-ilo-pona); wi: Sitelen Kalama Pona Sans (https://github.com/EmmaLeonhart/sitelen-ilo-pona)
+
+[[Category:Sitelen kalama pona]]
+[[Category:Toki Pona text containing sound symbol Te]]
+[[Category:Toki Pona text containing sound symbol Wi]]

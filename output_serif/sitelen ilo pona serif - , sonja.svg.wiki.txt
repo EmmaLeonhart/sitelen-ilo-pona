@@ -1,0 +1,6 @@
+Representation of "Sonja" in sitelen ilo pona (syllables in the Sitelen Kalama Pona Serif style).
+Sources: son: Sitelen Kalama Pona Serif (https://github.com/EmmaLeonhart/sitelen-ilo-pona); ja: Sitelen Kalama Pona Serif (https://github.com/EmmaLeonhart/sitelen-ilo-pona)
+
+[[Category:Sitelen kalama pona]]
+[[Category:Toki Pona text containing sound symbol Son]]
+[[Category:Toki Pona text containing sound symbol Ja]]

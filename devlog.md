@@ -165,3 +165,12 @@ Added `make_square_syllables.py` and a `--style` option to the generator and bat
 the cartouche template, was deleted from the repo on 2026-02-20/21; since then every label with a
 name fails (this morning: 904 succeeded, 2,090 failed). Not restored, since Emma deleted it
 herself; recorded as NE-1.
+
+## 2026-12-20 — Our own cartouche; serif and sans Wikidata sets
+
+NE-1 went unanswered, so I took its default: `assets/cartouche.svg`, drawn for this project (rounded
+ends, one top/bottom bar section per syllable, same proportions as the removed template). Nothing
+of the deleted Jan Sinpo We file was restored or fetched. With it every label generates again
+(2,994 of 2,994 locally, against 904 in this morning's CI run). Generated `output_serif/` (47 MB)
+and `output_sans/` (44 MB); `styles/wikidata-styles-sample.png` shows all three. The weekly
+workflow doesn't build the styled sets yet: that edit waits on Emma's yes (needs file).

@@ -1,0 +1,6 @@
+Representation of "Tanje" in sitelen ilo pona (syllables in the Sitelen Kalama Pona Sans style).
+Sources: tan: Sitelen Kalama Pona Sans (https://github.com/EmmaLeonhart/sitelen-ilo-pona); je: Sitelen Kalama Pona Sans (https://github.com/EmmaLeonhart/sitelen-ilo-pona)
+
+[[Category:Sitelen kalama pona]]
+[[Category:Toki Pona text containing sound symbol Tan]]
+[[Category:Toki Pona text containing sound symbol Je]]
