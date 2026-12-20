@@ -53,3 +53,10 @@ treatment: a full, e flat bar, i dot, o ring, u cup, -n tilde). Decided to build
 from stroke skeletons expanded with a broad-nib pen (W 88, t 26, nib 10 degrees), so the same
 skeletons serve every later style. Proportional widths. Added `scripts/render_glyph_sheet.py`
 and `research/current-glyph-sheet.png`.
+
+## 2026-12-20 — Skeleton + pen pipeline
+
+`scripts/skeleton.py` (serif broad-nib, mono, square pens; stroke expansion merged with
+skia-pathops), `scripts/build_style_font.py` (SVGs to OTF/WOFF2, PUA U+E100, proportional widths),
+`scripts/make_style.py` (one command per style), `styles/skeletons.py` (empty, to be drawn).
+Tested: four sample glyphs in all three pens; a test OTF renders correctly with FreeType.
