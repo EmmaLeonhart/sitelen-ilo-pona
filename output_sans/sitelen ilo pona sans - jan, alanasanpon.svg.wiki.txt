@@ -1,0 +1,10 @@
+Representation of "jan Alana Sanpon" in sitelen ilo pona (syllables in the Sitelen Kalama Pona Sans style).
+Sources: jan: https://commons.wikimedia.org/wiki/File:Sitelen_seli_kiwen_-_jan.svg; a: Sitelen Kalama Pona Sans (https://github.com/EmmaLeonhart/sitelen-ilo-pona); la: Sitelen Kalama Pona Sans (https://github.com/EmmaLeonhart/sitelen-ilo-pona); na: Sitelen Kalama Pona Sans (https://github.com/EmmaLeonhart/sitelen-ilo-pona); san: Sitelen Kalama Pona Sans (https://github.com/EmmaLeonhart/sitelen-ilo-pona); pon: Sitelen Kalama Pona Sans (https://github.com/EmmaLeonhart/sitelen-ilo-pona)
+
+[[Category:Sitelen kalama pona]]
+[[Category:Toki Pona text containing jan]]
+[[Category:Toki Pona text containing sound symbol A]]
+[[Category:Toki Pona text containing sound symbol La]]
+[[Category:Toki Pona text containing sound symbol Na]]
+[[Category:Toki Pona text containing sound symbol San]]
+[[Category:Toki Pona text containing sound symbol Pon]]

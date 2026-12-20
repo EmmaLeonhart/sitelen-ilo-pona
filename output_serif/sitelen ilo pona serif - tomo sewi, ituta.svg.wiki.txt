@@ -1,0 +1,8 @@
+Representation of "tomo sewi Ituta" in sitelen ilo pona (syllables in the Sitelen Kalama Pona Serif style).
+Sources: tomo-sewi: https://commons.wikimedia.org/wiki/File:Tomo_sewi_old.svg; i: Sitelen Kalama Pona Serif (https://github.com/EmmaLeonhart/sitelen-ilo-pona); tu: Sitelen Kalama Pona Serif (https://github.com/EmmaLeonhart/sitelen-ilo-pona); ta: Sitelen Kalama Pona Serif (https://github.com/EmmaLeonhart/sitelen-ilo-pona)
+
+[[Category:Sitelen kalama pona]]
+[[Category:Toki Pona text containing tomo sewi]]
+[[Category:Toki Pona text containing sound symbol I]]
+[[Category:Toki Pona text containing sound symbol Tu]]
+[[Category:Toki Pona text containing sound symbol Ta]]

@@ -1,0 +1,8 @@
+Representation of "Jens-Jorgen" in sitelen ilo pona (syllables in the Sitelen Kalama Pona Serif style).
+Sources: jen: Sitelen Kalama Pona Serif (https://github.com/EmmaLeonhart/sitelen-ilo-pona); jo: Sitelen Kalama Pona Serif (https://github.com/EmmaLeonhart/sitelen-ilo-pona); en: Sitelen Kalama Pona Serif (https://github.com/EmmaLeonhart/sitelen-ilo-pona)
+
+[[Category:Sitelen kalama pona]]
+[[Category:Toki Pona text containing sound symbol Jen]]
+[[Category:Toki Pona text containing sound symbol S]]
+[[Category:Toki Pona text containing sound symbol Jo]]
+[[Category:Toki Pona text containing sound symbol En]]

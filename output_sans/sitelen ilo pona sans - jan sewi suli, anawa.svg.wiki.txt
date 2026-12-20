@@ -1,0 +1,8 @@
+Representation of "jan sewi suli Anawa" in sitelen ilo pona (syllables in the Sitelen Kalama Pona Sans style).
+Sources: jan-sewi: https://commons.wikimedia.org/wiki/File:Sitelen_seli_kiwen_-_jan-sewi.svg; suli: https://commons.wikimedia.org/wiki/File:Sitelen_seli_kiwen_-_suli.svg; a: Sitelen Kalama Pona Sans (https://github.com/EmmaLeonhart/sitelen-ilo-pona); na: Sitelen Kalama Pona Sans (https://github.com/EmmaLeonhart/sitelen-ilo-pona); wa: Sitelen Kalama Pona Sans (https://github.com/EmmaLeonhart/sitelen-ilo-pona)
+
+[[Category:Sitelen kalama pona]]
+[[Category:Toki Pona text containing jan sewi suli]]
+[[Category:Toki Pona text containing sound symbol A]]
+[[Category:Toki Pona text containing sound symbol Na]]
+[[Category:Toki Pona text containing sound symbol Wa]]

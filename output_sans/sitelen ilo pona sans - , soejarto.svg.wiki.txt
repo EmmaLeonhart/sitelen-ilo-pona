@@ -1,0 +1,8 @@
+Representation of "Soejarto" in sitelen ilo pona (syllables in the Sitelen Kalama Pona Sans style).
+Sources: so: Sitelen Kalama Pona Sans (https://github.com/EmmaLeonhart/sitelen-ilo-pona); e: Sitelen Kalama Pona Sans (https://github.com/EmmaLeonhart/sitelen-ilo-pona); ja: Sitelen Kalama Pona Sans (https://github.com/EmmaLeonhart/sitelen-ilo-pona); to: Sitelen Kalama Pona Sans (https://github.com/EmmaLeonhart/sitelen-ilo-pona)
+
+[[Category:Sitelen kalama pona]]
+[[Category:Toki Pona text containing sound symbol So]]
+[[Category:Toki Pona text containing sound symbol E]]
+[[Category:Toki Pona text containing sound symbol Ja]]
+[[Category:Toki Pona text containing sound symbol To]]

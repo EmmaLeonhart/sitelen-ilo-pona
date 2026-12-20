@@ -1,0 +1,9 @@
+Representation of "Thanduanlung" in sitelen ilo pona (syllables in the Sitelen Kalama Pona Serif style).
+Sources: an: Sitelen Kalama Pona Serif (https://github.com/EmmaLeonhart/sitelen-ilo-pona); u: Sitelen Kalama Pona Serif (https://github.com/EmmaLeonhart/sitelen-ilo-pona); an: Sitelen Kalama Pona Serif (https://github.com/EmmaLeonhart/sitelen-ilo-pona); lun: Sitelen Kalama Pona Serif (https://github.com/EmmaLeonhart/sitelen-ilo-pona)
+
+[[Category:Sitelen kalama pona]]
+[[Category:Toki Pona text containing sound symbol T]]
+[[Category:Toki Pona text containing sound symbol An]]
+[[Category:Toki Pona text containing sound symbol U]]
+[[Category:Toki Pona text containing sound symbol An]]
+[[Category:Toki Pona text containing sound symbol Lun]]

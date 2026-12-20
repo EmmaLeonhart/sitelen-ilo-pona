@@ -1,0 +1,10 @@
+Representation of "Juntrasook" in sitelen ilo pona (syllables in the Sitelen Kalama Pona Serif style).
+Sources: jun: Sitelen Kalama Pona Serif (https://github.com/EmmaLeonhart/sitelen-ilo-pona); a: Sitelen Kalama Pona Serif (https://github.com/EmmaLeonhart/sitelen-ilo-pona); so: Sitelen Kalama Pona Serif (https://github.com/EmmaLeonhart/sitelen-ilo-pona); o: Sitelen Kalama Pona Serif (https://github.com/EmmaLeonhart/sitelen-ilo-pona)
+
+[[Category:Sitelen kalama pona]]
+[[Category:Toki Pona text containing sound symbol Jun]]
+[[Category:Toki Pona text containing sound symbol T]]
+[[Category:Toki Pona text containing sound symbol A]]
+[[Category:Toki Pona text containing sound symbol So]]
+[[Category:Toki Pona text containing sound symbol O]]
+[[Category:Toki Pona text containing sound symbol K]]

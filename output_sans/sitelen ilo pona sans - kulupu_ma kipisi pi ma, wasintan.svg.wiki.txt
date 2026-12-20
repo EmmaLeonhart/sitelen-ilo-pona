@@ -1,0 +1,8 @@
+Representation of "kulupu:ma kipisi pi ma Wasintan" in sitelen ilo pona (syllables in the Sitelen Kalama Pona Sans style).
+Sources: kipisi: https://commons.wikimedia.org/wiki/File:Sitelen_seli_kiwen_-_kipisi.svg; pi: https://commons.wikimedia.org/wiki/File:Sitelen_seli_kiwen_-_pi.svg; ma: https://commons.wikimedia.org/wiki/File:Sitelen_seli_kiwen_-_ma.svg; wa: Sitelen Kalama Pona Sans (https://github.com/EmmaLeonhart/sitelen-ilo-pona); sin: Sitelen Kalama Pona Sans (https://github.com/EmmaLeonhart/sitelen-ilo-pona); tan: Sitelen Kalama Pona Sans (https://github.com/EmmaLeonhart/sitelen-ilo-pona)
+
+[[Category:Sitelen kalama pona]]
+[[Category:Toki Pona text containing kulupu:ma kipisi pi ma]]
+[[Category:Toki Pona text containing sound symbol Wa]]
+[[Category:Toki Pona text containing sound symbol Sin]]
+[[Category:Toki Pona text containing sound symbol Tan]]

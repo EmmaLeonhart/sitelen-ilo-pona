@@ -1,0 +1,7 @@
+Representation of "Wokje" in sitelen ilo pona (syllables in the Sitelen Kalama Pona Sans style).
+Sources: wo: Sitelen Kalama Pona Sans (https://github.com/EmmaLeonhart/sitelen-ilo-pona); je: Sitelen Kalama Pona Sans (https://github.com/EmmaLeonhart/sitelen-ilo-pona)
+
+[[Category:Sitelen kalama pona]]
+[[Category:Toki Pona text containing sound symbol Wo]]
+[[Category:Toki Pona text containing sound symbol K]]
+[[Category:Toki Pona text containing sound symbol Je]]

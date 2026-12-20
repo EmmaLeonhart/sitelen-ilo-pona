@@ -1,0 +1,8 @@
+Representation of "esun Antelo" in sitelen ilo pona (syllables in the Sitelen Kalama Pona Sans style).
+Sources: esun: https://commons.wikimedia.org/wiki/File:Sitelen_seli_kiwen_-_esun.svg; an: Sitelen Kalama Pona Sans (https://github.com/EmmaLeonhart/sitelen-ilo-pona); te: Sitelen Kalama Pona Sans (https://github.com/EmmaLeonhart/sitelen-ilo-pona); lo: Sitelen Kalama Pona Sans (https://github.com/EmmaLeonhart/sitelen-ilo-pona)
+
+[[Category:Sitelen kalama pona]]
+[[Category:Toki Pona text containing esun]]
+[[Category:Toki Pona text containing sound symbol An]]
+[[Category:Toki Pona text containing sound symbol Te]]
+[[Category:Toki Pona text containing sound symbol Lo]]

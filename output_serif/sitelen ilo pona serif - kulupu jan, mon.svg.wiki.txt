@@ -1,0 +1,6 @@
+Representation of "kulupu jan Mon" in sitelen ilo pona (syllables in the Sitelen Kalama Pona Serif style).
+Sources: kulupu: https://commons.wikimedia.org/wiki/File:Sitelen_seli_kiwen_-_kulupu.svg; jan: https://commons.wikimedia.org/wiki/File:Sitelen_seli_kiwen_-_jan.svg; mon: Sitelen Kalama Pona Serif (https://github.com/EmmaLeonhart/sitelen-ilo-pona)
+
+[[Category:Sitelen kalama pona]]
+[[Category:Toki Pona text containing kulupu jan]]
+[[Category:Toki Pona text containing sound symbol Mon]]

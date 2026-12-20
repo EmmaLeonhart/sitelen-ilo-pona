@@ -1,0 +1,7 @@
+Representation of "monsuta Sali" in sitelen ilo pona (syllables in the Sitelen Kalama Pona Serif style).
+Sources: monsuta: https://commons.wikimedia.org/wiki/File:Sitelen_seli_kiwen_-_monsuta.svg; sa: Sitelen Kalama Pona Serif (https://github.com/EmmaLeonhart/sitelen-ilo-pona); li: Sitelen Kalama Pona Serif (https://github.com/EmmaLeonhart/sitelen-ilo-pona)
+
+[[Category:Sitelen kalama pona]]
+[[Category:Toki Pona text containing monsuta]]
+[[Category:Toki Pona text containing sound symbol Sa]]
+[[Category:Toki Pona text containing sound symbol Li]]

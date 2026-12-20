@@ -1,0 +1,6 @@
+Representation of "toki ilo Te" in sitelen ilo pona (syllables in the Sitelen Kalama Pona Sans style).
+Sources: toki: https://commons.wikimedia.org/wiki/File:Sitelen_seli_kiwen_-_toki.svg; ilo: https://commons.wikimedia.org/wiki/File:Sitelen_seli_kiwen_-_ilo.svg; te: Sitelen Kalama Pona Sans (https://github.com/EmmaLeonhart/sitelen-ilo-pona)
+
+[[Category:Sitelen kalama pona]]
+[[Category:Toki Pona text containing toki ilo]]
+[[Category:Toki Pona text containing sound symbol Te]]

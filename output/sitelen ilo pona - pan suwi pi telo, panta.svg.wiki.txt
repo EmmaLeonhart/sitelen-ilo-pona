@@ -1,0 +1,7 @@
+Representation of "pan suwi pi telo Panta" in sitelen ilo pona.
+Sources: pan: https://commons.wikimedia.org/wiki/File:Sitelen_seli_kiwen_-_pan.svg; suwi: https://commons.wikimedia.org/wiki/File:Sitelen_seli_kiwen_-_suwi.svg; pi: https://commons.wikimedia.org/wiki/File:Sitelen_seli_kiwen_-_pi.svg; telo: https://commons.wikimedia.org/wiki/File:Sitelen_seli_kiwen_-_telo.svg; pan: https://commons.wikimedia.org/wiki/File:Sitelen_kalama_pona_-_pan.svg; ta: https://commons.wikimedia.org/wiki/File:Sitelen_kalama_pona_-_ta.svg
+
+[[Category:Sitelen kalama pona]]
+[[Category:Toki Pona text containing pan suwi pi telo]]
+[[Category:Toki Pona text containing sound symbol Pan]]
+[[Category:Toki Pona text containing sound symbol Ta]]

@@ -1,0 +1,7 @@
+Representation of "Lallu" in sitelen ilo pona (syllables in the Sitelen Kalama Pona Serif style).
+Sources: la: Sitelen Kalama Pona Serif (https://github.com/EmmaLeonhart/sitelen-ilo-pona); lu: Sitelen Kalama Pona Serif (https://github.com/EmmaLeonhart/sitelen-ilo-pona)
+
+[[Category:Sitelen kalama pona]]
+[[Category:Toki Pona text containing sound symbol La]]
+[[Category:Toki Pona text containing sound symbol L]]
+[[Category:Toki Pona text containing sound symbol Lu]]

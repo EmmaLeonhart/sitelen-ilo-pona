@@ -1,0 +1,9 @@
+Representation of "Polosukhin" in sitelen ilo pona.
+Sources: po: https://commons.wikimedia.org/wiki/File:Sitelen_kalama_pona_-_po.svg; lo: https://commons.wikimedia.org/wiki/File:Sitelen_kalama_pona_-_lo.svg; su: https://commons.wikimedia.org/wiki/File:Sitelen_kalama_pona_-_su.svg; in: https://commons.wikimedia.org/wiki/File:Sitelen_kalama_pona_-_xin.svg
+
+[[Category:Sitelen kalama pona]]
+[[Category:Toki Pona text containing sound symbol Po]]
+[[Category:Toki Pona text containing sound symbol Lo]]
+[[Category:Toki Pona text containing sound symbol Su]]
+[[Category:Toki Pona text containing sound symbol K]]
+[[Category:Toki Pona text containing sound symbol In]]

@@ -1,0 +1,7 @@
+Representation of "tomo moku pi ma tomo Pinli" in sitelen ilo pona (syllables in the Sitelen Kalama Pona Sans style).
+Sources: tomo-moku: https://commons.wikimedia.org/wiki/File:Sitelen_seli_kiwen_-_tomo-moku.svg; pi: https://commons.wikimedia.org/wiki/File:Sitelen_seli_kiwen_-_pi.svg; ma-tomo: https://commons.wikimedia.org/wiki/File:Sitelen_seli_kiwen_-_ma-tomo.svg; pin: Sitelen Kalama Pona Sans (https://github.com/EmmaLeonhart/sitelen-ilo-pona); li: Sitelen Kalama Pona Sans (https://github.com/EmmaLeonhart/sitelen-ilo-pona)
+
+[[Category:Sitelen kalama pona]]
+[[Category:Toki Pona text containing tomo moku pi ma tomo]]
+[[Category:Toki Pona text containing sound symbol Pin]]
+[[Category:Toki Pona text containing sound symbol Li]]

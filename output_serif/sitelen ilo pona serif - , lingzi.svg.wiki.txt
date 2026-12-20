@@ -1,0 +1,6 @@
+Representation of "Lingzi" in sitelen ilo pona (syllables in the Sitelen Kalama Pona Serif style).
+Sources: lin: Sitelen Kalama Pona Serif (https://github.com/EmmaLeonhart/sitelen-ilo-pona); i: Sitelen Kalama Pona Serif (https://github.com/EmmaLeonhart/sitelen-ilo-pona)
+
+[[Category:Sitelen kalama pona]]
+[[Category:Toki Pona text containing sound symbol Lin]]
+[[Category:Toki Pona text containing sound symbol I]]

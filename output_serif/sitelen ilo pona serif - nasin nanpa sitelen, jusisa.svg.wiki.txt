@@ -1,0 +1,8 @@
+Representation of "nasin nanpa sitelen Jusisa" in sitelen ilo pona (syllables in the Sitelen Kalama Pona Serif style).
+Sources: nasin-nanpa: https://commons.wikimedia.org/wiki/File:Sitelen_seli_kiwen_-_nasin-nanpa.svg; sitelen: https://commons.wikimedia.org/wiki/File:Sitelen_seli_kiwen_-_sitelen.svg; ju: Sitelen Kalama Pona Serif (https://github.com/EmmaLeonhart/sitelen-ilo-pona); si: Sitelen Kalama Pona Serif (https://github.com/EmmaLeonhart/sitelen-ilo-pona); sa: Sitelen Kalama Pona Serif (https://github.com/EmmaLeonhart/sitelen-ilo-pona)
+
+[[Category:Sitelen kalama pona]]
+[[Category:Toki Pona text containing nasin nanpa sitelen]]
+[[Category:Toki Pona text containing sound symbol Ju]]
+[[Category:Toki Pona text containing sound symbol Si]]
+[[Category:Toki Pona text containing sound symbol Sa]]

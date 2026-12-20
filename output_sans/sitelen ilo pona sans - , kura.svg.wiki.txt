@@ -1,0 +1,6 @@
+Representation of "Kura" in sitelen ilo pona (syllables in the Sitelen Kalama Pona Sans style).
+Sources: ku: Sitelen Kalama Pona Sans (https://github.com/EmmaLeonhart/sitelen-ilo-pona); a: Sitelen Kalama Pona Sans (https://github.com/EmmaLeonhart/sitelen-ilo-pona)
+
+[[Category:Sitelen kalama pona]]
+[[Category:Toki Pona text containing sound symbol Ku]]
+[[Category:Toki Pona text containing sound symbol A]]

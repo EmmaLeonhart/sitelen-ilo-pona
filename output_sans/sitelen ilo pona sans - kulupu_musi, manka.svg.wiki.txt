@@ -1,0 +1,7 @@
+Representation of "kulupu:musi Manka" in sitelen ilo pona (syllables in the Sitelen Kalama Pona Sans style).
+Sources: man: Sitelen Kalama Pona Sans (https://github.com/EmmaLeonhart/sitelen-ilo-pona); ka: Sitelen Kalama Pona Sans (https://github.com/EmmaLeonhart/sitelen-ilo-pona)
+
+[[Category:Sitelen kalama pona]]
+[[Category:Toki Pona text containing kulupu:musi]]
+[[Category:Toki Pona text containing sound symbol Man]]
+[[Category:Toki Pona text containing sound symbol Ka]]

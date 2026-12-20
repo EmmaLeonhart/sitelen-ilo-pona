@@ -1,0 +1,7 @@
+Representation of "sitelen tawa "ma tomo Tunpa"" in sitelen ilo pona (syllables in the Sitelen Kalama Pona Sans style).
+Sources: sitelen-tawa: https://commons.wikimedia.org/wiki/File:Sitelen_seli_kiwen_-_sitelen-tawa.svg; tomo: https://commons.wikimedia.org/wiki/File:Sitelen_seli_kiwen_-_tomo.svg; tun: Sitelen Kalama Pona Sans (https://github.com/EmmaLeonhart/sitelen-ilo-pona); pa: Sitelen Kalama Pona Sans (https://github.com/EmmaLeonhart/sitelen-ilo-pona)
+
+[[Category:Sitelen kalama pona]]
+[[Category:Toki Pona text containing sitelen tawa "ma tomo]]
+[[Category:Toki Pona text containing sound symbol Tun]]
+[[Category:Toki Pona text containing sound symbol Pa]]

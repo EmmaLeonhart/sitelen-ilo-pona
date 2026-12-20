@@ -1,0 +1,8 @@
+Representation of "esun Amason" in sitelen ilo pona (syllables in the Sitelen Kalama Pona Sans style).
+Sources: esun: https://commons.wikimedia.org/wiki/File:Sitelen_seli_kiwen_-_esun.svg; a: Sitelen Kalama Pona Sans (https://github.com/EmmaLeonhart/sitelen-ilo-pona); ma: Sitelen Kalama Pona Sans (https://github.com/EmmaLeonhart/sitelen-ilo-pona); son: Sitelen Kalama Pona Sans (https://github.com/EmmaLeonhart/sitelen-ilo-pona)
+
+[[Category:Sitelen kalama pona]]
+[[Category:Toki Pona text containing esun]]
+[[Category:Toki Pona text containing sound symbol A]]
+[[Category:Toki Pona text containing sound symbol Ma]]
+[[Category:Toki Pona text containing sound symbol Son]]

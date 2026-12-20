@@ -1,0 +1,5 @@
+Representation of "mu pini pi weka kiwen" in sitelen ilo pona (syllables in the Sitelen Kalama Pona Sans style).
+Sources: mu: https://commons.wikimedia.org/wiki/File:Sitelen_seli_kiwen_-_mu.svg; pini: https://commons.wikimedia.org/wiki/File:Sitelen_seli_kiwen_-_pini.svg; pi: https://commons.wikimedia.org/wiki/File:Sitelen_seli_kiwen_-_pi.svg; weka: https://commons.wikimedia.org/wiki/File:Sitelen_seli_kiwen_-_weka.svg; kiwen: https://commons.wikimedia.org/wiki/File:Sitelen_seli_kiwen_-_kiwen.svg
+
+[[Category:Sitelen kalama pona]]
+[[Category:Toki Pona text containing mu pini pi weka kiwen]]

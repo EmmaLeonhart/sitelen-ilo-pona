@@ -1,0 +1,6 @@
+Representation of "Říčanová" in sitelen ilo pona (syllables in the Sitelen Kalama Pona Serif style).
+Sources: a: Sitelen Kalama Pona Serif (https://github.com/EmmaLeonhart/sitelen-ilo-pona); no: Sitelen Kalama Pona Serif (https://github.com/EmmaLeonhart/sitelen-ilo-pona)
+
+[[Category:Sitelen kalama pona]]
+[[Category:Toki Pona text containing sound symbol A]]
+[[Category:Toki Pona text containing sound symbol No]]

@@ -1,0 +1,6 @@
+Representation of "lipu ma E751" in sitelen ilo pona (syllables in the Sitelen Kalama Pona Sans style).
+Sources: lipu: https://commons.wikimedia.org/wiki/File:Sitelen_seli_kiwen_-_lipu.svg; ma: https://commons.wikimedia.org/wiki/File:Sitelen_seli_kiwen_-_ma.svg; e: Sitelen Kalama Pona Sans (https://github.com/EmmaLeonhart/sitelen-ilo-pona)
+
+[[Category:Sitelen kalama pona]]
+[[Category:Toki Pona text containing lipu ma]]
+[[Category:Toki Pona text containing sound symbol E]]

@@ -1,0 +1,8 @@
+Representation of "lipu toki Nikeja" in sitelen ilo pona (syllables in the Sitelen Kalama Pona Sans style).
+Sources: lipu-toki: https://commons.wikimedia.org/wiki/File:Sitelen_seli_kiwen_-_lipu-toki.svg; ni: Sitelen Kalama Pona Sans (https://github.com/EmmaLeonhart/sitelen-ilo-pona); ke: Sitelen Kalama Pona Sans (https://github.com/EmmaLeonhart/sitelen-ilo-pona); ja: Sitelen Kalama Pona Sans (https://github.com/EmmaLeonhart/sitelen-ilo-pona)
+
+[[Category:Sitelen kalama pona]]
+[[Category:Toki Pona text containing lipu toki]]
+[[Category:Toki Pona text containing sound symbol Ni]]
+[[Category:Toki Pona text containing sound symbol Ke]]
+[[Category:Toki Pona text containing sound symbol Ja]]

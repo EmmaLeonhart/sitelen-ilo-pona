@@ -1,0 +1,6 @@
+Representation of "kalama "jan lili A"" in sitelen ilo pona (syllables in the Sitelen Kalama Pona Sans style).
+Sources: kalama: https://commons.wikimedia.org/wiki/File:Sitelen_seli_kiwen_-_kalama.svg; lili: https://commons.wikimedia.org/wiki/File:Sitelen_seli_kiwen_-_lili.svg; a: Sitelen Kalama Pona Sans (https://github.com/EmmaLeonhart/sitelen-ilo-pona)
+
+[[Category:Sitelen kalama pona]]
+[[Category:Toki Pona text containing kalama "jan lili]]
+[[Category:Toki Pona text containing sound symbol A]]

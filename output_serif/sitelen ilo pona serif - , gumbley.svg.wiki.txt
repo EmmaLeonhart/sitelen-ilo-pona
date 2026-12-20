@@ -1,0 +1,7 @@
+Representation of "Gumbley" in sitelen ilo pona (syllables in the Sitelen Kalama Pona Serif style).
+Sources: u: Sitelen Kalama Pona Serif (https://github.com/EmmaLeonhart/sitelen-ilo-pona); le: Sitelen Kalama Pona Serif (https://github.com/EmmaLeonhart/sitelen-ilo-pona)
+
+[[Category:Sitelen kalama pona]]
+[[Category:Toki Pona text containing sound symbol U]]
+[[Category:Toki Pona text containing sound symbol M]]
+[[Category:Toki Pona text containing sound symbol Le]]

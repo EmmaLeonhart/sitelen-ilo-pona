@@ -1,0 +1,8 @@
+Representation of "jan lili Mansukin" in sitelen ilo pona (syllables in the Sitelen Kalama Pona Serif style).
+Sources: jan-lili: https://commons.wikimedia.org/wiki/File:Sitelen_seli_kiwen_-_jan-lili.svg; man: Sitelen Kalama Pona Serif (https://github.com/EmmaLeonhart/sitelen-ilo-pona); su: Sitelen Kalama Pona Serif (https://github.com/EmmaLeonhart/sitelen-ilo-pona); kin: Sitelen Kalama Pona Serif (https://github.com/EmmaLeonhart/sitelen-ilo-pona)
+
+[[Category:Sitelen kalama pona]]
+[[Category:Toki Pona text containing jan lili]]
+[[Category:Toki Pona text containing sound symbol Man]]
+[[Category:Toki Pona text containing sound symbol Su]]
+[[Category:Toki Pona text containing sound symbol Kin]]

@@ -1,0 +1,8 @@
+Representation of "Schejter" in sitelen ilo pona (syllables in the Sitelen Kalama Pona Serif style).
+Sources: e: Sitelen Kalama Pona Serif (https://github.com/EmmaLeonhart/sitelen-ilo-pona); te: Sitelen Kalama Pona Serif (https://github.com/EmmaLeonhart/sitelen-ilo-pona)
+
+[[Category:Sitelen kalama pona]]
+[[Category:Toki Pona text containing sound symbol S]]
+[[Category:Toki Pona text containing sound symbol E]]
+[[Category:Toki Pona text containing sound symbol J]]
+[[Category:Toki Pona text containing sound symbol Te]]

@@ -1,0 +1,9 @@
+Representation of "pan kili poki pi ma Italija" in sitelen ilo pona (syllables in the Sitelen Kalama Pona Sans style).
+Sources: pan: https://commons.wikimedia.org/wiki/File:Sitelen_seli_kiwen_-_pan.svg; kili: https://commons.wikimedia.org/wiki/File:Sitelen_seli_kiwen_-_kili.svg; poki: https://commons.wikimedia.org/wiki/File:Sitelen_seli_kiwen_-_poki.svg; pi: https://commons.wikimedia.org/wiki/File:Sitelen_seli_kiwen_-_pi.svg; ma: https://commons.wikimedia.org/wiki/File:Sitelen_seli_kiwen_-_ma.svg; i: Sitelen Kalama Pona Sans (https://github.com/EmmaLeonhart/sitelen-ilo-pona); ta: Sitelen Kalama Pona Sans (https://github.com/EmmaLeonhart/sitelen-ilo-pona); li: Sitelen Kalama Pona Sans (https://github.com/EmmaLeonhart/sitelen-ilo-pona); ja: Sitelen Kalama Pona Sans (https://github.com/EmmaLeonhart/sitelen-ilo-pona)
+
+[[Category:Sitelen kalama pona]]
+[[Category:Toki Pona text containing pan kili poki pi ma]]
+[[Category:Toki Pona text containing sound symbol I]]
+[[Category:Toki Pona text containing sound symbol Ta]]
+[[Category:Toki Pona text containing sound symbol Li]]
+[[Category:Toki Pona text containing sound symbol Ja]]

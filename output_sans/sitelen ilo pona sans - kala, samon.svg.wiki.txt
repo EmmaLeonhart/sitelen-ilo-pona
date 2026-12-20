@@ -1,0 +1,7 @@
+Representation of "kala Samon" in sitelen ilo pona (syllables in the Sitelen Kalama Pona Sans style).
+Sources: kala: https://commons.wikimedia.org/wiki/File:Sitelen_seli_kiwen_-_kala.svg; sa: Sitelen Kalama Pona Sans (https://github.com/EmmaLeonhart/sitelen-ilo-pona); mon: Sitelen Kalama Pona Sans (https://github.com/EmmaLeonhart/sitelen-ilo-pona)
+
+[[Category:Sitelen kalama pona]]
+[[Category:Toki Pona text containing kala]]
+[[Category:Toki Pona text containing sound symbol Sa]]
+[[Category:Toki Pona text containing sound symbol Mon]]

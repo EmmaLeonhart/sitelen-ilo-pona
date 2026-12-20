@@ -1,0 +1,6 @@
+Representation of "Tuhi" in sitelen ilo pona (syllables in the Sitelen Kalama Pona Sans style).
+Sources: tu: Sitelen Kalama Pona Sans (https://github.com/EmmaLeonhart/sitelen-ilo-pona); i: Sitelen Kalama Pona Sans (https://github.com/EmmaLeonhart/sitelen-ilo-pona)
+
+[[Category:Sitelen kalama pona]]
+[[Category:Toki Pona text containing sound symbol Tu]]
+[[Category:Toki Pona text containing sound symbol I]]

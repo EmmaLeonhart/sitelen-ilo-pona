@@ -1,0 +1,7 @@
+Representation of "kulupu:sitelen Ansi" in sitelen ilo pona (syllables in the Sitelen Kalama Pona Sans style).
+Sources: an: Sitelen Kalama Pona Sans (https://github.com/EmmaLeonhart/sitelen-ilo-pona); si: Sitelen Kalama Pona Sans (https://github.com/EmmaLeonhart/sitelen-ilo-pona)
+
+[[Category:Sitelen kalama pona]]
+[[Category:Toki Pona text containing kulupu:sitelen]]
+[[Category:Toki Pona text containing sound symbol An]]
+[[Category:Toki Pona text containing sound symbol Si]]

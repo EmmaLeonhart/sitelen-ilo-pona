@@ -1,0 +1,6 @@
+Representation of "Mengran" in sitelen ilo pona (syllables in the Sitelen Kalama Pona Serif style).
+Sources: men: Sitelen Kalama Pona Serif (https://github.com/EmmaLeonhart/sitelen-ilo-pona); an: Sitelen Kalama Pona Serif (https://github.com/EmmaLeonhart/sitelen-ilo-pona)
+
+[[Category:Sitelen kalama pona]]
+[[Category:Toki Pona text containing sound symbol Men]]
+[[Category:Toki Pona text containing sound symbol An]]

@@ -1,0 +1,8 @@
+Representation of "jan sama Menente" in sitelen ilo pona (syllables in the Sitelen Kalama Pona Sans style).
+Sources: jan-sama: https://commons.wikimedia.org/wiki/File:Sitelen_seli_kiwen_-_jan-sama.svg; me: Sitelen Kalama Pona Sans (https://github.com/EmmaLeonhart/sitelen-ilo-pona); nen: Sitelen Kalama Pona Sans (https://github.com/EmmaLeonhart/sitelen-ilo-pona); te: Sitelen Kalama Pona Sans (https://github.com/EmmaLeonhart/sitelen-ilo-pona)
+
+[[Category:Sitelen kalama pona]]
+[[Category:Toki Pona text containing jan sama]]
+[[Category:Toki Pona text containing sound symbol Me]]
+[[Category:Toki Pona text containing sound symbol Nen]]
+[[Category:Toki Pona text containing sound symbol Te]]

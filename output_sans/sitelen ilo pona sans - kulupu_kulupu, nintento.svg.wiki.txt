@@ -1,0 +1,8 @@
+Representation of "kulupu:kulupu Nintento" in sitelen ilo pona (syllables in the Sitelen Kalama Pona Sans style).
+Sources: nin: Sitelen Kalama Pona Sans (https://github.com/EmmaLeonhart/sitelen-ilo-pona); ten: Sitelen Kalama Pona Sans (https://github.com/EmmaLeonhart/sitelen-ilo-pona); to: Sitelen Kalama Pona Sans (https://github.com/EmmaLeonhart/sitelen-ilo-pona)
+
+[[Category:Sitelen kalama pona]]
+[[Category:Toki Pona text containing kulupu:kulupu]]
+[[Category:Toki Pona text containing sound symbol Nin]]
+[[Category:Toki Pona text containing sound symbol Ten]]
+[[Category:Toki Pona text containing sound symbol To]]
