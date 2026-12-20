@@ -118,7 +118,9 @@ scripts/                      Build and generation scripts
 data/                         Wikidata/Wikipedia data (CSV/TXT)
 sitelen_seli_kiwen_svgs/      Pre-extracted word glyph SVGs from Sitelen Seli Kiwen
 uniform_syllables/            Syllable glyph SVGs (100 files)
-output/                       Generated composite SVGs (~6,500 files)
+output/                       Generated composite SVGs, hand-drawn syllables (~10,000 labels)
+output_serif/, output_sans/   The same labels with serif / sans syllables (batch_generate_svgs.py --style serif|sans)
+assets/cartouche.svg          The cartouche pieces the generator uses
 ```
 
 ### Building from Source

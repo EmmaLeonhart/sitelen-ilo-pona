@@ -17,5 +17,8 @@ The Wikidata SVGs come in handwritten, serif and sans, "potentially" later in ev
 - An own cartouche drawing (`assets/cartouche.svg`), since she deleted the Jan Sinpo We template in
   February.
 
+**State:** all three Wikidata sets (output/, output_serif/, output_sans/) are generated from the
+full label list; the weekly workflow rebuilds only output/ until Emma says yes to NE-2.
+
 **Confidence:** the structure matches the originals in every row after the per-series checks.
 Emma has not yet given her verdict on the redrawn k, j-w or m/n/l/s forms.
