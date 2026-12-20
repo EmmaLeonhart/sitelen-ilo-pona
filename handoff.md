@@ -27,5 +27,5 @@ Open questions are in `NEEDS-USER.md` (`python .claude/scripts/needs.py ask`):
 - GitHub evaluates path filters against only the first 300 changed files. A push that changes
   thousands of files will not trigger the SVG workflow even when the generator changed.
 - On Windows, one very long label goes past the path-length limit in the serif and sans sets.
-  CI on Linux has no such problem.
+  CI on Linux has no such problem. This clone has `git config core.longpaths true` so it can pull them.
 - `scratch/` and `__pycache__/` are gitignored.
