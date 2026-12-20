@@ -17,7 +17,7 @@
 - **blocks:** Weekly regeneration of output_serif/ and output_sans/ (they are generated once, locally, for now)
 - **where:** .github/workflows/generate-svgs.yml
 - **raised:** 2026-12-20
-- **status:** open
+- **status:** done 2026-12-20
 - **needs:** attention
 - **question:** May I add two steps to the weekly Wikidata workflow, 'python scripts/batch_generate_svgs.py --style serif' and the same with '--style sans', and have the bot commit output_serif/ and output_sans/ along with output/?
 - **default:** Leave the workflow as it is until you say yes

@@ -53,6 +53,12 @@ jobs:
       - name: Generate SVG images
         run: python scripts/batch_generate_svgs.py
 
+      - name: Generate serif SVG images
+        run: python scripts/batch_generate_svgs.py --style serif
+
+      - name: Generate sans SVG images
+        run: python scripts/batch_generate_svgs.py --style sans
+
       - name: Generate QuickStatements
         run: python scripts/generate_quickstatements.py
 
@@ -63,7 +69,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add -A output/
+          git add -A output/ output_serif/ output_sans/
           git add data/ gallery.html
           git diff --cached --quiet && echo "No changes to commit" && exit 0
           git commit -m "Auto-generate sitelen SVGs from Wikidata [skip ci]"
