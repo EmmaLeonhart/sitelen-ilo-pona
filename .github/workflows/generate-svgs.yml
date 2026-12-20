@@ -3,10 +3,25 @@ name: Generate Sitelen SVGs
 on:
   push:
     branches: [master]
+    # Only when the pipeline's own inputs change: each run fetches ~10,000 labels from Wikidata,
+    # and a burst of unrelated pushes (font-style work) got every run refused with HTTP 429.
+    paths:
+      - 'scripts/fetch_wikidata_sparql.py'
+      - 'scripts/batch_generate_svgs.py'
+      - 'scripts/generate_sitelen_kalama_pona.py'
+      - 'scripts/generate_quickstatements.py'
+      - 'scripts/generate_gallery.py'
+      - 'uniform_syllables/**'
+      - 'sitelen_seli_kiwen_svgs/**'
+      - '.github/workflows/generate-svgs.yml'
   schedule:
-    # Every Sunday at 00:00 UTC
+    # Weekly: 00:00 UTC Sunday = Saturday 17:00 BCDT
     - cron: '0 0 * * 0'
   workflow_dispatch:
+
+concurrency:
+  group: generate-svgs
+  cancel-in-progress: true
 
 env:
   FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true

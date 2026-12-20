@@ -119,3 +119,11 @@ From `Linja luka specimen.svg` on Commons: brush contrast. Added `BrushPen` (bro
 ## 2026-12-20 — Extension: Sitelen Kalama Pona for Nishiki-teki
 
 From `Nishiki-teki - telo sitelen.svg` on Commons (public domain): heavy low-poly strokes. Style `nishiki-teki` (SquarePen width 105, facets every 90 units; 55 was too fine to see). Built the OTF/WOFF2; README and landing page, credited to Umihotaru.
+
+## 2026-12-20 — CI: SVG pipeline no longer runs on every push
+
+Every "Generate Sitelen SVGs" run from 09:28 UTC on failed with Wikidata HTTP 429: each push
+starts a ~10,000-label fetch, and this session pushed a dozen times in minutes. The push trigger
+now has a paths filter (only the pipeline's scripts, glyph folders and the workflow) and a
+concurrency group that cancels a superseded run. The weekly schedule is unchanged (Saturday
+17:00 BCDT).
