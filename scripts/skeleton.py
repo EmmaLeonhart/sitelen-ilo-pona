@@ -234,6 +234,10 @@ PENS = {
     # like cut paper (from `Linja lipamanka - akesi.svg`).
     'linja-lipamanka': lambda: MonoPen(width=100, caps='round', dot_k=0.68, ring_k=0.55, tilde_k=0.62,
                                        wobble=4, width_jitter=0.06),
+    # linja suwi: soft rounded monoline, medium-light (~7%), round ends and corners, big round dots.
+    'linja-suwi': lambda: MonoPen(width=58, caps='round', dot_k=0.95, ring_k=0.8, tilde_k=0.85),
+    # linja sike: rounded monoline, a little heavier than linja suwi.
+    'linja-sike': lambda: MonoPen(width=68, caps='round', dot_k=0.85, ring_k=0.72, tilde_k=0.8),
 }
 
 
@@ -265,6 +269,8 @@ def stroke_outline(d, pen, start_tag, end_tag, step=3.0):
             P = (pts[0][0], pts[0][1])
             polys.append([P, prev[0], left[0]])
             polys.append([P, prev[1], right[0]])
+            if getattr(pen, 'caps', None) == 'round':
+                polys.append(circle(P[0], P[1], pen.width(pts[0][2], pts[0][3]) / 2))
         prev = (left[-1], right[-1])
         first = first or pts[0]
         last = pts[-1]

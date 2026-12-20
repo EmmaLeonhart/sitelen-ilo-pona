@@ -103,3 +103,7 @@ Measured from the font's own glyphs in `sitelen_seli_kiwen_svgs/` (not the trace
 ## 2026-12-20 — Extension: Sitelen Kalama Pona for linja lipamanka
 
 From `Linja lipamanka - akesi.svg` on Commons: bold rounded strokes, round ends, soft irregularity. Style `linja-lipamanka` (MonoPen width 100, wobble 4); first try at width 84 looked too close to the seli kiwen version, so made heavier. Built the OTF/WOFF2; README and landing page, credited to lipamanka.
+
+## 2026-12-20 — Extension: Sitelen Kalama Pona for linja suwi
+
+From `Linja suwi specimen.svg` and the glyph repertoire on Commons: soft rounded monoline. Style `linja-suwi` (MonoPen width 58). Added round joins for round-ended pens and rebuilt nasin nanpa, seli kiwen and lipamanka with them. The font's own licence is not stated on Commons; this is a style-matched drawing with no copied outlines, so it does not depend on it. Credited to ijo ana.
