@@ -115,3 +115,7 @@ From `Linja sike specimen.svg` on Commons: rounded geometric monoline. Style `li
 ## 2026-12-20 — Extension: Sitelen Kalama Pona for linja luka
 
 From `Linja luka specimen.svg` on Commons: brush contrast. Added `BrushPen` (broad nib W 92, t 12, angle 35 degrees, round ends, wobble 6, width jitter 18%); first try was too even, so strengthened. Author and licence not stated on Commons; style-matched drawing.
+
+## 2026-12-20 — Extension: Sitelen Kalama Pona for Nishiki-teki
+
+From `Nishiki-teki - telo sitelen.svg` on Commons (public domain): heavy low-poly strokes. Style `nishiki-teki` (SquarePen width 105, facets every 90 units; 55 was too fine to see). Built the OTF/WOFF2; README and landing page, credited to Umihotaru.

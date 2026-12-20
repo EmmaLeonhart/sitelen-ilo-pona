@@ -259,6 +259,8 @@ PENS = {
     'linja-sike': lambda: MonoPen(width=68, caps='round', dot_k=0.85, ring_k=0.72, tilde_k=0.8),
     # linja luka: brush strokes, thick and thin by direction (nib ~35 degrees), blunt round ends.
     'linja-luka': BrushPen,
+    # Nishiki-teki: heavy strokes cut into straight facets, flat ends, polygonal dots.
+    'nishiki-teki': lambda: SquarePen(width=105, facet=90),
 }
 
 

@@ -20,7 +20,6 @@ See the `queue-driven-workflow` skill (`.claude/skills/queue-driven-workflow/SKI
 
 Goal (Emma, 2026-12-20): new versions of the 100-syllable Sitelen Kalama Pona font. (1) A typeset, serif version, "more like Times New Roman", less handwritten. (2) An extension for each Toki Pona font on Wikimedia Commons: our syllable glyphs drawn in that font's style, so they work alongside it.
 
-1. **Extension: Sitelen Kalama Pona for Nishiki-teki.** Group D: low-poly; the square pen with faceted curves (public domain). Look at 3+ of its glyphs on Commons, set pen parameters (and skeleton tweaks if needed) in a new style `nishiki-teki`, run `make_style.py`, compare our specimen beside its glyphs, then add `fonts/sitelen-kalama-pona-nishiki-teki.otf/.woff2` to README and the landing page. Name it "Sitelen Kalama Pona for Nishiki-teki" (no Reserved Font Name use); credit the original font and author.
 
 ---
 
