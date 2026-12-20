@@ -13,6 +13,9 @@ handwritten-looking. Make (1) a typeset serif version, "more like Times New Roma
 each Toki Pona font on Wikimedia Commons, an extension: our 100 syllables drawn in that font's
 style. See `queue.md`.
 
+The Wikidata / Commons SVGs stay in the original hand-drawn style; the new styles are fonts
+only (Emma, 2026-12-20: "obviously they should stay hand-drawn").
+
 ## Architecture and Conventions
 - `..sfdir/` — the font's FontForge glyph sources (`<syllable>.sitelen_kalama_pona.glyph`,
   1000-unit em, ascent 800 / descent 200). This is the master for the current style.
