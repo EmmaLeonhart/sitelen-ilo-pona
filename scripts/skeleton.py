@@ -222,6 +222,8 @@ PENS = {
     # Per-font extensions (research/commons-fonts.md): measured from each font's glyphs on Commons.
     # linja pona: monoline, flat ends, sharp corners, stroke ~7% of glyph height, dot ~2x stroke.
     'linja-pona': lambda: MonoPen(width=60, caps='flat', dot_k=1.0, ring_k=0.8, tilde_k=0.8),
+    # nasin nanpa: heavier monoline (~11% of glyph height), round ends, round dots.
+    'nasin-nanpa': lambda: MonoPen(width=80, caps='round', dot_k=0.8, ring_k=0.6, tilde_k=0.7),
 }
 
 

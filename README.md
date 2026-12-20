@@ -29,6 +29,7 @@ The font files are in the [`fonts/`](fonts/) directory:
 | [`sitelen-kalama-pona-serif.otf`](fonts/sitelen-kalama-pona-serif.otf) | OTF | Sitelen Kalama Pona Serif — desktop use |
 | [`sitelen-kalama-pona-serif.woff2`](fonts/sitelen-kalama-pona-serif.woff2) | WOFF2 | Sitelen Kalama Pona Serif — web use |
 | [`sitelen-kalama-pona-linja-pona.otf`](fonts/sitelen-kalama-pona-linja-pona.otf) / [`.woff2`](fonts/sitelen-kalama-pona-linja-pona.woff2) | OTF / WOFF2 | Sitelen Kalama Pona for linja pona — our syllables in the style of [linja pona](https://github.com/janSame/linja-pona) by jan Same & David A. Roberts (not part of that font) |
+| [`sitelen-kalama-pona-nasin-nanpa.otf`](fonts/sitelen-kalama-pona-nasin-nanpa.otf) / [`.woff2`](fonts/sitelen-kalama-pona-nasin-nanpa.woff2) | OTF / WOFF2 | Sitelen Kalama Pona for nasin nanpa — our syllables in the style of [nasin nanpa](https://github.com/ETBCOR/nasin-nanpa) by jan Itan (not part of that font) |
 | (original repo) | - | [Sitelen Seli Kiwen](https://github.com/kreativekorp/sitelen-seli-kiwen) |
 
 ---

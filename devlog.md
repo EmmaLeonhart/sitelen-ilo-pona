@@ -91,3 +91,7 @@ Measured linja pona from its Commons SVGs (`Linja pona - ku.svg`, logo): monolin
 sharp corners, stroke ~7% of glyph height. Added `MonoPen` and the `linja-pona` style (width 60,
 flat caps); built `fonts/sitelen-kalama-pona-linja-pona.otf/.woff2`; README and landing page,
 credited to jan Same & David A. Roberts.
+
+## 2026-12-20 — Extension: Sitelen Kalama Pona for nasin nanpa
+
+Measured from `Nasin nanpa - akesi.svg`: monoline ~11% of glyph height, round caps and dots. Style `nasin-nanpa` (MonoPen width 80, round caps); built `fonts/sitelen-kalama-pona-nasin-nanpa.otf/.woff2`; README and landing page, credited to jan Itan.
