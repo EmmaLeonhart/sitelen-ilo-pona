@@ -16,6 +16,15 @@ See the `queue-driven-workflow` skill (`.claude/skills/queue-driven-workflow/SKI
 
 ---
 
+## History before cleanvibe (backfilled from git log)
+
+- **2026-01-07 to 01-08** — Syllable glyphs extracted from "Sitelen Pona Sound Symbols.svg" into one SVG per syllable; nasal (-n) variants and consonant series vectorized (`uniform_syllables/`).
+- **2026-01-08 to 01-11** — Toki Pona Wikipedia / Wikidata coverage work: QuickStatements for Unicode code points, new Wikidata items (14 words, 11 orphan articles, 616 rare words and ligatures), P18 images, P1268, P11250 and en.wiktionary sitelinks.
+- **2026-02-07** — The font drawn in FontForge (`..sfdir/`), all 100 glyphs; repo cleanup; 540 Sitelen Seli Kiwen word SVGs extracted; composite SVG generator with cartouches; batch SVGs for Wikidata labels and tok.wikipedia articles; first downloadable OTF/WOFF2.
+- **2026-02-20 to 02-21** — Reorganized as a font-first repo (README, OFL license); weekly GitHub Actions pipeline from Wikidata; landing page, gallery and GitHub Pages; Sitelen Seli Kiwen credited and linked instead of shipped; output prefix renamed to "sitelen ilo pona".
+- **2026-06-06** — CI opted into Node 24. **2026-06-25** — styled 404 page.
+- Since then the weekly bot has regenerated `output/` each week.
+
 ## 2026-12-20 — cleanvibe onboarding started
 
 Onboarded with `cleanvibe clone` (cleanvibe v2.0.36). This is an
@@ -23,3 +32,10 @@ Onboarded with `cleanvibe clone` (cleanvibe v2.0.36). This is an
 the rest of this devlog from `git log`** (tagged releases, milestone
 commits, merged feature branches). After that, every finished queue item
 appends a new dated entry here.
+
+## 2026-12-20 — Project recorded; font-styles plan
+
+Committed the cleanvibe scaffold. Emma set the goal: a serif ("Times New Roman"-like) version
+of Sitelen Kalama Pona and extensions matching each Toki Pona font on Wikimedia Commons; planned
+into `queue.md`. Filled CLAUDE.md's description and architecture, backfilled this devlog, and
+added the goal to README.

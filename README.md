@@ -10,6 +10,9 @@ This repository also contains scripts that use
 (by KreativeKorp) to generate composite SVG images for Wikidata/Wikimedia Commons.
 That font is not part of this project.
 
+**In progress:** more styles of the syllable font: a typeset serif version, and versions
+drawn to match the Toki Pona fonts on Wikimedia Commons.
+
 ---
 
 ## Download

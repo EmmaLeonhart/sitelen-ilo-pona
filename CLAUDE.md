@@ -1,4 +1,4 @@
-# 
+# sitelen-ilo-pona (Sitelen Kalama Pona)
 
 ## Skills
 
@@ -15,10 +15,31 @@ step to the user by leaving its tab open (say which window) instead of closing i
 - **Updates source:** <https://cleanvibe.emmaleonhart.com/updates.md>
 
 ## Project Description
-_TODO: Describe what this project is about._
+Emma Leonhart's **Sitelen Kalama Pona**: a phonetic syllable font for Toki Pona. Each of the
+100 syllables (consonants '', m, n, p, t, k, w, j, l, s × vowels a, an, e, en, i, in, o, on,
+u, un) has its own glyph. The repo also generates "sitelen ilo pona" SVGs for Wikidata /
+Wikimedia Commons: Toki Pona labels written with word glyphs from Sitelen Seli Kiwen (by
+KreativeKorp, not part of this project: always link and credit it, never present it as ours)
+plus our syllable glyphs for names inside cartouches.
+
+**Current goal (Emma, 2026-12-20):** more styles of the syllable font. The existing glyphs are
+handwritten-looking. Make (1) a typeset serif version, "more like Times New Roman", and (2) for
+each Toki Pona font on Wikimedia Commons, an extension: our 100 syllables drawn in that font's
+style. See `queue.md`.
 
 ## Architecture and Conventions
-_TODO: Document key decisions, file structure, and patterns as they emerge._
+- `..sfdir/` — the font's FontForge glyph sources (`<syllable>.sitelen_kalama_pona.glyph`,
+  1000-unit em, ascent 800 / descent 200). This is the master for the current style.
+- `scripts/build_font.py` — builds `fonts/sitelen-kalama-pona.otf` and `.woff2` with fontTools;
+  syllables map to the Private Use Area from U+E100 in consonant-major order.
+- `uniform_syllables/` — one square SVG per syllable (`sitelen kalama pona - <syl>.svg`), used by
+  the SVG generator; `scripts/overwrite_svgs_from_font.py` refreshes them from the font.
+- `sitelen_seli_kiwen_svgs/` — word glyphs extracted from Sitelen Seli Kiwen.
+- `scripts/generate_sitelen_kalama_pona.py` composes one phrase; `batch_generate_svgs.py` and
+  `.github/workflows/generate-svgs.yml` regenerate `output/` weekly from Wikidata tok labels
+  (bot commits "Auto-generate sitelen SVGs from Wikidata [skip ci]").
+- `index.html`, `gallery.html`, `404.html` — the GitHub Pages site.
+- New font styles go under `styles/<style>/glyphs/` (100 SVGs named like `uniform_syllables/`).
 
 ## Long command series run in strict order
 When the user gives a long series of commands, treat it as a long series of commands to be
