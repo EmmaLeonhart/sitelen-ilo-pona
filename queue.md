@@ -22,9 +22,8 @@ Emma, 2026-12-20: everything made so far stays. The rows are featural series (p-
 serif must follow the originals' structure. Wikidata SVGs will be made in serif, sans serif and
 handwritten (the current one), possibly later in every style.
 
-1. **Check the other rows (m, n, l, s) against the originals.** Same comparison; fix structural misses only (where the shape changed, not just the style). Rebuild, send the comparison.
-2. **Sans serif style.** Decision (made in the loop, 2026-12-20, Emma's question unanswered): a dedicated "Sitelen Kalama Pona Sans" style, monoline with flat ends at a text weight (Helvetica-like), separate from the linja pona extension so each can change on its own. Build, README, landing page.
-3. **Wikidata SVGs in serif and sans.** Make `generate_sitelen_kalama_pona.py` / `batch_generate_svgs.py` take a syllable style (default: the hand-drawn `uniform_syllables/`), produce square syllable SVGs for serif and sans, and generate the extra sets into their own folders (file names marked with the style). Hand-drawn output unchanged. Nothing is uploaded to Commons. Check repo size before committing thousands of files; if over ~200 MB, record NEEDS-DECISION for Emma instead.
+1. **Sans serif style.** Decision (made in the loop, 2026-12-20, Emma's question unanswered): a dedicated "Sitelen Kalama Pona Sans" style, monoline with flat ends at a text weight (Helvetica-like), separate from the linja pona extension so each can change on its own. Build, README, landing page.
+2. **Wikidata SVGs in serif and sans.** Make `generate_sitelen_kalama_pona.py` / `batch_generate_svgs.py` take a syllable style (default: the hand-drawn `uniform_syllables/`), produce square syllable SVGs for serif and sans, and generate the extra sets into their own folders (file names marked with the style). Hand-drawn output unchanged. Nothing is uploaded to Commons. Check repo size before committing thousands of files; if over ~200 MB, record NEEDS-DECISION for Emma instead.
 
 ---
 

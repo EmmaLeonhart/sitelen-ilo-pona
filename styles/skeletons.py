@@ -136,8 +136,17 @@ def consonant(c, v):
     if v == 'o':
         return core + [('ring', width / 2, RING_Y)]
     if v == 'e':
-        return core + [('stroke', f'M -50 600 L {width + 40} 600', 'ball', 'beak-'),
+        # one bar curling down at its left end (the e feature, as in pe/te)
+        return core + [('stroke', f'M {width + 40} 600 L -20 600 C -110 600 -150 540 -115 480', 'flat', 'ball'),
                        ('stroke', f'M {entry_x} 600 L {entry_x} {entry_y}', 'join', 'join')]
+    if v == 'a' and c in 'mn':
+        # the tall arch reaches over and comes down onto the core: onto the middle stem of m,
+        # onto the top of n's arch (Emma's originals)
+        shift = 200
+        land_x, land_y = (180, 250) if c == 'm' else (115, 400)
+        L = shift + land_x
+        arch = ('stroke', f'M 0 0 L 0 360 C 0 660 {L} 660 {L} {land_y + 110} L {L} {land_y}', 'serif', 'join')
+        return [arch] + _shift(core, shift)
     if v == 'a':
         ctrl = (600 - 0.25 * entry_y) / 0.75
         arch = ('stroke', f'M 0 0 L 0 {entry_y} C 0 {ctrl:.0f} {ARCH_W + entry_x} {ctrl:.0f} '

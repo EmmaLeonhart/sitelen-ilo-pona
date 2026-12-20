@@ -143,3 +143,10 @@ Decision recorded in CLAUDE.md: Wikidata SVGs stay hand-drawn.
 with the cups below and the stem from the bar; ju/wu one big U whose right arm is the stem, with
 a short inner hook at the top (wu wider and flatter). All styles rebuilt; comparison in
 `styles/serif/compare-jw.png`.
+
+## 2026-12-20 — m, n, l, s checked against the originals
+
+Two structural misses fixed: in ma/na the tall arch now reaches over and comes down onto the core
+(onto m's middle stem, onto the top of n's arch), and every e form now has the curled bar (the e
+feature, as in pe/te). la, sa and the u forms already matched. All styles rebuilt; comparison in
+`styles/serif/compare-mnls.png`.
