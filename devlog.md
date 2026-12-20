@@ -150,3 +150,10 @@ Two structural misses fixed: in ma/na the tall arch now reaches over and comes d
 (onto m's middle stem, onto the top of n's arch), and every e form now has the curled bar (the e
 feature, as in pe/te). la, sa and the u forms already matched. All styles rebuilt; comparison in
 `styles/serif/compare-mnls.png`.
+
+## 2026-12-20 — Sitelen Kalama Pona Sans
+
+Emma asked for serif, sans serif and handwritten. Her question on whether the linja pona version
+could be the sans went unanswered, so I made the call: a dedicated sans, kept separate so each can
+change on its own. `SansPen` (slight contrast W 26 / t 62, flat ends, no serifs); built
+`fonts/sitelen-kalama-pona-sans.otf/.woff2`; README and landing page.

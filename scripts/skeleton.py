@@ -218,6 +218,23 @@ class BrushPen(SerifPen):
     tilde_scale = 0.7
 
 
+class SansPen(SerifPen):
+    """Text sans serif (Helvetica-like): slight thick/thin contrast, flat ends, no serifs or balls."""
+    name = 'sans'
+
+    def __init__(self, W=26, t=62, angle=0):
+        super().__init__(W, t, angle)
+
+    def end(self, tag, x, y, dx, dy, w):
+        return []
+
+    def dot(self, cx, cy):
+        return [circle(cx, cy, 52)]
+
+    ring_scale = 0.62
+    tilde_scale = 0.75
+
+
 class MonoPen(Pen):
     """Constant-width pen with a chosen end style, for matching geometric monoline fonts."""
 
@@ -238,6 +255,7 @@ class MonoPen(Pen):
 
 PENS = {
     'serif': SerifPen,
+    'sans': SansPen,
     'mono': Pen,
     'square': SquarePen,
     # Per-font extensions (research/commons-fonts.md): measured from each font's glyphs on Commons.
