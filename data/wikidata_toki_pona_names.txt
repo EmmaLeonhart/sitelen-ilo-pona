@@ -1093,8 +1093,8 @@ jelo
 toki Jolupa
 tenpo utala
 sitelen Pin In
-ma tomo Tesaloniki
 utala pi ma Wije
+ma tomo Tesaloniki
 kulupu utala ma pi ma Palata
 toki Awasa
 ma Iku
@@ -1204,8 +1204,8 @@ telo suli Antasiku
 nasin Joka
 ijo lili nanpa 7
 musi Ekesisi
-ma Ninsa
 pakala ma
+ma Ninsa
 wan sijelo ma
 ma tomo Sen Pa
 pilin pona
@@ -1384,8 +1384,8 @@ ma tomo Sensokowa
 Ana
 anpa
 mama meli
-ma Puse
 ma Ipalaki
+ma Puse
 ma Kawan
 telo suli Asiku
 telo
@@ -1479,8 +1479,8 @@ ijo lili nanpa 25
 olin
 ma Anwi
 sona pi lukin ala
-tenpo kiwen sin
 ma kipisi Seli
+tenpo kiwen sin
 ma kipisi Sanpilan
 ma Najowelo
 kiwen ko tan ko kasi en telo pimeja
@@ -1619,8 +1619,8 @@ ijo lili nanpa 36
 kulupu Soni
 ma tomo Pijonjan
 toki ilo Sawesi
-ma lili Sasika
 mute moku
+ma lili Sasika
 toki mama
 majuna
 jan Sa Tawin
@@ -1860,8 +1860,8 @@ telo suli Inli
 lanpan
 musi Pokemon Lupi en musi Pokemon Sapaja
 tenpo sike ale
-ijo pi pana pilin
 kulupu moku
+ijo pi pana pilin
 jan pimeja
 lawa toki
 tenpo seli
@@ -1958,8 +1958,8 @@ tenpo sike nanpa 2023
 akesi suli tan musi
 nasin sewi Pawa
 telo suli
-jan Paton
 lawa pi kulupu nasin
+jan Paton
 Elisabet
 pan palisa lili
 toki Nosi
@@ -1993,8 +1993,8 @@ akesi Anpitoma Mesikanun
 laso loje
 jan Sewan Taka
 tenpo Alowin
-jan Okusi
 ma Nimuluse
+jan Okusi
 wan nasin sike
 tawa ma
 sitelen Katakana
@@ -2133,8 +2133,8 @@ toki Iloko
 suwi pimeja
 nasin sitelen Katelo
 ma tomo Epanwi
-utala pi tenpo sike ale
 soweli suwi lape pi kasi suli
+utala pi tenpo sike ale
 ma tomo Sokopalu
 ma Likulija
 ko kiwen
@@ -2232,8 +2232,8 @@ tenpo kiwen
 ma suli Monko
 ma tomo Kosajeli
 jan Atan
-ilo pi pona lukin
 ma Walisi en ma Putuna
+ilo pi pona lukin
 ma tomo Pelaku
 sitelen Mona Lisa
 musi League of Legends
@@ -2269,8 +2269,8 @@ kulupu Walu
 telo ko
 jan Sawi Posonalu
 ma Kalapija
-mije pi palisa unpa ala
 pipi suno
+mije pi palisa unpa ala
 kulupu toki Ju
 lipu pi jan lawa pi sike wawa
 tenpo kiwen sinpin
@@ -2293,8 +2293,8 @@ nasin mun walo
 soweli pi lawa sewi
 lipu Ekisanta
 ma tomo Kitaja
-nasin sewi Pon
 musi Pokemon Aka en musi Pokemon Mitoli
+nasin sewi Pon
 ma tomo Panton
 jan Simun Po
 ma lon poka pi telo Mesitelane
@@ -2330,8 +2330,8 @@ kiwen sijelo
 ma tomo Tonpopa Kunisa
 kiwen
 meli olin lawa
-ma pi telo ala
 ma Make
+ma pi telo ala
 lipu open pi lipu Wikimesija
 jan Simi Kata
 ma Sisilija
@@ -2340,8 +2340,8 @@ ma tomo Siki
 wawa suno lon ijo lili
 jan Lesi Kaka
 jan Kaka
-tenpo pini majuna
 ma palisa Anatolu
+tenpo pini majuna
 ma Najaka
 ma Kakasija
 alasa nasin
@@ -2369,8 +2369,8 @@ kalama
 soweli tawa
 ma Tukola
 ma tomo Jonako
-ma lili Owaju
 jan Imanuwe Kan
+ma lili Owaju
 telo suli Misikan
 jan Iko Tawinki
 ma tomo Nukolo
@@ -2391,17 +2391,17 @@ kulupu esun Sanson
 tomo sewi pi jan sewi Petu
 ma lili Awawi
 toki Weneto
-ma tomo Awakalijente
 jan Pensamin Pankin
+ma tomo Awakalijente
 ilo Sito
 ma tomo Sinojuse
 kon Kami
 nasin mama
 ma Unpija
 kulupu Kepute
+ma tomo Asawa
 soweli Miki
 toki Ito
-ma tomo Asawa
 ma tomo Sansun
 ma lili Nopa
 kipisi pi ma Sesesele
@@ -2430,8 +2430,8 @@ ma suli
 ma lili Alesansija
 unpa
 toki Kalalinuna
-jan San-Po Sate
 ma tomo Susejawa
+jan San-Po Sate
 ijo lili nanpa 2
 jan Wekiliju
 jan sewi Kanesa
@@ -2461,8 +2461,8 @@ toki ilo Luwa
 ma Elopa insa
 ma Pomose
 ma lili Kosensa
-lipu Siwina Komesija
 ma tomo Kelu
+lipu Siwina Komesija
 jan Nikola Kopenike
 sitelen lape monsuta
 ma tomo Sukapumi
@@ -2481,8 +2481,8 @@ toki luka Mewika
 ma Nomansi
 jan lawa nanpa tu
 monsuta
-ma anpa ike
 jan sewi Minewa
+ma anpa ike
 pilin monsuta
 supa tomo anpa
 ma Kalu
@@ -2493,8 +2493,8 @@ toki mama Keman
 sike
 nasin telo Nile
 ma lili Sasali pi tenpo pini
-lipu Mawapalatan
 toki Ili
+lipu Mawapalatan
 toki pi ma Pali
 ma Elopa pi open suno
 musi sike
@@ -2544,8 +2544,8 @@ nasin telo Misuwi
 jan Sansaka Kuso
 ma Nowajasinla
 ma tomo Modra
-jan Simon Poliwa
 toki Intelinwa
+jan Simon Poliwa
 kulupu toki Sami
 musi Manka
 musi Amanka
@@ -2606,15 +2606,15 @@ musi Sipin Junipa
 ma Lapanuwi
 ma Lijo suli
 lipu pi jan Kikote pi ma La Mansa
-kulupu:User zh-Hans
 wile tawa
+kulupu:User zh-Hans
 sijelo supa palisa
 pan
 telo Mamala
 toki Epanja pi ma Epanja
 jan Emanu Makon
-soweli Usite
 sitelen E
+soweli Usite
 mun Popo
 sike supa kiwen
 ma lili Awelino
@@ -2642,8 +2642,8 @@ kulupu toki Lowan
 toki luka Juke
 nasa lawa
 kule pi open wawa
-ma tomo Kalapa
 jan Lejona Ole
+ma tomo Kalapa
 sitelen U
 jan Nikolo Makijaweli
 toki Sasa
@@ -2659,13 +2659,13 @@ jan Tupa Saku
 ma tomo Tasimalaja
 palisa lawa
 toki ilo Ko
-jan Alesanta Amiton
 ma tomo Telitama
+jan Alesanta Amiton
 jan Asikilo
 telo Iwi
 telo Paka
-toki Asuwa
 ma lili Tewiso
+toki Asuwa
 ma telo Ponejo
 sitelen lape
 nasa la tawa e ilo tawa
@@ -2681,8 +2681,8 @@ waso kule
 ma Isale en ma Pilisin li utala
 toki luka Sensa
 ma tomo Palikesi
-toki Sinakola
 kulupu Pantansonjontan
+toki Sinakola
 ma Wepi
 musi Ma Lito Poni
 toki pi tenpo pini weka
@@ -2696,26 +2696,26 @@ mun Kaliso
 ma Alapi
 ma lili Koseto
 ijo lili awen pi wawa linja
-jan Sen Ku
 ma lili pi nasin Regione lon ma Italija
+jan Sen Ku
 len pi ma Mewika
 ma lili Mawi
 toki Awawi
 jan Mewilin Mono
-nimi Jan
 kili Alijun Pitulosun
+nimi Jan
 sitelen I
 ma tomo Sakaja
 jan Pili Olite
 jan sewi Okuninusi
 sitelen Anuko
 kulupu pi ma telo Wawaju
-toki Epanja pi ma Mesiko
 ma lili Pelusa
+toki Epanja pi ma Mesiko
 nasin pi jo jan lon ma Mewika
 ma Okinawa
-jan Toma Esison
 jan Pile Ke
+jan Toma Esison
 jan Maku Aweju
 toki Kapile
 sitelen Pekin Pa
@@ -2750,8 +2750,8 @@ waso meli Gallus gallus domesticus
 ma lili Topeko
 nasin telo
 lili ale pi sona selo
-jan Susi Kalan
 ma Pantelen
+jan Susi Kalan
 jan Masin Kosesi
 kulupu Usi
 jan So Owe
@@ -2812,8 +2812,8 @@ linja pi ilo sona
 laso mun
 olin pilin
 ilo Apon
-ken pi pilin insa
 ma lili Leko
+ken pi pilin insa
 kipisi ma Wakikun
 ma kulupu Towen
 nasin pi moku pona
@@ -2823,19 +2823,19 @@ toki Sitakon
 jan Enliko Pemi
 ilo li lon e sitelen tan ilo
 ma lili Asi
-pini ala
 sona pi ijo telo tawa
-kipisi Popinsi
+pini ala
 kulupu Mesika
+kipisi Popinsi
 ma lili Weseli
 ma tomo Numake
 ma lili Lese
 sijelo tomo sinpin
 namako pi selo kasi
-jan Wisa Pamen
-soweli pi palisa lawa wan
-jan San Atan
 linja monsi
+jan Wisa Pamen
+jan San Atan
+soweli pi palisa lawa wan
 jan Awitopane
 jan Salomon
 ma lili Italija lon ma suli Loma
@@ -2852,8 +2852,8 @@ ma tomo Nakeso
 ma lili Ekitu pi ma Loma
 ma tomo Nukuwalopa
 ma lili Nukolo
-sitelen tawa Nijan Senesi Ewankelijan
 tenpo kiwen sinpin monsi
+sitelen tawa Nijan Senesi Ewankelijan
 ma lili Kaseta
 ma palisa Jukatan
 ma lili Posinone
@@ -2897,8 +2897,8 @@ utala musi seli pi ma ale pi sike suno 2024
 ma tomo Nowi
 ma insa Onposo
 kulupu:User hu
-pali tan pilin ante tawa lipu lawa pi jan weka tan tomo pi jan ike
 ma tomo Pankulu
+pali tan pilin ante tawa lipu lawa pi jan weka tan tomo pi jan ike
 ma tomo Pijalemosa
 kon sewi jan
 toki Kan
@@ -2907,10 +2907,10 @@ ma lili Katansalo
 soweli nena sinpin
 ma tomo Kuwatu Santelena
 ma tomo Tenpijo Pasanja
-pilin
 nena ma Eken
-jan Nikola Tesa
+pilin
 ma Man
+jan Nikola Tesa
 ma Luson
 ma tomo Kulajosi
 kulupu toki Keman
@@ -2925,13 +2925,13 @@ nasin pali pi ijo lili
 ma lili Witepo
 nasin mije
 ma tomo Esa
-ma Kijusiju
 ma insa Silipon
+ma Kijusiju
 nasin telo Amasona
 ma insa Sijami
 ma lili Anteka
-nasin telo Lena
 jan pi tomo ala
+nasin telo Lena
 ma lili Inpelija
 ma lili Pijela
 toki Amala
@@ -2955,8 +2955,8 @@ jan Ape Sinso
 toki Silosi
 ma tomo Toja
 lawa pi anpa ala
-lipu sona pi sike ijo
 ma tomo Pasuka Soto
+lipu sona pi sike ijo
 jan Ekite
 lipu 1984
 pakala
@@ -2975,13 +2975,13 @@ sitelen S
 ma tomo Wanakuwato
 sitelen B
 kulupu Elijo E Le Solije Tese
-mu open
 ma Pansapi
-sitelen Tami
+mu open
 ma tomo Polu
+sitelen Tami
+ma tomo Osijeli
 kili lili lawa
 ma lili Maselata
-ma tomo Osijeli
 sitelen Keme
 kon lon
 toki Pankopowensa
@@ -2993,8 +2993,8 @@ kipisi ma Walawala
 sinpin
 jan Se Inwen
 ma lili Sapona
-ma Tawansinsuju
 ma lili Akoli Piseno
+ma Tawansinsuju
 ma lili Luka
 toki Napejo
 ma Katata
@@ -3021,8 +3021,8 @@ jan kili
 ma tomo Pikawin
 lipu Wikipesija pi toki Linpu
 ilo sitelen
-jan Peta Lawen
 toki Kaka
+jan Peta Lawen
 jan Elon Ma
 toki Latan
 sitelen wan toki
@@ -3052,8 +3052,8 @@ tomo suli pi ma tomo Papili
 lipu sewi Tanaka
 ma lili Leso Kalapija
 ma tomo Lete
-kulupu Talipan
 kulupu Juniko pi sitelen Pali
+kulupu Talipan
 lipu Wikipesija pi toki Kalike
 ma tomo Lowa
 ma tomo Kowowa
@@ -3061,8 +3061,8 @@ sitelen M
 ma lili Sijena
 ilo Kulon
 ma lili Losi
-ilo nasa
 kulupu:User no
+ilo nasa
 ma tomo Kelinton
 ma Ekuwesija
 ijo lili kama
@@ -3087,22 +3087,22 @@ sitelen tawa pi tenpo ni
 ma lawa pi ma insa pi ma Kanata
 jan unpa
 ijo lili pi wan awen
-jan Insila Kansi
 sitelen T
+jan Insila Kansi
 jan Nowa
 nena pi jan lawa Opa
-jan Wilijan pi lanpan ma
 ko kon
+jan Wilijan pi lanpan ma
 tenpo kulupu suli pi toki Epelanto
-ilo nanpa wawa
 nanpa 20
+ilo nanpa wawa
 ma lili Polonja
 jan Sima Sijan
 kulupu toki Semi
 jan Kulosawa Akila
 toki Ajenu
-jan Mako Sotan
 ma lili Aleso
+jan Mako Sotan
 leko tomo pona
 lipu "tenpo pimeja luka luka ale wan"
 pali pi uta wile
@@ -3126,29 +3126,29 @@ jan Mako Polo
 kulupu Mojen
 jan sewi Ukanomitama
 jan Se Kewala
-ma lili Isenja
 jan lawa Akisito
+ma lili Isenja
 mije en meli en tonsi la ala
 toki ilo Ake
 telo Koka Kola
 sitelen tawa Pelejewana
-ma insa Puwakata
 nasin telo San
+ma insa Puwakata
 ijo lili pi taso ala
 telo suwi
 toki pi ken jan pi ma ale
 tomo sewi Kasiman
 jan Tewi Tenan
 kulupu Lamusitan
-nasin sewi Sekepenwatonikasenjewa
 sitelen V
+nasin sewi Sekepenwatonikasenjewa
 sitelen J
 ma Papuwa
 pakala pi moku lili
 sitelen Z
 kulupu:User uk
-ma lawa suli
 suno ala
+ma lawa suli
 ma tomo Asin
 jan Malijo Waka Losa
 toki lawa
@@ -3188,8 +3188,8 @@ ike
 ilo kon pi supa pali
 ijo lili
 ma Kan
-sitelen K
 ma Akapa
+sitelen K
 ma lili Wenesija
 pali:o toki pona
 nanpa 100
@@ -3204,12 +3204,12 @@ telo kili
 toki Noman
 ilo Siko
 toki Tuwa
-kulupu ma Alapi
 toki Leki
+kulupu ma Alapi
 kulupu:User pt
-ilo Telekan
-pipi palisa telo
 jan Ano Itejaki
+pipi palisa telo
+ilo Telekan
 ma Ki
 sona pi sama lon
 ma nanpa
@@ -3218,22 +3218,22 @@ sona pi kulupu nasin
 sitelen Asuki
 telo Sintu
 ilo pi tawa mute pi wan lili
-kili pi loje jelo
 nasin kepeken pi sitelen toki
+kili pi loje jelo
 sike mama waso
 nanpa sike
 ma lili Pisa
 jan Lomulu
-kala pi noka lawa
 telo linja Molawa
+kala pi noka lawa
 jan Olosime nanpa wan
 nasin telo Newa
 lon
 ma lili La Pesija
 jan On I
 jan Pele
-selo pi palisa mute
 ma tomo Lapa
+selo pi palisa mute
 kama sewi (nasin sewi Isilan)
 jan Tesi Ki
 ko walo pi weka seli suno
@@ -3249,18 +3249,18 @@ lon
 nasin telo Wiseta
 kulupu Minojan
 mama mama mama mama
-jan Akamenon
 lipu Pitu
+jan Akamenon
 jan Sasin Tuto
-tenpo suno pi jan pali pi ma ali
 sitelen P
+tenpo suno pi jan pali pi ma ali
 ma insa Kuninan
 jan lawa Kulu nanpa tu
+nasin pi lawa kasi
 musi Sansi
 kulupu:User cs
-nasin pi lawa kasi
-tawa pi wawa linja
 ma meso pi jan Tokin
+tawa pi wawa linja
 toki Samowa
 ma San Pansiko Kanpese
 jan Ma Wepe
@@ -3271,8 +3271,8 @@ ma tomo Linsi pi ma Antewijo
 supa tomo
 toki Potuke pi ma Potuke
 mani Linki pi ma Malasija
-ma lili Poli Sesena
 pali ike tawa sewi
+ma lili Poli Sesena
 soweli Kupitu
 ma telo Tonatapu
 ijo #2 li ijo #1 e ijo #3
@@ -3287,6 +3287,7 @@ toki sewi
 kiwen jan pi ken ale
 kili pi selo waso
 toki Apala
+nimi pi wile sona
 jan Sijan Sijesi
 toki Milande
 ma lili Lowiko
@@ -3317,14 +3318,14 @@ laso
 jan Lese Taje Etokan
 jan Tanije
 kulupu toki Tuki
-jan Kin Isan
 sitelen tawa Pen 10
+jan Kin Isan
 jan sewi Olo
 ilo Pin
-tawa sewi nanpa wan
 ma lili Akisento
-ma Mesija
+tawa sewi nanpa wan
 soweli Pikasu
+ma Mesija
 ma tomo Pasisanke
 jan Walosimi Selensi
 jan Enwi Kisinsa
@@ -3362,22 +3363,22 @@ nasin lon
 ma tomo Akila
 soko sewi
 sike lili kon li lon telo moku lete
-nasin misikeke Ajuweta
-sitelen nanpa pi leko walo pimeja
 toki Ekematula
+sitelen nanpa pi leko walo pimeja
+nasin misikeke Ajuweta
 jan Mise Opama
 jan Pepa en soweli Kawa
 kulupu:User id
 ma Mintano
-tomo Kejankijo
 palisa pi meso sike
 toki Tulu
+tomo Kejankijo
+ma lili lon ma Italija lon tenpo pini
 ma lili Masa Kalala
 ma Utopija
-ma lili lon ma Italija lon tenpo pini
 ma insa Tasimalaja
-jan sewi meli Isanami
 mani Peso pi ma Mesiko
+jan sewi meli Isanami
 ken ala moku
 nena Mana Keja
 sitelen Soweli Lawa
@@ -3406,8 +3407,8 @@ musi Tetasu
 toki lon poka moli
 kon pi kiwen kama
 kulupu Kana
-jan Enan Kote
 toki Kalakapa
+jan Enan Kote
 lipu nimi Opo pi toki Inli
 jan sewi Sukunapikona
 ma pan Kin
@@ -3422,15 +3423,15 @@ ma Sentowamelika
 sitelen Sinkeki No Kosin
 ilo Masoton
 jan Kin Soni
-suli sewi jan
 jan Ijopo
+suli sewi jan
 moku Susi
 ma tomo Enpapane
 toki Usinakusi
 tenpo kulupu Ijoko
 akesi Siselato
-ma tomo Miton
 jan Anipa
+ma tomo Miton
 jan sewi Pama
 ante
 nanpa pi nasin tu
@@ -3445,8 +3446,8 @@ lipu Patu
 jan sewi Wesile
 kulupu toki Nijukini
 toki Maseluni
-utala suli
 wile
+utala suli
 jan Wasa Tali
 pali:tomo toki
 ilo luka
@@ -3457,9 +3458,9 @@ ala pi ma lawa
 musi Siweliseson
 jan pi toki Ito
 ilo kon pi lawa lupa
-ma Mewika la lipu pi kama ante
-ma lili Limini
 nanpa pi ma ale Kinesu
+ma lili Limini
+ma Mewika la lipu pi kama ante
 ma lili Talanto
 suno
 ilo Tanpa
@@ -3467,16 +3468,16 @@ ma Kinsi
 toki Awasi
 ilo Wisa
 jan Alonso Kikano
-Toni Morrison
 ijo noka nanpa 1 en ijo noka nanpa 8 li wan
+Toni Morrison
 jan Sa Mena Ken
 ilo mun Nujowison
 kulupu:User sk
 ma tomo Lekapi
 jan Owen Kentu
 sona pi ante tawa
-sitelen Q
 tomo tawa lon telo pi jan Nowa
+sitelen Q
 jan Osu pi wawa nasa
 sitelen pi mu pini
 jan Ko Kopeni
@@ -3488,16 +3489,16 @@ wile ijo
 musi Opa
 kulupu Kino pi kalama musi
 lupa monsi
-toki ilo Siku
 jan lawa Kale Kusa
+toki ilo Siku
 soweli Tuwala Sapako
 pali ike
 jan moli
-toki ilo Kotolin
 ma Ililija
+toki ilo Kotolin
 ma lili Wipo Walensija
-kulupu:User es
 ma pi alasa sona pi sona lon pi ma Palata
+kulupu:User es
 lipu Talo
 ma tomo Isaka
 utala pi ma Nomansi
@@ -3538,45 +3539,45 @@ pilin
 ma tomo suli lon ma Italija
 jan Nansi Pelosi
 toki luka Katala
-tomo Ta Maja
 kulupu Wapeli
+tomo Ta Maja
 waso Toto
 musi pi ko Kapi
 toki Tona
 jan Ipelija
-sitelen musi suli Kalewala
 jan soweli Mekan
-mama mama
-nena lili pi pilin pona unpa
+sitelen musi suli Kalewala
 ma tomo Sataloju
+nena lili pi pilin pona unpa
+mama mama
 nasin nanpa Lasina
 pona nasa
-kulupu:ma Tosi
 mani Lila pi ma Tuki
+kulupu:ma Tosi
 ilo mun Wajesa nanpa wan
 sitelen Luno
-nasin Wisinu
 ilo Nukewan
-jan Kaleno
+nasin Wisinu
 nasin kulupu pi lawa mije
 nasin pali pi jan Pu
-toki pi ma ante
+jan Kaleno
 toki Wemesoli
+toki pi ma ante
 ma lili Kotone
 ma lili Pali
 toki Lasena
 ma Makolonija
 telo suli Nopasipi
 jan Petan Meje
-palisa tomo
 tenpo pini pi ma Kanata
+palisa tomo
 pona moku
 ma Ise pi ma Nijon
-jan ike
 mani anpa
+jan ike
 toki Najowelo
-jan Mawasi Muwama
 jan Jakonson
+jan Mawasi Muwama
 jan Kesin Sene
 ma tomo Amasan
 nasin lawa ma la tenpo pini li suli
@@ -3602,8 +3603,8 @@ nasin pi mama sewi mute
 toki luka Tosi
 tomo sewi Sakata Pamilija
 ilo telo
-nasin pi toki tu wan
 jan Kin Sonun
+nasin pi toki tu wan
 ilo pi weka jaki
 ma tomo Lijojan
 musi Mape
@@ -3613,32 +3614,32 @@ toki Sejesenesetose
 tenpo pimeja pi kalama ala
 toki Ansi
 jan Lewi Sanka
-ma sijelo Pali pi ma Tawan
 nena Ketu
+ma sijelo Pali pi ma Tawan
 jan Atan Mi
 ma tomo Sawi
 jan Nukasi
 ma lili Pemo
 kulupu jan Tami
 ma Pili
-jan sewi Simu
-ma Kuli
 sitelen pi kipisi nimi
+ma Kuli
+jan sewi Simu
 jan li utala e tomo lawa pi ma Mewika lon tenpo sike 2021
-jan sewi meli Konopanasakuja
 kulupu Aidu
+jan sewi meli Konopanasakuja
 ijo wile kili
 ma tomo Tokali
-ma tomo Mesiko-Tenosilan
 telo walo unpa
+ma tomo Mesiko-Tenosilan
 ma wawa
 kulupu:jan pi sitelen toki
 ijo Suna
 jan sewi Pawasi
 telo suli Witowija
 lipu suli pi toki Epelanto
-nasin len musi
 jan Wopo-Anton
+nasin len musi
 jan Soko Witoto
 Thomas & Friends
 nasin sitelen Olija
@@ -3651,16 +3652,16 @@ ilo tawa supa
 nasin pi lawa sewi
 musi Pota
 jan Maki Ponsono
-jan Se Peso
 jan Sinsiwan
+jan Se Peso
 nasin pi mama sewi wan
 ijo QSOX1
 jelo selo
 jan Siwija Pina
 ma tomo Tapin
 toki sewi pi mama mi
-kulupu:ma Mewika
 ma kipisi Seki
+kulupu:ma Mewika
 ma Etulija
 toki ilo Eta
 ilo kalama Kamelan
@@ -3686,24 +3687,24 @@ toki pi sitelen Lasina ala kepeken sitelen Lasina
 jan Nikola Matulo
 kulupu:misikeke
 kalama musi Api Lo
-jan Susi Bata
 kulupu toki Tawita
-jan lawa Nalusito
-ma lili Paputa
+jan Susi Bata
 ala
 sitelen tawa Metopoli
+jan lawa Nalusito
+ma lili Paputa
 jan Jan Silesen
 leko Lupiko
 nimi pi toki sin ni li tan toki ante
 ma tomo Sanwelepusukuwinkisikokelekuwelentolopusulantasilijokokokoko
 ale pi linja tu wan
 ma Sinano pi ma Nijon
-ma tomo Mewijon
 linja sike lon sike ma
+ma tomo Mewijon
 telo namako suli
-weka pi kiwen wawa
 ma tomo Mikene
 ma Kanan
+weka pi kiwen wawa
 kulupu ma utala pi telo Alansi lete li utala tan sewi e ma Jukolawija
 ilo unpa
 tenpo 64
@@ -3711,44 +3712,44 @@ jan Apensen en jan Mu
 jan Tewi Poto Wali
 sinpin Sansen
 jan sewi Amon
+kulupu:lipu ni o weka
 jan Linu Tuwa
 toki Ilimotu
-kulupu:lipu ni o weka
-sitelen Kanan
-toki Patuwa pi ma Sameka
 ma tomo Lilin
-wile poka
+toki Patuwa pi ma Sameka
+sitelen Kanan
+ma tomo Tasakala Sikotenka
 ma tomo Setuma
 kulupu Pali Pu pi sike noka
-ma tomo Tasakala Sikotenka
-ilo sike pi kon tawa
+wile poka
 laso loje
+ilo sike pi kon tawa
 ilo Asune Miku
-nasin pi kulupu utala
 ​ma tomo Sijosuwa
+nasin pi kulupu utala
 jan li wile e jan lawa pi ma Mewika lon tenpo sike 2024
-ma Sonko (kon ante)
 kulupu Olimeka
+ma Sonko (kon ante)
 toki Pilama
 pali:poki pi kama sona
 toki ilo Wisupesi
 kipisi:poki sona ma
 toki Kosi
-ma palisa pi ma Anku pi ma Soson
 ma Jewipe
+ma palisa pi ma Anku pi ma Soson
 sitelen tawa pi kulupu Winx
-jan sewi Kasiman
 telo suli ma
-ma tomo Onposo
 kon lon tenpo
+ma tomo Onposo
+jan sewi Kasiman
 jan sewi Kakutusi
 toki Pawi
+suwi
 jan lawa Pili
 akesi Kosila
-suwi
-jan sewi Le
-jan Ameliko Wepusi
 kulupu Sawa
+jan Ameliko Wepusi
+jan sewi Le
 kipisi:lipu Wikinanpa
 sona lon
 nena tomo
@@ -3762,8 +3763,8 @@ jan sewi meli Isikisima
 jan Jesajaju
 insa ma Aki
 jan pi mama mama sama
-sike pi sewi mun
 jan Ali Kamene
+sike pi sewi mun
 telo sijelo kasi
 toki Wata
 jan sewi Amenokojane
@@ -3773,8 +3774,8 @@ tomo sewi Totawi
 ma kipisi pi ma suli
 ilo Pokalo
 nasin nanpa
-jan sewi Omononusi
 jan sewi Kotosilonusi
+jan sewi Omononusi
 ma Maketonija
 soweli tomo
 kulupu:soweli
@@ -3785,14 +3786,14 @@ nimi toki pi ijo wan
 sitelen tawa Seku
 nanpa nasin
 sewi Jawe
-soweli Wini Pu
 sitelen tawa Suwasipa
+soweli Wini Pu
 lipu Tepitaka Pali
 ma Pelinkenta
 ken nasa
 toki Nenesi
-toki luka Alan
 mu pini pi poka kiwen
+toki luka Alan
 ijo lili ike pi pali wawa
 ma Ki pi ma Nijon
 kulupu:User fr
@@ -3800,33 +3801,33 @@ jan sewi suli mije Saluta
 musi Telawija
 toki ni la nimi li kama ala wan
 toki Komo
-kulupu:User de
 kulupu:sona lon
+kulupu:User de
 jan sewi Niniki
 nasin sijelo
 jan Suwato
 ilo Nikoniko
 kulupu pi mun seli
-ma Molawa suli
 selo
-ma Kape
+ma Molawa suli
 toki Elepen
 kulupu:nasin telo
-nasin sewi Watapawi
+ma Kape
 pilin wawa unpa
+nasin sewi Watapawi
 mu pini pi nena kon
-waso alasa
 toki ilo nasa
+waso alasa
 kiwen Oseta
 jan Kuwalimi
 toki Wesu
-kulupu:ma lawa
 soweli poki
+kulupu:ma lawa
 ma tomo Kutowe
 kulupu ma Senken
 nasin sewi pi jan Mani
-jan Ape pi ma Wasutena
 mu pini pi sewi kiwen
+jan Ape pi ma Wasutena
 ma lili Sijete
 len Sali
 kala ko
@@ -3840,8 +3841,8 @@ ma Kosa Santen
 kulupu pi wan ilo pi ma ale
 kulupu toki Maja
 ma Kosuke pi ma Nijon
-ma Jamasilo pi ma Nijon
 jan Ansi Penan
+ma Jamasilo pi ma Nijon
 jan olin
 К
 jan Ipin Katun
@@ -3850,31 +3851,31 @@ kulupu toki Sonko
 leko tomo
 jan sewi Ojamakui
 jan Susi
+moli suli pi ma tomo Nansin
+ilo Potoso
 jan Penito Wale
 ma Suluka pi ma Nijon
-ilo Potoso
-moli suli pi ma tomo Nansin
 jan Pelisaliju
 kulupu pi ilo Siko
 mu pini pi sewi ko
 ma Tosi pi poka lete
 jan O Si Min
-soweli pi noka tu
 toki Tapawenjo
+soweli pi noka tu
 sinpin
-ma Kalima pi ma Nijon
 kala Mola Mola
-musi Selete
+ma Kalima pi ma Nijon
 kulupu:User tr
+musi Selete
 tawa anpa
 ma Kasusa pi ma Nijon
 jan Wito Sowi
 wile lon
-kulupu:ma Juke
 mama mama mama mama mama
-akesi Kemi
-kule sijelo
+kulupu:ma Juke
 ma Simosa pi ma Nijon
+kule sijelo
+akesi Kemi
 jan sewi Awijalu
 mun Mima
 toki Sintalin
@@ -3884,9 +3885,9 @@ jan Jojusawa
 lipu lawa nanpa wan pi ma Epanja
 sitelen
 ma Owali pi ma Nijon
-jan So Solo
-sitelen pi pilin wawa
 ijo pi sinpin tu tu pi palisa luka wan pi nena tu tu
+sitelen pi pilin wawa
+jan So Solo
 kulupu:nasin sewi pi jan Jesu
 ma Kolasun
 jan sewi Takemikasusi
@@ -3894,16 +3895,16 @@ toki Kowito
 ma insa Tonpu
 jan Wi Sen
 sitelen tawa La La Lan
+ijo pali pi lipu Wikitata
 ma Jamato pi ma Nijon
 ma Esisen pi ma Nijon
-ijo pali pi lipu Wikitata
 jan Wela Lupin
 kulupu:nasin jan
 jan Sesi Siwe
-jan Kopin Pu
 kulupu:ma Netelan
-ma Simotuke pi ma Nijon
+jan Kopin Pu
 sitelen Tana
+ma Simotuke pi ma Nijon
 palisa pi ante tawa
 ma telo Lito Si Wenesija
 kulupu:tenpo pini
@@ -3912,13 +3913,13 @@ jan Son Pon
 tenpo pi ma utala lon ma Sonko
 kulupu toki Anli
 lipu pi tenpo kama ken
-ilo kon lawa Awiku
-jan sewi suli Tojoke
 tomo nena pi jan Kupu
+ilo kon lawa Awiku
 ma lili Pato
+jan sewi suli Tojoke
 kipisi:poki sona
-ma tomo Wilasimisu
 jan Pasa Alasa
+ma tomo Wilasimisu
 sijelo tomo pi sinpin nena sama luka tu wan
 ma tomo Sesija
 ma lili Sukowa
@@ -3927,8 +3928,8 @@ kulupu:esun sona
 lipu pi jan Konpusi
 ma tomo Wiso Sowi
 esun Lili
-jan Koke Wa Sono
 ma lili Akisento
+jan Koke Wa Sono
 ale pi nasin ante tu
 nimi pi jan suli moli
 ma lili lon ma Italija
@@ -3942,9 +3943,9 @@ ma lili Molota
 akesi Silanosalu
 kulupu:tan sona ala
 nasin telo Sisola
-kulupu:soweli pi nena mama
 kulupu:tenpo mun
 toki Pataka
+kulupu:soweli pi nena mama
 laso nasa
 ante nanpa kiki
 kulupu:ma Nijon
@@ -3971,76 +3972,76 @@ akesi poki pi noka loje
 musi QI
 jan sewi Sete
 kulupu mama sin
+jan Jekeseke
 toki luka Losi
 ma tomo Futu
-jan Jekeseke
 tenpo suno musi pi tenpo mun nanpa tu tu
 toki Selan
-ilo Koto pi pali musi
 sitelen Pi
+ilo Koto pi pali musi
 kulupu:ma Osijanija
 musi Antateje
+wan mu
 ma lili Mesijo Kanpitano
 jan Pusipa
-wan mu
 musi Angry Birds
-toki ilo Te
-jan Nasi Asin Mukama Umajun
 jan Sese
+jan Nasi Asin Mukama Umajun
+toki ilo Te
 jan sewi Kasikeja
 jan Apaku
 kulupu:kalama musi
 sitelen tawa Ulutolaman
 ma lili Paleta Ansija Tani
 ma lawa Akate
-sike
 ma lili Opija Tenpijo
+sike
 jan Ante Sesiju
-jan Pajan-Tonson
 toki Kenja Kipen
 len kute
+jan Pajan-Tonson
 sitelen tawa "jan taso li lon tomo"
 nasin sitelen ken pi ma Apika
 jan Isajama Kasime
 kulupu pi kule olin
 jan Toby Fox
 ma Kita pi ma Nijon
+mu pini pi lon kiwen
 toki Ilula
 ma tomo Sukowa
-mu pini pi lon kiwen
 ma Kaje pi ma Nijon
-ma Tewa pi ma Nijon
 waso Ta
+ma Tewa pi ma Nijon
 ijo Asula
 toki ilo Kopolo
-kulupu:ma Apika
 nasin ilo ActivityPub
+kulupu:ma Apika
 ma Kiko pi ma Nijon
 toki luka Sumi
 jan An
 jan Sunsu
-ilo tawa pi sike tu
 ma tomo Witen
 telo suli pi ma Amelika lete
+ilo tawa pi sike tu
 ma lili Kolisija
 ma Sunta suli
-nasin pi toki utala
 pilin monsuta pi nanpa luka luka tu wan
+nasin pi toki utala
 toki pi kulupu Jejusi
 tu pi wan lili awen
 kulupu:nasin sewi Puta
 jan sewi Takamimusupi
-jan sewi Amenosipomimi
 toki Isola
-musi Pokemon Aka en musi Pokemon Mitoli
+jan sewi Amenosipomimi
 lipu wile tan nasin pi pali kulupu
+musi Pokemon Aka en musi Pokemon Mitoli
 ma lili Asota
 ma Sakami pi ma Nijon
 mun Ameja
 jan Selija Ku
 ma lawa Kolasun
-ma Kitasi pi ma Nijon
 jan utala li tawa noka weka mute lon ma Sonko
+ma Kitasi pi ma Nijon
 wile pali
 toki luka Oselija
 nasin kulupu ante
@@ -4048,46 +4049,46 @@ ma Totomi pi ma Nijon
 meli (tan mije)
 kulupu:User zh-Hans-CN
 nimi "mi"
-ma lili Ojata
-soweli Upe Seta
 jan Melani Masine
+ma lili Ojata
 kulupu:kulupu pi ilo sona
+soweli Upe Seta
 nasin moku
 jan sewi Sumijosisansin
 lipu Sila
-ma Ijo pi ma Nijon
 kulupu tomo Kisa
 jan Le Sinte
-jan Nasi Wasa
-tomo sewi suli Kasuka
-sike loje suli
+ma Ijo pi ma Nijon
 jan Kija Sama
+sike loje suli
+tomo sewi suli Kasuka
+jan Nasi Wasa
 kulupu Katikan
 ma tomo Pansa
 kulupu pi musi leko pi ma ale
 len pi kulupu kule
 len sinpin
-sitelen nanpa Alapi (ma ali)
 kulupu nena Sewen
+sitelen nanpa Alapi (ma ali)
 kulupu:jan pi sona sona
 jan Muwidin Jasin
-tenpo musi suno pi nasin sewi Jejuta
 pali pi sewi nanpa
+tenpo musi suno pi nasin sewi Jejuta
 nimi pi ijo lukin
 ilo Linu Kentu
-ijo lon ijo sama
 toki Su
+ijo lon ijo sama
 jan Kamilo-Si-Pijeto
-kulupu:jan
 kulupu:waso
+kulupu:jan
 jan sewi Ukemosi
 kulupu mama lawa
 musi Tetalun
 nimi Olo
 lipu Wikipesija pi toki Amalinja
 pali noka
-tomo sewi Itukusima
 sitelen tawa Totatama
+tomo sewi Itukusima
 lipu Wikipesija pi toki Awawi
 jan sewi Watatumi
 kulupu:ma tomo pi ma Kanse
@@ -4102,22 +4103,22 @@ jan sewi Koli
 nena Kansenkunka
 jan sewi Pusunusi
 soweli pi telo taso pi monsi lipu
-kulupu:nasin sewi Jejuta
 nasin sitelen pi toki Nijon
+kulupu:nasin sewi Jejuta
 kulupu:ma Amelika seli
 toki Tuwalu
 jan Oseja
 kulupu:en-N
-jan Popilijo Sija
 musi Sutansu Keto
-kulupu:nanpa
+jan Popilijo Sija
 toki Kolaka
+kulupu:nanpa
 ilo LiveJournal
 toki Apasisi
 mama mama mama
 tomo tawa linja pi ma Sensa
-kulupu:ma lili
 utala insa pi ma Loma
+kulupu:ma lili
 kipisi:sona li tan seme
 kulupu toki Anli Pisiki
 Lewa
@@ -4125,32 +4126,32 @@ ma Setu pi ma Nijon
 ma tomo Masu Pisu
 kulupu:ma Intonesija
 jan Enoko
-jan Sepi Esin
 toki Wapa
+jan Sepi Esin
 jan sewi meli Kusinata
 kulupu:ma Lusi
 jan Kisina Wasesi
-unpa uta
 toki Kota
+unpa uta
 musi Tokusu Monokatali
-kulupu:ma Asija
 jan Sasi Kan
+kulupu:ma Asija
 pali:lipu open pali
 sitelen Kama
 ma Satanu
 kulupu:jan pi kalama musi
-nasin pi wile ike
 kulupu:ma Esalasi
+nasin pi wile ike
+lipu Ewankelijon
 telo poka ma
 jan Susilo Panpan Jutojono
-lipu Ewankelijon
 sewi Olo
 kipisi wile pi ma sijelo Pali
 ma Punko pi ma Nijon
 nasin pi moku lawa
+kulupu:telo moku
 lipu Wikipesija pi toki Sikimen
 jan sewi meli Tamajoli
-kulupu:telo moku
 jan Towasi
 lipu Amo
 toki Kotawa
@@ -4159,14 +4160,14 @@ musi Wijasa
 nasin toki pi toki Inli
 ma tomo Tesa
 kon telo
-ma Samawa Pala
 ilo moku palisa
-ilo pi jan Tuwin
+ma Samawa Pala
 lipu Phabricator
-kulupu Kito Keto
+ilo pi jan Tuwin
 kulupu:jan pi ma Lusi
 ma Kisen pi ma Nijon
 pona moku kasi
+kulupu Kito Keto
 kipisi:sona kipisi
 toki ilo Sijulija
 jan Pita-Otopisi
@@ -4176,8 +4177,8 @@ nena ma Losa
 nimi "sina"
 ma tomo Antelija
 lipu Wikipesija pi toki Ito
-ma lili pi ma Inli
 ilo pi tawa tenpo
+ma lili pi ma Inli
 toki ilo Sewasi
 ma Isu pi ma Nijon
 tomo monsi
@@ -4185,46 +4186,46 @@ ma tomo Akate
 nja
 soweli Sinolina Sipisen
 ma tomo San Totolo
-kulupu:ma Posuka
 ma lili Melanesija
+kulupu:ma Posuka
 ma Lasijun
 kulupu:ma Amelika lete
-tomo sewi suli Ise
 sitelen lili
+tomo sewi suli Ise
 ma Pisaja
-jan Santepu
 kulupu jan Wikimesija
+jan Santepu
 jan Kose Mukika
 ma tomo Emasa
+toki Kanse pi ma Suwasi
 meli olin
 kalama Manta
-toki Kanse pi ma Suwasi
-nena ma Junpa
 kulupu:ma Kanse
-jan Sanaka
-ma tomo Kalatanjaso
+nena ma Junpa
+lipu Jona
+kulupu pi toki ilo Akolu
 ma Kalaka
 ma tomo Tesimomanu
+jan Sanaka
 pali toki pi nimi moli
-kulupu pi toki ilo Akolu
-lipu Jona
+ma tomo Kalatanjaso
 nena Sijomi
 kulupu:toki tawa kulupu
 mute pi nanpa ale
-kulupu Apikan
-kulupu:lipu Pipija
 noka
+kulupu:lipu Pipija
+kulupu Apikan
 toki ilo Epije
 toki Kotawa (kulupu toki Tawita)
 wile unpa
 kulupu:ma Anku
-jan Mike Itako
 sitelen Lanta
+jan Mike Itako
+ma lili Ena
 ma Tanpa pi ma Nijon
 nasin pi sewi ale
-sona pi ijo awen
 kulupu:jan pi ma Oselija
-ma lili Ena
+sona pi ijo awen
 wan pi lili ale
 toki Kapije
 kulupu:Babel - Users by language
@@ -4232,65 +4233,65 @@ sewi kalama
 nasin pi wile pona
 ma Pisen pi ma Nijon
 kulupu pi nanpa lon ken pana
-ilo Petewa
 ma tomo Kala Kansa
+ilo Petewa
 mama mama mama mama meli
-ilo mun Supusini nanpa wan
 sitelen Omeka
-jan lawa Somu
 kulupu:ma Oselija
+ilo mun Supusini nanpa wan
+jan lawa Somu
+jan Opasija
 ma tomo Kuwatusu
 sitelen Peta
 ma Awa pi ma Nijon
-jan Opasija
 jan lawa Pikame
-toki ilo Loko
-jan sewi Nikipajapi
 jan Osi Lo
 musi Sutoku
+jan sewi Nikipajapi
+toki ilo Loko
 jan Peli Pamonte
 jan Asi Satopijan
 sitelen Sawi
-toki Nenkatu
 jan Nakun
-nasin nanpa leko
+toki Nenkatu
 kulupu:ma Elopa
 kulupu jan Mon
-toki Tasi
+nasin nanpa leko
 musi Omoli
+toki Tasi
 ma Nujo
-nasin nanpa tu
-ma Satuma pi ma Nijon
 kulupu:ma tomo pi ma Pesije
-ma tomo Sije
+ma Satuma pi ma Nijon
+nasin nanpa tu
 jan Pansisije Lanika
+ma tomo Sije
 kipisi:lili ike
 ma Tosa pi ma Nijon
 unpa pi telo jaki jelo
 jan kepeken ilo pana pi sike lili
 ma ilo
 ma Sunpawa
-ma Kawasi pi ma Nijon
 jan Akusin Itupite
+ma Kawasi pi ma Nijon
 sewi uta
 lipu Wikipesija pi toki Somalija
 kulupu:ma Ukawina
 sitelen Ijota
+kulupu toki Leke
 ma tomo Minapa
 tomo Pa Kulipa
-kulupu toki Leke
 kipisi:poki sona pi kulupu esun
 lipu nasin utala pi jan Sun Su
 ijo lawa ale
-kulupu nimi pi sitelen ale
 kulupu:mani
+kulupu nimi pi sitelen ale
 ma Kijuka pi ma Nijon
 jan mun
 nena Tukuntuku
 kulupu:lipu pi pona mute
 jan sewi Amenopopi
-kulupu:en-3
 musi Mikaliwi
+kulupu:en-3
 mije olin
 ma Silan
 toki Alapi pi ma Sate
@@ -4302,30 +4303,30 @@ kulupu:sona selo
 kulupu:ma Nosiki
 jan Kepata nanpa luka tu
 kulupu:ma Sile
-kulupu:jan pi sona toki
-ma tomo Aton Isi
 nanpa Wita pi tawa ma
+ma tomo Aton Isi
+kulupu:jan pi sona toki
 nena ma Tupo
 len pi ma Netelan
-jan tonsi
 ma telo Kankalu
+jan tonsi
 ma tomo Kelinpeli pi open suno
 ma Man
 kulupu:ma Epanja
 kulupu:ru-N
 jan sewi meli Tojotama
-toki Unki
 ma Aki pi ma Nijon
+toki Unki
 MBTI
+ma Nakato pi ma Nijon
 linja pi pini wawa
 palisa luka lili
-ma Nakato pi ma Nijon
 ma tomo Telu Intan
-wile awen
 kulupu:ma Setapika
 kulupu:jan pi ma Netelan
-sitelen Esilon
+wile awen
 jan Isale Kamakawijojole
+sitelen Esilon
 kulupu:jan pi kalama musi pi ma Sensa
 kulupu:ilo toki
 kulupu King Gizzard And The Lizard Wizard
@@ -4339,58 +4340,58 @@ wan pi ma Kama
 kulupu:tomo sona
 jan Isumali Sapi Jako
 kalama musi pi kulupu utala wile
-ma Isumo pi ma Nijon
 lipu Ekeni Onekin
-jan sewi tukujomi
+ma Isumo pi ma Nijon
 ma Sintu
+jan sewi tukujomi
 "mi ken ala pini e ni" li toki tan ma ni: ijo ni li awen kama sin
 nasin alasa pali
 ijo #3 li ijo #1 e ijo #2
-toki Pela
 kipisi:tan sona ala
+toki Pela
 kulupu toki Elena
-musi "kasi li utala e monsuta jan moli"
 ma tomo Jalen
+musi "kasi li utala e monsuta jan moli"
 jan Lameke
 sitelen Ta
 soweli Laka
 kulupu:ma Sumi
 pilin pi ijo poka
-ilo Makoso Esi
-musi To Pote
 ma Ken
+musi To Pote
+ilo Makoso Esi
 kipisi:ma ante la namako
 jan sewi Kuninotokotasi
 jan Pakin
 ilo musi Epa
 toki ilo Po
 sitelen poki
-nasin pi insa sona
-kulupu:en-2
-nena Makalu
 jan Kijon Saku
+kulupu:en-2
 jan Mesusale
-tomo sona Lekisa
-Fuck
+nasin pi insa sona
+nena Makalu
 jan Ake
+Fuck
+tomo sona Lekisa
 jan Antonjo Lope Santajana
 jan Sopi
 kulupu pi ma telo Apawi
 ijo Aman (nasin sewi Intu)
-sitelen Ö
 kipisi:sona pi tan sona
+sitelen Ö
 jan Mika
 kulupu:kule
 kipisi:lipu suli
-kulupu:ma tomo pi ma Pasiju
 len telo
+kulupu:ma tomo pi ma Pasiju
 kulupu:ma Suwasi
-kulupu:ma Elena
 tomo sewi suli Keku
+kulupu:ma Elena
 kulupu Mapa
+lipu sewi Kulan la toki open
 jan Pasa Nuko
 musi Supekalipasilisikepijalisosi
-lipu sewi Kulan la toki open
 jan David E Piccioni
 kulupu:kulupu pi nasin lawa
 ma insa Panantalan
@@ -4399,34 +4400,34 @@ kulupu Isilan li utala e tomo tawa linja Masi lon tenpo suno nanpa 11 pi tenpo m
 kulupu:jan pi ma Epanja
 kulupu:ma Palata
 moku Tenpula
-jan sewi suli Inali
-kulupu:jan pi ma Italija
-kulupu pi tenpo sama Z
-jan Tewi Kipi
-kulupu:es-1
 nimi Intusan
-jan sewi Kesakowa
+jan sewi suli Inali
+kulupu:es-1
+jan Tewi Kipi
+kulupu pi tenpo sama Z
+kulupu:jan pi ma Italija
 kulupu:nasin pi sitelen toki
-ma Masapawi
-kulupu:lipu Wikipesija
 toki Lonpo
-jan Jeko Leto
+kulupu:lipu Wikipesija
 nena Tawalakili
+jan Jeko Leto
+jan sewi Kesakowa
+ma Masapawi
 jan sewi Kamimusupi
 kulupu:tomo sewi pi nasin sewi Jesu
 toki Pata
 nanpa 55
 ilo tawa supa telo
 ma tomo Loli Poto San Palo
-kulupu:es-N
 ma Panalenan
+kulupu:es-N
 sike kipisi kasi
 kulupu:ma Kanata
 ma lili Lakusa
 tomo Anko Wa
-ma Ika pi ma Nijon
 ma Pitu pi ma Nijon
 nena Sisapama
+ma Ika pi ma Nijon
 kulupu:ma Tansi
 jan monsuta Kolin
 sitelen Niju
@@ -4434,24 +4435,24 @@ sitelen Teta
 mu pini pi weka kiwen
 kulupu:musi
 kipisi:nimi pi kon mute
-kulupu ma Akije
 mun tawa
+kulupu ma Akije
 nasin Kiju
 nena ma Wamo
-ma tomo Seneke
 jan sewi Mu
-pakala suli li lon ma Nosiki lon tenpo sike nanpa 2011
+ma tomo Seneke
 nasin sitelen Tenwa
+pakala suli li lon ma Nosiki lon tenpo sike nanpa 2011
 ma Lenpan
 toki luka Tawan
 kulupu:nasin sewi Sanatana
 suli pi sitelen wan toki
 pilin pi wile moku
-kulupu:en-4
 moku Lopatotemakoselakokalejokanijolesantosimiposimatosipijokarapomelitokatakekimenokikepikosipopatoperiteralekitonpotokepalijokinkopelejolakowijosilajopapetakanpotelikon
-ilo lape soweli
+kulupu:en-4
 toki luka Malasija
 palisa kiwen suli Wasinton
+ilo lape soweli
 ma Sata
 palisa unpa
 jan No Mujon
@@ -4460,60 +4461,60 @@ sitelen Ä
 lipu pi ma pona sin
 toki Min
 kulupu:ma Ilan
-kulupu Lokanpesino!
-lipu Wikipesija pi toki Intelinwa
 soweli pi lupa monsi wan
 jan sewi Nipeho
+kulupu Lokanpesino!
+lipu Wikipesija pi toki Intelinwa
 nanpa 46
-ma Isumi pi ma Nijon
 musi Supalimina
+ma Isumi pi ma Nijon
 jan Jon Wen Kesi
 kulupu jan Makapi
 jan sewi Isotakelu
 kulupu:tomo tawa
 kulupu:ma tomo pi ma Tuki
-kulupu:ma Pasiju
 wawa In en wawa Jan
+kulupu:ma Pasiju
 kulupu:ma Sensa
 tomo toki
-jan Asa Antuki
 kulupu:ma Isale
 kasi pi moku soweli
+jan Asa Antuki
 kulupu:uk-N
 kulupu:musi utala Olinpi
 kulupu:ma Pesije
 len luka
-telo suli Tonsin
 ma tomo Tapako
+telo suli Tonsin
 kulupu:ma Loma pi tenpo pini
 mun Temo
 san o
 ma Solejan
-linja pi nasin pi pana wawa
-linja pi nasin pi pana wawa
 sitelen tawa Sukokala
 lipu Wikipesija pi toki Ekematula
-kulupu:kulupu jan Jejuta
+linja pi nasin pi pana wawa
+kipisi:poki sona pi suli ijo
 ma tomo Seninka
+kulupu:kulupu jan Jejuta
 kulupu:utala suli nanpa wan
 sitelen anu kalama ala lon insa lawa
 ma tomo Inanka
 kulupu:ma Seki
 kulupu:pt-1
-kulupu:ma Italija
 tonsi
+kulupu:ma Italija
 kulupu:ma Mijama
 jan sewi Kamo Wakekasusi
 selo lon pini pi palisa unpa
+kipisi:poki sona toki
 kulupu:ma pi telo lili
 jan Ipin Patuta
-kipisi:poki sona toki
-ma Sanuki pi ma Nijon
-nanpa 45
 ilo Tujolinko
+nanpa 45
+ma Sanuki pi ma Nijon
 kulupu:tr-N
-sona noka pi nanpa nimi
 kulupu jan Sawasi
+sona noka pi nanpa nimi
 kalama pona pi tawa pilin pona
 kulupu:ma Amelika
 ma ante pi ma Intonesija
@@ -4523,22 +4524,22 @@ kipisi:Komon
 meli jan sewi tu wan pi Munakata
 ma Lansakeke
 ma tomo Milatolo Tenle
-lipu Oni
-ma Suwo pi ma Nijon
 sitelen Kokusi
+ma Suwo pi ma Nijon
+lipu Oni
 kulupu:ma Isilan
 kulupu:nasin sewi Siki
 kipisi:col-begin
 ma tomo Makalu
 ma Tanko pi ma Nijon
-jan Tewi Pa
 Anuwa Ipawin
-nanpa toki ISO
+jan Tewi Pa
 kulupu:ma Pakisan
+nanpa toki ISO
 nena Ululu
 kulupu:ma tomo pi ma Oselija
-jan Si Sa Suli
 kulupu:poki
+jan Si Sa Suli
 kulupu:ma Inli
 jan Amo
 nimi Nike
@@ -4551,20 +4552,20 @@ ma Elasija
 kulupu:toki sin
 kulupu:ma Lominija
 jan Jun Sanjo
-kulupu toki Malajalan
 toki Talosa
+kulupu toki Malajalan
 ma Tasima pi ma Nijon
 musi Palasin
 kulupu:ma tomo pi ma Netelan
 ma Konko
-len pi kiwen walo
+lipu Apaku
 jan pi nasin olin tu
 ma Iwami pi ma Nijon
-lipu Apaku
-ma Awa pi ma Nijon
-jan Sanpi Toke
-kulupu:ma Mesiko
+len pi kiwen walo
 kulupu:tenpo sike nanpa 1626 la jan li moli
+jan Sanpi Toke
+ma Awa pi ma Nijon
+kulupu:ma Mesiko
 jan Tan pi tomo tawa anpa pi kiwen laso
 jan Sen Ke
 nena Tawisen
@@ -4579,114 +4580,114 @@ kipisi:o wan
 ma Siminjan
 mu pini pi selo kiwen
 ilo pali en ilo pan
+jan Manase
 jan sewi Ukajapukijasu
 kulupu Ato Sowani Sakomo
-jan Manase
 kulupu:ma tomo pi ma Mesiko
 kulupu toki Keme
 ma Inapa pi ma Nijon
 sitelen Eta
-jan sewi Kulaokami
 lipu Jowele
+jan sewi Kulaokami
 ma Papuwa insa
-ma Tapo
 jan Sepi Wali
+ma Tapo
 jan Kantali So Makatana
 nasin Keju Anon
 ma Osumi pi ma Nijon
-ma Etu pi ma Nijon
-kulupu:jan pi ma Seki
 kipisi:wile kipisi
-toki ilo Pinpa
+kulupu:jan pi ma Seki
+ma Etu pi ma Nijon
 soweli pi kon jaki utala
 kulupu:sitelen lili pi nasin sitelen Lasina
 kulupu:ma tomo Paki
+toki ilo Pinpa
 kulupu:jan pi ma Suwasi
-jan lawa ale pi ma Mewika
 ma Pusen pi ma Nijon
+jan lawa ale pi ma Mewika
 ilo Linu Min
-toki Mon
-lipu Malaki
 jan Ika Sote
+lipu Malaki
+toki Mon
 kama tawa sewi
 kulupu:toki
-olin unpa
 mani Peni
+olin unpa
 kulupu:suli wan
 lawa nimi pi toki Tosi
-soweli Manuli
 tenpo suno wan sewi
+soweli Manuli
 nena Lose
-tomo sewi suli Atuta
-toki Sasali
 kulupu:jan pi ma Esalasi
-kulupu:ma kipisi pi ma Tosi
+toki Sasali
+tomo sewi suli Atuta
 kulupu:jan pi ma Juke
-kulupu:nasin tenpo
+kulupu:ma kipisi pi ma Tosi
 sitelen Kapa
+kipisi:toki
+kulupu:nasin tenpo
 jan sewi meli Kikuli
 jan sewi Kosuseli
-kipisi:toki
 ma Sisalenka
 kulupu:pl-N
 jan Sula Tanapa
 jan pi awen lon tomo
-ma Nanpa
 kulupu:User th
 kulupu:jan pi ma Sajusi
+ma Nanpa
 jan sewi Kanijasu
 kulupu:tomo
+sitelen Ü
 ma Pate
 sitelen Pisi
-sitelen Ü
 toki luka Pakisan
 ma Sunpa
-nena So Oju
 Pneumonoultramicroscopicsilicovolcanoconiosis
-kulupu:jan pi ma Posuka
+nena So Oju
 kulupu Alcoholics Anonymous
-jan Mehmet Akif Ersoy
 kulupu:ma Tawi
-ma lili Lanawi
+jan Mehmet Akif Ersoy
 kalama musi lawa pi ma Losi
+ma lili Lanawi
+kulupu:jan pi ma Posuka
+sitelen Omikon
+kulupu:jan tawa
 jan sewi Tensin
 jan sewi Takilipime
-sitelen Omikon
 kulupu:jan pi ma Kanata
-kulupu:jan tawa
 jan sewi tu Kajakitu
+mama mama mama mama mama meli
 jan pi pilin ike lon kulupu
 ma pi lawa Piko
 jan Tunku Atu Laman
-mama mama mama mama mama meli
 jan Make Siwen
 ma Kaka pi ma Nijon
-lipu lawa la, jan ale o sama
-ma Mimasaka pi ma Nijon
 sewi uta ko
+ma Mimasaka pi ma Nijon
 kiwen en ilo kipisi en lipu
-kulupu:ma Lesepu
-utala musi lete pi ma ale pi tenpo sike 2026
+lipu lawa la, jan ale o sama
 ma Sikalonwetan
+utala musi lete pi ma ale pi tenpo sike 2026
+kulupu:ma Lesepu
 kulupu:sitelen suno
 toki luka Italija
-toki pi pilin lon
 mije en meli en tonsi la ale
+toki pi pilin lon
 kasi pi tenpo lete o
-jan sewi Konowakali
 jan Malaki
+jan sewi Konowakali
 jan Sekelija
-kulupu:ma Pilisin
-ma Ujakulu
-kulupu:de-2
-kulupu:ma suli
-ma Sikuko pi ma Nijon
+jan Nejemaja
 ma Punpon
 mu pini pi linja mu
 jan sewi Tosikami
+kulupu:ma Pilisin
 sitelen tawa Saki
+kulupu:ma suli
+kulupu:de-2
 jan Oto Jepesen
-jan Nejemaja
+ma Ujakulu
+ma Sikuko pi ma Nijon
 kulupu jan Pali
 ma Taliwan
 kulupu E@I
@@ -4696,40 +4697,40 @@ lipu Wikipesija ale
 jan San Kamo
 ma Sipuntu
 kipisi:IPA
-kulupu:ma Potuke
 kulupu:jan pi ma Sensa
+kulupu:ma Potuke
 toki luka Nosiki
-jan San Ni
 jan sewi Sasi
+jan San Ni
 lipu Wikispore
 jan Tan Seli
 musi Supalatun
-toki Epe
 nanpa -1
 sama
+toki Epe
 kulupu:eo-1
+jan Sepenija
 jan Kajusa
-lipu Ansakopesija
 toki Mesusowijanki
 sitelen tawa "soweli Aki en pipi"
-jan Sepenija
+lipu Ansakopesija
+ma Apika-Elopa
+kulupu:it-N
 kulupu:ilo kon lawa
 sitelen tawa Pinku
-kulupu:it-N
-ma Apika-Elopa
 sitelen Sima
-nasin Palunkon
 lipu lawa pi ken jan lon ma Mewika
 kipisi:poki sona utala
+nasin Palunkon
 kulupu:ma Sesesele
 kipisi Kota Aminitasi
 kulupu:jan pi tawa mun
-tomo sewi suli Naku
 ma Patusasa
-jan Misapi
-ma tomo Lopanpa
+tomo sewi suli Naku
 ijo Tewa
 ma tomo Kuwi
+jan Misapi
+ma tomo Lopanpa
 kulupu:ma tomo pi ma Suwasi
 kulupu:jan lawa pi kulupu Katolika
 lipu Wikipesija pi toki Selan
@@ -4740,40 +4741,40 @@ jan Sin-Winsin
 kulupu:jan pi ma Palata
 ma suli pi ma tomo Towano
 toki Sowijo
-ma Linsenkeki
 ma tomo Akala Te Enale pi tomo sona suli
+ma Linsenkeki
 lipu sewi Kulan la toki pi soweli mani
 ma Pinko pi ma Nijon
 ma Kununsasi
 kulupu:len
-jan Sepi Tama
 lipu Wikipesija pi toki Awasa
-kulupu:tenpo sike nanpa 1906 la jan li kama lon
+jan Sepi Tama
 kulupu:jan pi ma Tansi
-kulupu:fr-1
+kulupu:tenpo sike nanpa 1906 la jan li kama lon
 ma Palimanan
+kulupu:fr-1
 jan On Sijosen
 ma Pansalan
 kulupu:zh-N
+tomo suli Monpana
 ijo #2 li ijo #3 e ijo #1
 jan Pawalusin Jusu Apipi
-tomo suli Monpana
 ma tomo Patu Kasa
 kulupu:lili ike
 kulupu:jan pi ma Inli
 ma Siponko
-waso Lejukosa Losikisi
 kulupu:ma Ilaka
+waso Lejukosa Losikisi
 jan Pamakuta
 jan Pasi Min
 lipu Wikipesija pi toki Ipo
 jan sewi meli Takitu
 kama sona pi toki Epelanto lon tenpo seli
-ma Sipale
-kulupu:ma Nusilan
-kulupu:ma Lowenki
-ilo lukin sewi pi jan Nansi Kesi Loman
 jan Sosija pi pana moli
+kulupu:ma Lowenki
+kulupu:ma Nusilan
+ilo lukin sewi pi jan Nansi Kesi Loman
+ma Sipale
 ma Papuwa Salatan
 ilo Tatako
 kulupu:User en
@@ -4781,8 +4782,8 @@ ma palisa pi ma Kaliponja anpa
 jan sewi Aton
 sike musi
 kulupu:ma Sasali
-seme
 jan sewi mije Sinatu
+seme
 kulupu:tenpo sike nanpa 1967 la jan li moli
 ale pi linja tu tu
 kulupu:ja-1
@@ -4792,20 +4793,20 @@ soweli tawa Asinu
 jan sewi Amenusume
 jan Jowele
 jan sewi Misupanome
-ma Kikisi
 nasin Suse
+ma Kikisi
 pali:nimi pali
-waso pi kon jaki
 nasin loje pi ante lili tan ma Sonko
+waso pi kon jaki
 ma sijelo Tonpu
 kulupu:ma Sipe
-kulupu Sunta
 kulupu:jan pi ma Sumi
 kulupu Kantali So en Pisi pi kalama musi
+kulupu Sunta
 sitelen Miju
-toki Lasino Sine Pesijone
 ijo Paman
 jan Muwama Jusu Kala
+toki Lasino Sine Pesijone
 kulupu:lipu nimi
 kulupu:fr-3
 nasin nanpa Tami
@@ -4814,77 +4815,77 @@ kulupu toki Tami
 tomo sewi jelo
 kulupu:tenpo sike nanpa 1976 la jan li moli
 kiwen kon nasa
+kulupu:en-1
 nena Nimankawi
 sitelen Ç
-jan Posen Kanse Towate
 pali:jan Wikipesija
-ilo nanpa
 kulupu:nena seli
-kulupu:en-1
+jan Posen Kanse Towate
+ilo nanpa
 ma tomo Leli
 sike wan
-ma Masi
 tonsi mije
 jan Nije Sisiweka
-suwi Wikipe
+ma Masi
 kulupu:ma Amelika insa
-ma tomo Pali Punta
-mani Ma lipu
+suwi Wikipe
 jan Enoso
+mani Ma lipu
+ma tomo Pali Punta
 toki Amami pi ma Setojusi
 ilo Pleroma
-jan sewi Tasa
 ma Sunta
+jan sewi Tasa
+noka sike
 kulupu:ma
 ma Palonpon
 ma Susukanlapa
-noka sike
 ma Tusima pi ma Nijon
 jan San Tenpi
 kulupu:toki Tosi
-ma Tukupuntan
-musi Utala Pi Jan Meli
 ma Papuwa Palataja
 ma Atanasapula
+musi Utala Pi Jan Meli
+ma Tukupuntan
 kulupu:ma Sonwaminko
-kulupu:kulupu pi nena ma
 nasin sitelen lipu lon ma Apika pi poka weka suno
+kulupu:kulupu pi nena ma
+kulupu:ma tomo pi ma Malasija
+jan Laka Tamaja
+toki luka Nusilan
 ma Owa
 kulupu:ma Masu
-toki luka Nusilan
-jan Laka Tamaja
-kulupu:ma tomo pi ma Malasija
-lipu Tepitaka
 kulupu:ilo Linu
 kulupu:len lawa
+lipu Tepitaka
 kulupu:jan pi ma Tuki
 ma Sepata
-jan Ilosi Jamalusi
-ma tomo lili Oteken
-sona tan kulupu jan
 kipisi:Purge
 kulupu:jan pi ma Elena
-kulupu:kulupu toki Palata Elopa
-musi Manwipa
-sitelen Piwi
+ma tomo lili Oteken
+sona tan kulupu jan
+jan Ilosi Jamalusi
 kulupu:toki pi ma Palata
+musi Manwipa
 sike nanpa
 waso telo
-jan sewi Wisilopoli
 kulupu utala Wane
-ma tomo Apeja
+kulupu:kulupu toki Palata Elopa
+sitelen Piwi
+jan sewi Wisilopoli
 kulupu:ma Sajusi
-ilo liactos
-nena ma Tamatawakatanikanakowawajotamatejatulipukakapikimanakolonukupokawenuwakitanataju
-kulupu:ma Pelu
-mama Sonja
 kulupu:ma tomo Nujo
+kulupu:ma Pelu
+ma tomo Apeja
+mama Sonja
+nena ma Tamatawakatanikanakowawajotamatejatulipukakapikimanakolonukupokawenuwakitanataju
+ilo liactos
 jan alasa
 ma tomo Ankaloja
-jan Makokan
-kulupu:toki pi kulupu toki Loma
 jan Sawa Site
+kulupu:toki pi kulupu toki Loma
 kipisi:lipu suli kulupu
+jan Makokan
 ma Asija lete
 sitelen Lasena
 jan Natali Win
@@ -4892,16 +4893,16 @@ kulupu:pipi
 jan Jan Anali
 jan Ma Tanelesi
 musi Osu
-jan sewi Asisukitakapikone
-jan Ipu
 kulupu toki Mon-Mijen
 ijo #3 li ijo #2 e ijo #1
+jan Ipu
+jan sewi Asisukitakapikone
 sike ma
 kulupu:len ma
 kulupu:jan pi ma Isale
 sitelen Lo
-kulupu pi nanpa lon ken kama
 kulupu:unpa
+kulupu pi nanpa lon ken kama
 ma Lamawapan
 Jalete
 kulupu:kulupu Katolika
@@ -4911,39 +4912,39 @@ kulupu:ma Alensina
 ma Ipun
 ma Opi
 kulupu:ma Elena pi tenpo pini
-ilo pi jan musi
-jan Papowa Supijanto Sojowasikusumo
 kulupu:utala
+jan Papowa Supijanto Sojowasikusumo
 kulupu:es-2
+ilo pi jan musi
+kulupu:ma Kaliponja
 toki Sesi
 nena ma Tomu
 kulupu:tenpo seme la jan li kama lon
-kulupu:ma Kaliponja
 jan Son Masajosi
 kulupu:ru-4
-jan Tenijowa
 lipu Kamasuta
 kulupu:lipu pona
 utala esun pi ma Mewika en ma Sonko
 toki luka Potuke
+jan Tenijowa
 ma Asasali
 jan sewi mije Amenowaka
+ma Posonsowan
 nimi ijo
 jan sewi Kamo Taketunomi
-ma Posonsowan
 ma tomo Sitone
 lipu Ake
 ma Italija meso
 mani Menelo
-sitelen Isilon
 jan Kenan
+sitelen Isilon
 kulupu:tenpo sike nanpa 1870 la jan li kama lon
 kulupu:jan lawa pi ma Loma pi tenpo pini
+kulupu:jan pi ma Nosiki
 ma Susukan
 jan An Lone
-kulupu:jan pi ma Nosiki
-kulupu:kulupu jan pi tenpo pini
 kalama musi lawa pi ma Netelan
+kulupu:kulupu jan pi tenpo pini
 ma Asawinanun
 ma Patalalan
 jan Sin Kupa
@@ -4952,17 +4953,17 @@ kulupu:ma Kuma
 ma lili pi nasin Consorzio lon ma Italija
 kulupu:Redirects connected to a Wikidata item
 jan Kusapo Peto
-nena Sumelu
 kulupu:jan pi ma Masu
 ma Wale
 kulupu:ma tomo lawa
+nena Sumelu
 kili pi akesi seli
 awen pi awen sona
 jan Leposin Wikensan
 ma Muntu
 jan lawa pi sinpin poki
-ma Kapan
 kulupu:id-N
+ma Kapan
 kulupu toki Po
 sitelen Seta
 jan sewi Wakumusupi
@@ -4974,8 +4975,8 @@ kulupu:ma Kanpusi
 kulupu toki Tawita lon poka seli
 kulupu:sitelen Lasina
 kulupu:jan sewi
-jan Sasali
 kulupu:ma tomo pi ma Tawi
+jan Sasali
 kulupu:ma tomo pi ma Kanata
 kon pi pali ala
 jan Atu Lasa Usin
@@ -4995,28 +4996,29 @@ kulupu:ma tomo Loma
 sitelen Ki
 kulupu:ma tomo pi ma Isale
 kulupu:toki pi kulupu toki Kemani
-kulupu pi tomo sin lon ma ale
 kulupu mama Sasun
 toki Ekaja
+kulupu pi tomo sin lon ma ale
 ma Papakan
 jan Ja One
-lipu Opasija
 lipu Sepenija
+lipu Opasija
 ma sijelo Samawa
 kulupu:toki Inli
 ma Sulanankala
 kulupu musi "ma anpa"
 ma Koki pi ma Nijon
+kulupu:tenpo sike nanpa 1859 la jan li moli
 kulupu:tenpo sike nanpa 1809 la jan li kama lon
 kulupu:ma Aja
-kulupu:tenpo sike nanpa 1859 la jan li moli
 kulupu:nasin nanpa
+nimi "Aster"
 jan sewi Konowakali
 ma Isan
-kulupu:kulupu ma Elopa
-nena ma Aka
 kulupu toki Kanata
 ma Makawaju
+kulupu:kulupu ma Elopa
+nena ma Aka
 ma Sintankata
 kulupu:tomo pi tenpo pini
 jan Sale Kemola
@@ -5027,100 +5029,100 @@ kulupu Kopijupakenpowa
 kulupu:ma Kolonpija
 ma Tajukolo
 toki ilo Kisatalu
-ilo Wisu Sutejo Ko
 kulupu:ma kipisi pi ma Nijon
-nena uta
 kulupu:ilo musi
+ilo Wisu Sutejo Ko
+nena uta
 kulupu:jan pi ma Alensina
-ma Seton
 kulupu:nasin misikeke
+ma Seton
 toki Inli pona
 kulupu esun Sasi
-jan sewi Omotalu en Ajakasikone
-moku Sosi
-jan Pane Sasu
 tomo sona suli Ino
-kulupu:kulupu esun
-jan sewi Tekalipoka
+jan sewi Omotalu en Ajakasikone
+jan Pane Sasu
+moku Sosi
 mani
 kulupu:tawa mun
-toki ilo Nima
+jan sewi Tekalipoka
+kulupu:kulupu esun
 ma Si Wisaja
 kulupu:jan pi ma Sulija
 kulupu:jan pi ma Anku
+toki ilo Nima
 mun Akilanala
 kulupu:lipu sewi
 ma Pepe
 akesi Welosilato
-ma Losali
 jan Suse Eten Ekin
-jan Asi Pin Sama
 jan Palu
+jan Asi Pin Sama
+ma Losali
 jan Milela Peni
-soweli Pita
-ma Makawasi
 jan Ewin Wantentale
 jan Selon Kise
 sitelen pi pini ala
-lipu Pomi
-jan Emilijo Lusu
-ma Kaka
 jan Maku Antonisu Kesiku
-kulupu Samoji pi kulupu jan
+soweli Pita
 sitelen Kisi
-ma Palejenta
+ma Kaka
+jan Emilijo Lusu
+kulupu Samoji pi kulupu jan
+lipu Pomi
+ma Makawasi
 toki ilo Elun
+kulupu Sutomajo
 ma Siluni
 jan sewi Kiluko
 jan Jakopo
 ma Sisaluwa
 kalama musi lawa pi ma Tuki
-kulupu Sutomajo
-kulupu:sijelo jan
+ma Palejenta
 ma Katajun
-sitelen An
 jan Atula Ama Patawi
 kulupu:ma Utun
 kulupu:ma Wije
-ilo Linu Lupuntu
+kulupu:sijelo jan
+sitelen An
 misikeke tonsi
 ma Silitu
 toki ilo Waku
+ilo Linu Lupuntu
 ma Sijanpila
-toki Kinsi
 jan Siwi
-sitelen Đ
 ma Pasisanpu
+toki Kinsi
 ma tomo Pali suli
+sitelen Đ
 jan Wisela
-kulupu:ma tomo pi ma Anku
-mani Pana
-mu pini pi wan nasin
 kipisi:poki kule
+mu pini pi wan nasin
+mani Pana
+kulupu:ma tomo pi ma Anku
 toki Tosulaki
 jan sewi Mikumali
 jan Ansela Linpu
+kalama musi Olansin
 ma Kununalu
 kulupu:ma Katala
 jan Tan-Wele
-kalama musi Olansin
 ma tomo Inopoli
 ma Sato pi ma Nijon
-jan sewi Omowikane
 toki Soleso
+jan sewi Omowikane
 jan Josi Si
-sitelen lawa pi lipu Wikipesija
 kulupu:tenpo sike nanpa 1800 la jan li kama lon
+sitelen lawa pi lipu Wikipesija
 ma Noto pi ma Nijon
+jan pi toki Elepen
 kulupu toki Tawita lon poka lete
-ma Wakasa pi ma Nijon
-kipisi:pakala
 kulupu:User tl
 kulupu:ma Kinli
-jan pi toki Elepen
+ma Wakasa pi ma Nijon
+kipisi:pakala
 ilo "toki, ma ale o!"
-mun Eluwesijo
 jan Osu pi wawa nasa
+mun Eluwesijo
 jan Alesanto Pali
 kulupu:jan pi ma Ilan
 toki luka Nijon
@@ -5132,14 +5134,14 @@ ma Papatelan
 kulupu:suno
 jan Masuno Taki
 ilo ENIAC
-ma Pamunpu
-tomo Sijen
 kulupu:ma tomo pi ma Sensa
 wile pi unpa noka
+ma Pamunpu
 jan Jani Sina
+tomo Sijen
 toki Ujuntuni
-ma lili Nija
 jan Sa Sepija
+ma lili Nija
 jan Pate Te Wewe
 kulupu:ma tomo pi ma Wije
 mu pini pi pini linja
@@ -5149,71 +5151,71 @@ ma Anto
 jan sewi mije Kanajama
 ma Kapatakan
 oke
-kulupu lawa Eseteme
 kulupu:ma Onkon
-kulupu:kulupu pi ma lili
-ken pali ale
+kulupu lawa Eseteme
 kulupu:ma Santapiken
 ma Kalanwalan
 jan sewi Kasuka
 jan sewi Kitokotonusi
 jan Eli Pon Teniken
+kulupu:kulupu pi ma lili
+ken pali ale
 jan Kapije Mile
 kulupu:akesi poki
 mu pini pi selo uta
 kulupu:lipu ilo pi kulupu Wikimesija
 ma tomo Liteli
 ma Siwalinin
+ma Sikansun
 jan sewi meli Omijanome
 kasi Okoma
 ko nena
-ma Sikansun
 ma Tupo
-kulupu:no-N
-jan sewi meli Kimekami
 ma Sapotetape
-kulupu:zh-1
-jan Lusanalan Ojunetene
+kulupu:no-N
 toki Atan
-tomo tawa mun Peketunwapa nanpa tu
-tenpo pi telo lili
+jan Lusanalan Ojunetene
+kulupu:zh-1
+jan sewi meli Kimekami
 kulupu:ma Asija pi open suno
+tenpo pi telo lili
+tomo tawa mun Peketunwapa nanpa tu
 ma tomo Makina
 ma Siwite
-tomo awen Taka
 kulupu:ru-0
 kulupu:jan pi ma Malasija
+tomo awen Taka
 ma Kananan
 ma Salo
-kulupu:ma kipisi pi ma Italija
+nena Manasu
 toki Ikuli
 ma tomo Paliki
-kulupu pi tenpo lili
 kulupu:jan pi ma Kolonpija
-nena Manasu
+kulupu:ma kipisi pi ma Italija
+kulupu pi tenpo lili
 kulupu:nasin lawa pi ma Mewika
 ma Walu
 lipu Wikipesija lon toki Inli majuna
 moku Alisa
 toki luka pi ma ale
-kipisi:kon ante
-kulupu:kulupu toki Semi
-jan Ewin Ni
-jan Sopija Jano
 jan Sata Natela
-telo Sapanakankama
-kulupu:ma tomo pi ma Intonesija
+jan Ewin Ni
+kulupu:kulupu toki Semi
+jan Sopija Jano
+kipisi:kon ante
 kulupu:toki pi ma Apika
 jan Nopa Solaja
 kulupu:tenpo seme la jan li kama moli
 ilo Kakamine Lin en ilo Kakamine Len
+telo Sapanakankama
+kulupu:ma tomo pi ma Intonesija
 kulupu:nasin loje
 kulupu:jan pi sitelen tawa
 kulupu:toki moli
 kulupu musi Pose Kosan Wesin
 jan Kin Jonsi
-lipu Wikipesija pi toki Wiku
 kulupu:ma Antola
+lipu Wikipesija pi toki Wiku
 kulupu:tenpo sike 2020
 kulupu:es-4
 ma Kutawalinin
@@ -5227,101 +5229,101 @@ ma Pasaleman
 jan Wasimi Masinko
 kipisi:o sin
 jan Nawi
+kulupu:tenpo sike nanpa 1559 la jan li kama lon
 ma Pele
 kipisi:kule pi kipisi sitelen
 nasin nanpa lon monsi
-kulupu:tenpo sike nanpa 1559 la jan li kama lon
 kama kulupu suli pi toki Epelanto lon tenpo sike 1905
 kili
-ma Papuwalan
 jan sewi meli Takupatasisi
 kulupu:toki Sonko
-ma Sima pi ma Nijon
 ijo ale li lon nasin tu
+ma Sima pi ma Nijon
+ma Papuwalan
 kulupu:jan pi ma Isilan
-jan DECO*27
 jan sewi Koteli
+jan DECO*27
 ma Tanatani
 jan Ma Kani
 kulupu:jan pi ma Penesuwela
 kulupu:ma Najowelo
 kulupu:ma tomo pi ma Lusi
 nena ma Mensi
-toki Ponpe
-kulupu:jan pi ma Sesesele
+ma Serengeti
+uwu
 luka kala
+toki Ponpe
+kulupu Taliwa
+kulupu:jan pi ma Sesesele
 toki Kosa
 toki luka Tansi
-uwu
 kulupu:ma tomo pi ma Setapika
-kulupu Taliwa
-ma Serengeti
-nasin unpa pi pana luka
-Ometepe
 ma Silenkan
+Ometepe
+nasin unpa pi pana luka
 kipisi:toki poka
 ma Katasali
 nasin sewi Omalo
 tomo sewi Kamikamo
-ma Katapan
 nimi weka
 sitelen Pele Pelu To
+ma Katapan
 kulupu:ma Kupa
 jan Alisa Lu
 kulupu:selo pi sona selo
-nena Kinsi
-jan Pusin li jan nasa
 kulupu:jan pi ma Akan
+nena Kinsi
 ma Lonka
+jan Pusin li jan nasa
 kulupu:kulupu jan Alapi
 kulupu pi kulupu pi jo ala e ken toki
 kulupu:utala insa
-ma lawa Katula
-kulupu:fr-0
-kijetesantakalu jaki
 sitelen tawa Mumin pi tenpo sike 1990
+kijetesantakalu jaki
+kulupu:fr-0
+ma lawa Katula
 kipisi:Wikiso
 ilo Lsj
 kulupu nena Kasepun
 sitelen Ɑ
 jan Samansa Samisi
 jan sewi Omisunu
+mije li selo meli
+leko
 ma Sanpan
 jan Antonisu en jan Kejopata
 ma Simajun
 ma Nake
-toki luka Anku
-musi Sijomeli Te
-kulupu:ma tomo pi ma Ukawina
 kipisi:ma Mewika
-Module:wile kipisi
-mije li selo meli
+toki luka Anku
 nasin pi len toki
-leko
+musi Sijomeli Te
+Module:wile kipisi
+kulupu:ma tomo pi ma Ukawina
 lipu pi soweli suli walo pimeja
-kulupu pi tawa sewi
 kulupu:jan pi lipu Pipija
 kulupu:tomo pi jan ike
 kulupu:kulupu Awawi pi ma lili
+kulupu pi tawa sewi
 sewi uta kiwen
-ma Moto
 sinpin pi suwi lete
-jan PinocchioP
 kulupu:toki Epelanto
 jan sewi Jamatonokunitama
+ma Moto
+jan PinocchioP
+jan Li Semon
 kulupu:es-0
 kulupu:ijo pali
-mu
-jan Li Semon
 kulupu pi ma telo Nijuwa
+mu
 kulupu:jan pi ma Kupa
 ma Kalansunpun
 kulupu Epelantujo
 sitelen ẞ
-ma Katula
-jan Tale Mawinsi
-jan Mewi Sepija
 toki Pentole
+ma Katula
+jan Mewi Sepija
+jan Tale Mawinsi
 kulupu:jan pi ilo Jutu
 jan sewi meli Tamakusi
 kulupu:ma Tunisi
@@ -5334,15 +5336,15 @@ jan awen loje
 len lawa pi ma Satanu
 jan Sesi Wan
 mu pini pi lon selo
-ma Konpo
 kulupu:ma Malasija
+mu pini pi sewi tu
 ma Pananan
 ijo Maja
-toki Malana
 mun Tapalan
-jan Pansiko Masija Nujema
-mu pini pi sewi tu
 olin pi unpa ala
+jan Pansiko Masija Nujema
+ma Konpo
+toki Malana
 toki Katula
 ma tomo Papasi Pon
 kulupu:moli
@@ -5352,41 +5354,41 @@ jan sewi Amatsupikone
 jan Sija Lapani
 ijo wile Sijapolesike
 kulupu:sitelen lili
-ma telo Ewa
 ma tomo Nelumu
+ma telo Ewa
 kipisi:tan sona
 kulupu:toki pi kulupu toki Tuki
 kulupu:tomo pi nasin sewi
 kulupu:kulupu jan nanpa wan
 tomo pi ilo Siko
-soweli Mi Piki
 kipisi:col
+soweli Mi Piki
 toki luka Epanja
-jan pi toki Olapi
-ma Oki pi ma Nijon
-jan sewi Jasakatome
-ma telo Pelase
 jan Eman Wilen Tante
-nena ma Pateseken
-kulupu:moli jan
+jan sewi Jasakatome
+jan pi toki Olapi
+ma telo Pelase
+ma Oki pi ma Nijon
 wan esun pi ma Elasija
+nena ma Pateseken
 kulupu:ma tomo pi ma kipisi lili Solija
+kulupu:moli jan
 pali:lipu pona
 kulupu:ma tomo pi ma Nosiki
 jan pi soweli Poni
-tomo sewi suli Pusisanponkusenken
-kulupu jan Junu
 jan Lansolo Opeken
+kulupu jan Junu
+tomo sewi suli Pusisanponkusenken
 kulupu:jan pi ma Soson
+ma Talosa
 kipisi:kama mute
 jan Wate Emanwe Jon
-ma Talosa
 telo Musi
 ma Kaliwasi
-ma tomo Selakela
 toki Tota
-jan Wiwijan
 kipisi:o
+ma tomo Selakela
+jan Wiwijan
 ma lawa Sunta
 jan pi toki Sinan
 jan Tajan Ton
@@ -5396,24 +5398,24 @@ kulupu:tenpo sike nanpa 1893 la jan li kama lon
 akesi Sukele
 toki Kuku Jalanki
 tomo sewi suli Kijosi
-kulupu:de-1
 kulupu:ma lili pi ma Suwasi
+kulupu:de-1
 weka
 jan Anta Sapa
 jan olin
 kulupu jan Ewen
 jan Musa
 musi Wen Jo
-sitelen tawa pi jan Tawe en soweli kalama lili: lon pi ma lon telo
 sitelen Teleta
+sitelen tawa pi jan Tawe en soweli kalama lili: lon pi ma lon telo
 jan Pisi Alijano
 kipisi:ma Italija
-jan Li Wasuman
-ma Solokansulu
 jan Usin On
-kulupu:ma Sutan
 jan Pipata
 kulupu:toki Tami
+jan Li Wasuman
+ma Solokansulu
+kulupu:ma Sutan
 jan pi wile unpa ala
 jan Tomaso Sanolesi
 kulupu:ma tomo pi ma Mijama
@@ -5421,19 +5423,19 @@ toki Sunta majuna
 kulupu:jan esun
 kulupu:ma Mulitanja
 kulupu:nena ma pi ma Suwasi
-jan Kin Sonsu
 pipi Akopila
 kulupu:mun Masi
 toki Me
 ijo pi sinpin luka tu wan pi palisa luka luka tu pi nena luka wan
+jan Kin Sonsu
+kulupu Me
+akesi poki pi noka jelo
 kulupu pi ken nanpa
 ma tomo Kalama lon ma Wasinton
-akesi poki pi noka jelo
-kulupu Me
 mun Naka
 jan sewi Takepilatoli
-kulupu:ma Asija insa
 kama kulupu suli pi toki Epelanto lon tenpo sike 1912
+kulupu:ma Asija insa
 kulupu:jan pi ma Setapika
 kulupu:jo jan
 kulupu:ilo AI
@@ -5442,42 +5444,42 @@ kulupu:kalama
 toki Kanpitanu
 ma Panulakan
 kulupu:pl-2
-kala Tali
 jan Mapa
 kulupu musi tawa jan Enli Sikamin pi sitelen linja
 jan Sinte
 jan sama Menente
 ma tomo Tapa (ma Malasija)
+kala Tali
+nasin sitelen pi ilo Mesijawiki
 kulupu:User tok
+ma tomo Alanta
 ma tomo Sewelopaka
 lipu "nimi jan pi ma ale"
-nasin sitelen pi ilo Mesijawiki
-ma tomo Alanta
 ma tomo Keli
-kulupu jan Pali mama
-ilo Insanjuwisi
+jan Sali Ka
 jan Oto Tome
 lipu Wikiwilo
-jan Sali Ka
 jan Kasija Senpan
 jan Nukolo Ama
-jan sewi Siotusi
+ilo Insanjuwisi
+kulupu jan Pali mama
 lipu sewi Kulan la toki jan
+jan sewi Siotusi
 mun sike tawa
 toki luka Posuka
 nena Po Pi
 kule lon ijo lili Kuwa lon ijo lili Kuwan
 kipisi:Lua
+jan Sila
 toki luka Sinpapuwe
 jan Apike Son
-jan Sila
 kulupu toki Palin
-kon Amatukami
 sona tan tomo pi jan Teseju
 ma tomo Muwa
 nasin sewi Kemetesin
 kulupu:jan pi ma Sameka
 toki luka Intonesija
+kon Amatukami
 kama kulupu suli pi toki Epelanto lon tenpo sike 1909
 jan Enwi Posinsa
 kulupu:toki pi ma Suwasi
@@ -5486,85 +5488,85 @@ toki Kaneke
 kulupu:sitelen Ansi
 ma Sepoka
 jan sewi Alakimi
-jan Eta Wan Wa
 jan Jesi Pinkan
+jan Eta Wan Wa
+kulupu:ma kipisi pi ma Sonko
 jan Malupu Amin
 ijo pi sinpin luka wan pi palisa luka luka tu pi nena luka tu wan
-ijo pi sinpin luka wan pi palisa luka luka tu pi nena luka tu wan
-kulupu:jan pi ma Tawan
-jan We Wilijan Sansan
-ma Sonko li lawa e ken kepeken pi lipu ilo
 lipu Wikipesija pi toki Alapi pi ma Malipe
-toki Wamesa
-kulupu:moku pi ma Nijon
-kulupu:akesi Sinosalija
+jan We Wilijan Sansan
 jan Kajekosu Sapusi Sowapi
+kulupu:jan pi ma Tawan
 nimi pi sama ala pi tan sama
+kulupu:akesi Sinosalija
+ma Sonko li lawa e ken kepeken pi lipu ilo
+kulupu:moku pi ma Nijon
+toki Wamesa
 ma lili Patama
-meli wawa pona Kinta
 jan sewi Sipe-Tote
 musi Supa Anima Loja
-toki luka Netelan
 kulupu:jan pi ma Monko
+meli wawa pona Kinta
+toki luka Netelan
 ma tomo Tanson Malin
 kipisi:columns
 kulupu:ma Solomon
 kulupu:toki pi ma Pasiju
 toki luka Ukawina
-kulupu:toki pi ma Italija
 kipisi:poki toki
 kulupu:kulupu pi kule olin
 mun Sisu
 jan Lawa Keli
+kulupu:toki pi ma Italija
 kulupu:ma Tawan
-lipu pu
 nasin nanpa Maja
+lipu pu
 kulupu:ma tomo pi ma Italija
+kulupu jan sewi Kunitukami
 kulupu:nasin sewi pi ma Loma pi tenpo pini
 kulupu:ma tomo pi ma Lominija
 jan Antopi Ta Lope
-ma Make
 jan Mapumapu
 jan sewi Asokasuntali
-jan tonsi
-kulupu jan sewi Kunitukami
 sitelen Þ
+jan tonsi
+ma Make
 ilo uta
 mun Kepelo
 ma Awasi pi ma Nijon
-ma telo Nijuwapojo
 toki Telelin
 jan sewi Amenokakujama
 toki Kanse pi ma Akajan
+ma telo Nijuwapojo
 telo Musukunta
 mun Simisijun
 kulupu pi nasin loje lon ma Malaja
-nena Kanlinpose
+kulupu:jaki
 kulupu:kulupu jan An
 ma Tuwi Tona
 jan Kipan Lakapumin Laka
-kulupu:jaki
+nena Kanlinpose
 kulupu:kulupu toki Sonko Po
+ma tomo Kanpa
 toki Lolan
 lipu Wikipesija pi toki Tona
 sitelen Mu
 jan Enwi Take
-ma tomo Kanpa
 ma tomo Wesolu
 ilo AIM
 jan Kisa Mikali
+jan Awi Puwi
+kipisi:wile pali
 kulupu:mun Jupite
 jan Malalali
 jan sewi Zakonken
 mi jo e wile
-kipisi:wile pali
-jan Posa Lukisa Sinson-Mila
-jan Awi Puwi
-kala ma
 jan Pilipo-Kasoni
+jan Posa Lukisa Sinson-Mila
+kala ma
+kulupu:mama pi sitelen tawa
 kipisi:tan sona la open
 kulupu:ilo jan
-kulupu:mama pi sitelen tawa
 kulupu:uta
 sitelen tawa "poki weka"
 tomo sewi suli Usa
@@ -5572,13 +5574,13 @@ ma Lansapali
 musi Jali Kulese
 jan Apeto Kota
 kipisi:Convert
+toki luka Esalasi
 kulupu:ma Sukosi
 kalama musi pi ma Mesiko
-toki luka Nikalawa
 nena Majoke
-toki luka Esalasi
-kulupu:toki luka
+toki luka Nikalawa
 kulupu:ma kipisi lili pi ma Epanja
+kulupu:toki luka
 toki ilo Sika
 toki luka Isale
 sitelen Ɖ
@@ -5586,14 +5588,14 @@ toki luka Sonko
 kulupu:User en-GB
 jan sewi meli Sitatelu
 ilo Nepula
-sitelen Jan Wante Lon Ante
 kipisi:ma Monko
+sitelen Jan Wante Lon Ante
 lipu Wikipesija pi toki Losupan
 kulupu:ma Pisi
-supa kipisi pi selo ma Palata
 jan sewi Amenopilatome
-mun Awin
+supa kipisi pi selo ma Palata
 mu Wilen
+mun Awin
 lipu Wikipesija pi toki Samowa
 sitelen Tamijatu
 jan Ja Ewen
@@ -5601,102 +5603,102 @@ kipisi:Tick
 jan sewi Wakapilume
 sike anpa pi kute jan
 kulupu:ma kipisi pi ma Kanata
-lipu Kankan Winku
 jan sewi Elanku
+lipu Kankan Winku
 pali:tawa lipu
 toki Ankulu
 jan sewi Takepadusi
 lipu Wikipesija pi toki Pisi
 kulupu:ma Sameka
 kulupu:toki pi kulupu toki Kelita
+kulupu jan Lapita
 tomo suli Sanka
 nasin telo Molopo
 jan sewi suli Isikolitome
 ma tomo Isuwalowa
-kulupu jan Lapita
 jan sewi Kukunosi
 toki sitelen Pisinpo
 jan sewi Amenosikumone
-jan pona tawa jan ale
 jan Sole Solijun
-kulupu:nena ma pi ma Esalasi
+jan pona tawa jan ale
 pipi Pijakesijela
-kulupu:ma tomo pi ma Pilisin
+kulupu:nena ma pi ma Esalasi
 mun Pantola
 kulupu:ma kipisi pi ma Mesiko
 nena Nijukini
 jan Mimoku
-kulupu:ma Sasinja
+kulupu:ma tomo pi ma Pilisin
 jan Suliju Puma
+kulupu:kulupu NASA
+sitelen lape lon
+MLTAMMMTW
+kulupu:ma Sasinja
+jan sewi meli Oketu
+nanpa Ta
+kulupu:nena ma pi ma Kanse
 ma Papeta
 kulupu:ma Misikan
-jan sewi meli Oketu
-kulupu:nena ma pi ma Kanse
-sitelen lape lon
-nanpa Ta
-MLTAMMMTW
-kulupu:kulupu NASA
 kama kulupu suli pi toki Epelanto lon tenpo sike 1910
-telo Salela
-ijo Kapipo
 ma Sakulin
 toki Wano
 kulupu Into
-lupa Palin
-mun Amatelu
+ijo Kapipo
+telo Salela
 jan Tu Tan
+mun Amatelu
 jan Wiwijan
 kulupu Pe Sutatu
 kulupu:jan pi ma Pasiju
-toki Inota
 mun Pate
 ma telo Powa
-kulupu:ma lili pi ma Posuka
+toki Inota
+lupa Palin
 kulupu:soweli pini
 kulupu:tonsi
 sitelen Mi
-ilo Linu Papi
 lipu Wikipesija pi toki pona
 kulupu:toki pi kulupu toki Kata
 mama mama mama mama mama mama
+kulupu:ma lili pi ma Posuka
+ilo Linu Papi
 tomo sewi Kantelalija
 kulupu Onposo
 kulupu:jan pi ma Lajo
 jan Susuki Misijo
-jan Lejo nanpa luka luka tu tu
 kulupu:ma tomo pi ma Lesepu
+jan Lejo nanpa luka luka tu tu
 kama kulupu Ijoko lon tenpo sike 1969
+Module:poki toki
+kulupu:musi Manka
 jan sewi Amenopiwasi
 kulupu:jan pi ma Intonesija
 jan sewi Kinomata
-Module:poki toki
-tomo sewi suli Pusiminali
-kulupu:musi Manka
+kulupu:ma Wasikano
 toki luka Polipija
 selo tomo
-kulupu:ma Wasikano
-lipu Pali
-Module:sona kipisi
-kulupu:kulupu lipu pi toki Epanja
-kulupu:toki pi kulupu toki Osonesija
+tomo sewi suli Pusiminali
 mun Ewajewen
+kulupu:kulupu lipu pi toki Epanja
+lipu Pali
+kulupu:toki pi kulupu toki Osonesija
+Module:sona kipisi
 jan Ton Ponpasi
 kulupu:jan pi ma Pelu
-jan sewi Jakusanoikasusi
-ijo Konso
 kulupu Mikani
-Module:String2
-utala 918
+ijo Konso
+jan sewi Jakusanoikasusi
 kon Amatukami en Kunitukami
-jan sewi Amenopipoko
 tenpo alasa
-kulupu:ma Wanuwatu
 kulupu:jan pi pana moli
+kulupu:ma Wanuwatu
 kipisi:sina sona ala sona?
 kulupu:ilo nasa
 kulupu musi pi musi Lopa
 kulupu:toki pi kulupu toki Nise-Konko
 mun Tapila
+Module:String2
+utala 918
+jan sewi Amenopipoko
 ilo Pelumun
 kipisi:poki poka
 nimi #2 li ante e nimi #1
@@ -5704,18 +5706,18 @@ toki Nalun
 jan sewi Amenosipi
 Lusepu
 jelo pan
-ilo Kasane Teto
 sitelen tawa pi jan Tawe en soweli kalama lili
 kulupu:tenpo sike 2024
 jan Sise Ken Tinke
-soweli Makawa
 kama kulupu suli pi toki Epelanto lon tenpo sike 2015
+soweli Makawa
 nimi Pali
+ilo Kasane Teto
+telo Panta
+ma Kansi
 toki Moto
 AA
 kulupu:mun Satunu
-ma Kansi
-telo Panta
 kama kulupu suli pi toki Epelanto lon tenpo sike 1937
 kulupu:jan pi ma Aja
 moku pan Nasi Kolen
@@ -5723,42 +5725,42 @@ kulupu:ma Asija pi pini suno
 ma Iki pi ma Nijon
 kipisi:linja sewi
 jan Kipi Ma
-kulupu:ma tomo pi ma Esalasi
 mun Kalasunsan
-toki Monsa
+kulupu:ma tomo pi ma Esalasi
 toki Jali
 kijetesantakalu
 kulupu:moli jan lon ma Sonko
 kulupu:jan lawa pi ma Soson
 jan Tewi Pasuki
+toki Monsa
 jan sewi mije Sata
 nasin Makina lon sewi telo
 kulupu Ukula
 telo Perrier
 toki Lani
-kulupu:toki pi kulupu toki Papa Nijunkan
 lipu Anaten
+kulupu:toki pi kulupu toki Papa Nijunkan
+lipu Nupesija
 toki luka Elina
 kulupu:utala lete
-lipu Nupesija
 jan lili pi ma kasi
 kulupu:ma Kinejekatolija
 tomo sewi Osukanon
+kulupu:tenpo seli
 ilo pali pi nanpa tan ken nasa
 jan Wisen Kotalako
 jan Tanije Ewewe
 jan Kisi Oloso
-kulupu:tenpo seli
 lipu Wikipesija pi toki Topisin
 lipu Atakata
-kulupu:pali
-jan sewi pusin
-jan pi ma End
 kulupu:ma Tona
-jan Pasi Lo Pe
-kipisi:tan sona la pini
+jan pi ma End
 sitelen pi ilo telo tan jan Mase Tusan
+kipisi:tan sona la pini
 toki Jeki
+jan sewi pusin
+kulupu:pali
+jan Pasi Lo Pe
 jan sewi mije Isetu
 jan Pusasilo Jamalusi
 jan Pani Pali Petaja
@@ -5766,9 +5768,9 @@ jan Kan Panso
 nena ma Sikakon
 jan sewi meli Iwanaka
 jan sewi meli Kaja
+kipisi:linluwi
 kulupu:nasin sewi Sinto
 toki Mikani
-kipisi:linluwi
 kipisi:Yesno
 ma tomo Iwipo
 kulupu:ma Ukanta
@@ -5779,95 +5781,95 @@ jan Male
 kulupu:toki mama
 jan sewi suli Tamanoja
 jan sewi mije Ikutupikone
-mun Tali
 jan Ewi Atan
+mun Tali
 kulupu:ma tomo pi ma Elina
 mije pi olin mije
 kama kulupu suli pi toki Epelanto lon tenpo sike 1996
 lipu pi jan nasa
-mun Pali
 soweli Sijasija
+mun Pali
 lipu Wikipesija pi toki Sawasi
-jan sewi meli Mikasikija
 musi Suwiwaka
+jan sewi meli Mikasikija
 jan Wen Ko Win
 musi Entasenpa
 musi Nekalaku
 kulupu:cs-2
 jan Katun Amupala
 jan Sa Sinko
+lipu Suwesuwekusa
+jan sewi meli Mipotu
 kulupu Jali
 pali tan lawa pi jan ale e ma Sonko
 toki luka Mosanpi
-sitelen Sintu
 jan Apasisi
-kulupu Linguasphere
 toki Ajule Ajula
-lipu Suwesuwekusa
-jan sewi meli Mipotu
+kulupu Linguasphere
+sitelen Sintu
 kulupu:jan pi nasin loje
-kulupu:ma kipisi pi ma Utun
 kulupu:sitelen lili pi nasin sitelen Kililisa
-kulupu:ma tomo pi ma Mewika
-kulupu Sleep Token
 mije lon meli(sitelen unpa)
 kama kulupu suli pi toki Epelanto lon tenpo sike 1913
-kama kulupu suli pi toki Epelanto lon tenpo sike 2013
 jan Moku
+kama kulupu suli pi toki Epelanto lon tenpo sike 2013
+kulupu:ma tomo pi ma Mewika
 jan Sa Sintun
+kulupu:ma kipisi pi ma Utun
 jan Susin Ma
 kulupu:ma Sasutan
+kulupu Sleep Token
 soweli Tuwentuwen
 utala
 tomo suli pi nasin Suse
+jan Lin Sike
 Module:Lua banner
 kama kulupu suli pi toki Epelanto lon tenpo sike 2009
-kulupu jan pi pali pi ilo suli en tenpo kama ona (lipu)
 jan
 jan sewi Upisini en Supisini
-mun Akala
 jan Fu Yu
 kipisi:o mute
-tomo sewi suli Kejan
 nasin tenpo pi pali nanpa
 kama kulupu suli pi toki Epelanto lon tenpo sike 1906
 kulupu:jan pi ma Sasali
 nena Intona
-jan Lin Sike
+kulupu jan pi pali pi ilo suli en tenpo kama ona (lipu)
+mun Akala
+tomo sewi suli Kejan
 toki Kelen
+jan Tapi Nupijanto
 tomo sewi Omiwa
 toki luka Sijelalijon
-lipu Tatowepa
-kipisi:kipisi nanpa supa
-pana e pilin ike tawa palisa unpa
-kama nanpa wan pi lipu Kulan
-kama kulupu Ijoko lon tenpo sike 2020
-nasin noka pi pali nanpa
-jan Tapi Nupijanto
-sitelen "mi lon ma soweli"
-nena ma Wapu
 kipisi:ilo musi pi kulupu Nintento
+lipu Tatowepa
+nena ma Wapu
+nasin noka pi pali nanpa
+kama kulupu Ijoko lon tenpo sike 2020
+pana e pilin ike tawa palisa unpa
+kipisi:kipisi nanpa supa
+sitelen "mi lon ma soweli"
+kama nanpa wan pi lipu Kulan
 kama kulupu Ijoko lon tenpo sike 2009
 toki luka Pelu
+kama kulupu suli pi toki Epelanto lon tenpo sike 1925
+kulupu:toki pi kulupu toki Apika Asija
+jan Mako Pali
+toki Sensina
+kama kulupu Ijoko lon tenpo sike 2015
+kama kulupu Ijoko lon tenpo sike 2004
+toki luka Sate
+kama kulupu suli pi toki Epelanto lon tenpo sike 1931
 5621
 Ho, mia kor'
-jan Mako Pali
-kulupu:toki pi kulupu toki Apika Asija
 kama kulupu suli pi toki Epelanto lon tenpo sike 1911
-kama kulupu Ijoko lon tenpo sike 2004
-toki Sensina
-toki luka Sate
-kama kulupu Ijoko lon tenpo sike 2015
-kama kulupu suli pi toki Epelanto lon tenpo sike 1931
-kama kulupu suli pi toki Epelanto lon tenpo sike 1925
-toki luka Malakasi
-kipisi:poki sona kule
-lipu musi Anaputa
-kama kulupu suli pi toki Epelanto lon tenpo sike 1963
 kulupu:ma kipisi pi ma Losi
+toki luka Malakasi
+kama kulupu suli pi toki Epelanto lon tenpo sike 1963
+kulupu:ma tomo pi ma Kasila-Lejon
 kulupu:jan pi toki Epelanto
 telo Walawala
-kulupu:ma tomo pi ma Kasila-Lejon
+kipisi:poki sona kule
+lipu musi Anaputa
 kama kulupu Ijoko lon tenpo sike 2022
 nena ma Limisa
 jan sewi Amenowikutama
@@ -5879,57 +5881,57 @@ kipisi:ma Pakisan
 toki luka Pokasi
 kama kulupu suli pi toki Epelanto lon tenpo sike 1999
 toki luka Kosalika
-tomo lape Pali
-tonsi olin
 toki luka Ulukawi
-nasin Sapi-Wa
-Module:UnitTests
+tonsi olin
+tomo lape Pali
 jan Jenlin Pawe
-kama kulupu suli pi toki Epelanto lon tenpo sike 1907
+Module:UnitTests
+nasin Sapi-Wa
+lipu Wikipesija pi toki Sinan
 kulupu Odo Tenpi Owensi
 kulupu:ma lili pi ma Tona
-toki luka Sinkapula
+kama kulupu suli pi toki Epelanto lon tenpo sike 1907
 kulupu:kulupu toki Tawita
-lipu Wikipesija pi toki Sinan
+toki luka Sinkapula
 jan sewi Amenomapitotu
 musi "ilo kalama"
 jan sewi Kumanokusupi
-toki Ukula
-sitelen Ɓ
-kama kulupu suli pi toki Epelanto lon tenpo sike 1908
+jan lawa pi ma Inli
 kulupu:toki pi kulupu toki Tupi
 kipisi:sona nanpa
+kipisi:Ruby
+kipisi:nanpa DOI
 kulupu:toki pi ma Mesiko
 kulupu:ma tomo pi ma Nokan Wepalen
 jan Le Tolo
-kipisi:nanpa DOI
-toki luka Setapika
-jan lawa pi ma Inli
 jan Sijan Sisi
+toki luka Setapika
 jan sewi Amenopujukinu
-kipisi:Ruby
+sitelen Ɓ
+toki Ukula
+kama kulupu suli pi toki Epelanto lon tenpo sike 1908
 kama kulupu suli pi toki Epelanto lon tenpo sike 1951
 kulupu:ilo Jutu
 kama kulupu suli pi toki Epelanto lon tenpo sike 1978
 jan Wena
-jasima (kon ante)
-jan lawa ale pi ma Sesesele
 jan Osin Se Jon
+jan lawa ale pi ma Sesesele
 mun Intan
 jan Ton Neson
 toki luka Esi
+jasima (kon ante)
 soweli li utala e jan Simi Kata
 kulupu Gun Violence Archive
-mun Lanpu
 ilo sona pakala
 toki luka Lajo
 kulupu:mun Puto
-toki luka Enkon
-jan Lu Pamatasali
+kipisi:kalama
+Ő
+mun Lanpu
 telo Ekin
 kulupu:soweli pi lon ala
-Ő
-kipisi:kalama
+jan Lu Pamatasali
+toki luka Enkon
 tu en tu li luka
 ma tomo lili Taman pi tomo sona suli
 kama kulupu suli pi toki Epelanto lon tenpo sike 1987
@@ -5939,43 +5941,43 @@ toki luka Sameka
 nena ma Supo
 kulupu Pantanko pi kalama musi
 palisa suno
-sike nanpa pi sitelen 1
 jan Kankunijeso
 jan pi toki pona
 toki luka Kana
 toki Kuteja
 toki luka Mata
-pali:VisualEditor
 kipisi:ma Sajusi
+pali:VisualEditor
 kulupu:toki pi ma Mewika
 jan Pokela Ewapi
+sike nanpa pi sitelen 1
 jan sewi Kopi
 sitelen ஏ
 nena ma Noten
 kulupu:ma tomo pi ma Sonko
 kama kulupu suli pi toki Epelanto lon tenpo sike 2007
-kulupu:jan pi ma Ukanta
+kulupu:jaki Kolona pi tenpo sike 2019
 kulupu:ma tomo pi ma Tansanija
 nasin Sunta
-kulupu:jaki Kolona pi tenpo sike 2019
 kulupu:telo nasa
 Module:NUMBEROF
-toki luka Kupa
-jan sewi meli Mijasu
+kulupu:jan pi ma Ukanta
 jan sewi Omonoimi
+jan sewi meli Mijasu
 mu pini pi monsi uta
 kulupu:ja-0
 kama kulupu suli pi toki Epelanto lon tenpo sike 2019
 unpa pi telo sijelo loje
-jan Li Onsi
-ma Alapija
-kulupu:ma Owekan
+toki luka Kupa
 kulupu:nena ma pi ma Italija
+kulupu:ma Owekan
 nena Pulu
+sitelen எ
 ma Koto Misito
 jan pi nasin mama poka
-sitelen எ
 kulupu:ma kipisi lili Solija
+ma Alapija
+jan Li Onsi
 tenpo pini pi ma Tansanija
 kama kulupu suli pi toki Epelanto lon tenpo sike 2008
 jan Makipije
@@ -5985,41 +5987,41 @@ jan Nicholas Strelley
 toki Pola
 jan Wa Pawaka
 jan Talolupa Mijunowi
-ma lili Pola
-kipisi:hlist
 kama kulupu suli pi toki Epelanto lon tenpo sike 2016
-telo kule pi selo jan
+sitelen pona
+ma suli seli
 tawa ma Kumano lon tebpo sike nanpa 2019
 toki sewi ike la utala lawa pi jan Asija-Nolin
 kipisi:toki ilo
+kipisi:hlist
 kulupu:ma kipisi pi ma Oselija
 ona
-sitelen pona
-ma suli seli
+ma lili Pola
+telo kule pi selo jan
 jan sewi Amanomisine
 kama kulupu Ijoko lon tenpo sike 2010
 jan Tuwan Pali
 kulupu Wintekatan
 jan sewi Amenotokotasi
-jan Sowan Mantani
 toki luka Naselija
-luka pi mu musi
 kama kulupu suli pi toki Epelanto lon tenpo sike 1933
 kule sinpin
-8768
+jan Sowan Mantani
+luka pi mu musi
 pali suli
 lipu Jonlotaten
 ko pan Ata
 kulupu Paselona
+kipisi wile pi ma tomo Pali suli
 jan David J. Peterson
 mu pini pi monsi linja
-kipisi wile pi ma tomo Pali suli
+8768
 jan Malijeta Pali
+kulupu:ma kipisi pi ma Malasija
+kulupu:nasin mani
 jan Pi Kasen
 kulupu nimi "jan sewi en lawa mi"
-kulupu:ma kipisi pi ma Malasija
 James while John had had had had had had had had had had had a better effect on the teacher
-kulupu:nasin mani
 ilo Misskey
 kulupu:tawa ma
 ma tomo Pakan Tatu
@@ -6029,14 +6031,14 @@ mi kama, mi lukin, mi lawa
 jan Mete
 toki Ipali
 toki luka Isijopija
-kulupu Kaneke
 musi Wikinanpa
 jan Anseliki Pali
-kulupu:tomo sewi pi nasin sewi Sinto
 kama kulupu suli pi toki Epelanto lon tenpo sike 2011
 toki luka Sile
 toki luka Alensina
+kulupu Kaneke
 ma lili Katalo
+kulupu:tomo sewi pi nasin sewi Sinto
 kama kulupu Ijoko lon tenpo sike 1991
 jan sewi Amenomikutalu
 kama kulupu Ijoko lon tenpo sike 1983
@@ -6051,31 +6053,31 @@ toki luka Tuki
 soweli Kaposu
 jan Lakela Sukewe
 jan Kin Minso
-kama kulupu Ijoko lon tenpo sike 1995
 kama kulupu Ijoko lon tenpo sike 1988
 kama kulupu suli pi toki Epelanto lon tenpo sike 1959
-kama kulupu Ijoko lon tenpo sike 1973
-Module:pakala
-toki luka Tominika
-kulupu:toki pi kulupu toki Asi
-kulupu jan Sensine
+kama kulupu Ijoko lon tenpo sike 1995
 kulupu:toki pi kulupu Jejusi
+kulupu:toki pi kulupu toki Asi
+toki luka Tominika
+kulupu jan Sensine
 kulupu Untuka
 toki luka Lowensina
-nena Esijaku
+kama kulupu Ijoko lon tenpo sike 1973
 kama kulupu suli pi toki Epelanto lon tenpo sike 2002
+nena Esijaku
+Module:pakala
 toki luka Isilan
 kama kulupu Ijoko lon tenpo sike 1965
 kulupu:nasin sewi Masu
 waso lipu
-jan Kuto Eso
 toki luka Lanka
 tenpo pini pi ma Loma la nasin tenpo
 kala Winta
 kama kulupu suli pi toki Epelanto lon tenpo sike 2003
 kulupu:jan pi ma Tona
-jan Kilu Ma
+jan Kuto Eso
 jan Kesen Makala
+jan Kilu Ma
 jan Pensa
 ilo Palison
 jan Li Sesu
@@ -6088,18 +6090,18 @@ toki luka Masu
 lipu Ilowa
 kama kulupu Ijoko lon tenpo sike 1975
 kama kulupu suli pi toki Epelanto lon tenpo sike 2005
-kama kulupu Ijoko lon tenpo sike 2016
 jan Emanijujo Kotan
+kama kulupu Ijoko lon tenpo sike 2016
 kama kulupu suli pi toki Epelanto lon tenpo sike 2022
-sitelen Te
 jan sewi Otonosi en Otonope
 kulupu:kulupu jan Sami
-sike kiwen pi mani Peni 50 pi ma Juke
-jan Papisijo Katanija
+sitelen Te
+kulupu:ta-0
 kama kulupu Ijoko lon tenpo sike 1952
 ma telo Wija
 kama kulupu Ijoko lon tenpo sike 2011
-kulupu:ta-0
+jan Papisijo Katanija
+sike kiwen pi mani Peni 50 pi ma Juke
 ma Pojola
 jan sewi meli Suseli
 kama kulupu Ijoko lon tenpo sike 1992
@@ -6107,27 +6109,27 @@ kulupu:eo-0
 kulupu:ma Awawi
 sijelo sinpin en sijelo supa
 toki Litepa
+toki Kuluka
 kama kulupu suli pi toki Epelanto lon tenpo sike 2012
 kama kulupu Ijoko lon tenpo sike 2012
 kama kulupu Ijoko lon tenpo sike 2007
-Module:WikidataIB
 jan Mike Amalija
+Module:WikidataIB
 kama kulupu Ijoko lon tenpo sike 1987
-toki Kuluka
 toki luka Ukanta
 kon pini mi
-jan sewi meli Amamikatu
 kama kulupu Ijoko lon tenpo sike 2021
 kama kulupu suli pi toki Epelanto lon tenpo sike 1974
+jan sewi meli Amamikatu
 kama kulupu suli pi toki Epelanto lon tenpo sike 2004
 kama kulupu suli pi toki Epelanto lon tenpo sike 1985
-sitelen ஈ
 akesi linja Sitanopowa
 toki luka Mosijo
-kama kulupu Ijoko lon tenpo sike 1980
 James Johnson
-nasin nanpa lon sinpin
+kama kulupu Ijoko lon tenpo sike 1980
 toki luka Tansanija
+nasin nanpa lon sinpin
+sitelen ஈ
 kulupu Amun
 jan sewi Ikasuli
 jan sewi Iwakamutukali
@@ -6136,45 +6138,46 @@ toki Pomosa
 jan sewi meli Akalu
 jan sewi Makasupi
 kulupu:supa kipisi pi selo ma
-musi sitelen pi jan Non
 kama kulupu Ijoko lon tenpo sike 2003
+musi sitelen pi jan Non
 kama kulupu Ijoko lon tenpo sike 2006
 toki Silimo
 kama kulupu Ijoko lon tenpo sike 1985
-jan sewi Kusijatama
 esun Intoma
 kama kulupu suli pi toki Epelanto lon tenpo sike 2006
 ma tomo Pesi
 kulupu:toki Katelo
 ma tomo Seli Mansun
 jan sewi meli Kajakitu
+jan sewi Kusijatama
 kama kulupu suli pi toki Epelanto lon tenpo sike 2014
 linja pi len lili sike
 kama kulupu Ijoko lon tenpo sike 1984
+kama kulupu suli pi toki Epelanto lon tenpo sike 2001
 kipisi:ma Ilaka
 kulupu:telo suli Kalipi
 toki luka Tawi
 kama kulupu Ijoko lon tenpo sike 1993
-kama kulupu suli pi toki Epelanto lon tenpo sike 2001
 kama kulupu suli pi toki Epelanto lon tenpo sike 2017
 kulupu:toki pi lipu sewi Kulan
 jan sewi suli Kusimasi
 jan Leke
-toki pi ma Epanja
-sitelen tawa Ulutolaman Teka
 ma lili Kajolawe
-toki Apenajo
-kulupu:sinpin lawa
 nanpa pi sona lon toki lon Elopa
 utala pi waso Imu
+toki Apenajo
+kulupu:sinpin lawa
+sitelen tawa Ulutolaman Teka
+toki pi ma Epanja
 jan sewi Jasimasinumi
 kulupu toki Konsi
 Module:Category handler
 kama kulupu Ijoko lon tenpo sike 2019
 kulupu:ma kipisi pi ma Wasintan
 lipu ku
+jan Niwasama
 jan Seton
-kama kulupu Ijoko lon tenpo sike 1966
+jan sewi Napinokami
 kulupu:jan pi ma Wasikano
 kama kulupu suli pi toki Epelanto lon tenpo sike 1991
 kalama sin
@@ -6183,8 +6186,7 @@ kama kulupu suli pi toki Epelanto lon tenpo sike 1927
 kama kulupu Ijoko lon tenpo sike 1951
 kipisi:'
 jan Wisa Sen Wikinson
-jan sewi Napinokami
-jan Niwasama
+kama kulupu Ijoko lon tenpo sike 1966
 Module:Category handler/config
 moku pan Nasi Patan
 kulupu:ms-0
@@ -6196,60 +6198,60 @@ kulupu pali pi linja telo Susa
 kama kulupu suli pi toki Epelanto lon tenpo sike 1958
 kulupu:ma tomo pi ma Ilaka
 toki Intekosa
-Module:redirect
 kama kulupu suli pi toki Epelanto lon tenpo sike 1973
 kama kulupu suli pi toki Epelanto lon tenpo sike 1929
+Module:redirect
 kulupu:kulupu Piten pi ma lili
 sitelen ஊ
 lipu Enkisiki
 jan sewi meli Sasikuniwaka
-lipu "tomo pi lipu kasi"
 kama kulupu suli pi toki Epelanto lon tenpo sike 1962
 kama kulupu Ijoko lon tenpo sike 1972
 toki ilo Pi
 kama kulupu Ijoko lon tenpo sike 1974
-kama kulupu suli pi toki Epelanto lon tenpo sike 1961
 kama kulupu Ijoko lon tenpo sike 1956
-kama kulupu Ijoko lon tenpo sike 1994
+kama kulupu suli pi toki Epelanto lon tenpo sike 1961
 kulupu Crowdstrike
 sitelen ஒ
+kama kulupu Ijoko lon tenpo sike 1994
 jan Li Sijan
+lipu "tomo pi lipu kasi"
 toki Lokoso
 kama kulupu suli pi toki Epelanto lon tenpo sike 1957
 kama kulupu suli pi toki Epelanto lon tenpo sike 1935
 kama kulupu suli pi toki Epelanto lon tenpo sike 1928
+kama kulupu Ijoko lon tenpo sike 1970
 kama kulupu Ijoko lon tenpo sike 1962
 kama kulupu suli pi toki Epelanto lon tenpo sike 1980
-sitelen Pijan en pan Pijan
 toki luka Kine
 kama kulupu suli pi toki Epelanto lon tenpo sike 1960
 kama kulupu suli pi toki Epelanto lon tenpo sike 1994
 jan sewi Kuninotosimi
-kulupu:selo pi palisa mute
 kama kulupu Ijoko lon tenpo sike 2018
 kama kulupu Ijoko lon tenpo sike 1948
-kama kulupu Ijoko lon tenpo sike 1970
-toki Iju
-toki luka Tunisi
-mun Lunpun
+kulupu:selo pi palisa mute
 mun Utan
+sitelen Pijan en pan Pijan
+toki luka Tunisi
+toki Iju
+mun Lunpun
 jan sewi Amenotomi
 uta monsuta
 ilo Linu Ansiku
+nena Sajawisaja
+ISO 9984
+kulupu:toki pi kulupu toki Antaman
 kulupu:toki sin lon ma meso pi jan Tokin
 nasa Takete-Maluma
 toki luka Motowa
-kulupu:toki pi kulupu toki Antaman
-ISO 9984
-jan sewi Upisini
 kama kulupu Ijoko lon tenpo sike 1977
-kama kulupu Ijoko lon tenpo sike 1998
-toki luka Malipe
+jan sewi Upisini
 kama kulupu suli pi toki Epelanto lon tenpo sike 1964
+toki luka Malipe
 jan Sami en jan Tesi
-nena Apin Apon
 toki Sanpasa
-nena Sajawisaja
+nena Apin Apon
+kama kulupu Ijoko lon tenpo sike 1998
 kulupu:ilo musi pi kulupu Nintento
 pana sona lon ma Soson
 kama kulupu Ijoko lon tenpo sike 1978
@@ -6263,43 +6265,44 @@ kama kulupu Ijoko lon tenpo sike 1953
 jan sewi suli Kuninosatusi
 kulupu:ma Nikalawa
 kama kulupu suli pi toki Epelanto lon tenpo sike 1938
+sitelen tawa Nope
 kipisi:x10^
+ma tomo Ulini
+jan Tewi A. Tewi
+jan sewi Otonope
 kama kulupu Ijoko lon tenpo sike 2017
 ma telo Sipan
-ma telo Sensine lete
-kama kulupu suli pi toki Epelanto lon tenpo sike 1926
 kama kulupu suli pi toki Epelanto lon tenpo sike 1923
-ma tomo Ulini
-jan sewi Otonope
-jan Tewi A. Tewi
-sitelen tawa Nope
+kama kulupu suli pi toki Epelanto lon tenpo sike 1926
+ma telo Sensine lete
 kama kulupu suli pi toki Epelanto lon tenpo sike 2018
 ma lili ale pi nasin Provincia lon ma Italija
 sitelen உ
-pali:tomo pi toki ante
-Module:Category handler/shared
-toki Sanko
 soweli pi ko nasa
-kama kulupu suli pi toki Epelanto lon tenpo sike 1968
-kama kulupu suli pi toki Epelanto lon tenpo sike 1947
+Module:Category handler/shared
 toki luka Esawato
+toki Sanko
+pali:tomo pi toki ante
+kama kulupu suli pi toki Epelanto lon tenpo sike 1947
+kama kulupu suli pi toki Epelanto lon tenpo sike 1968
 toki luka Mesiko
-sitelen "!" (sitelen pi pilin suli)
+kama kulupu Ijoko lon tenpo sike 1968
 kama kulupu Ijoko lon tenpo sike 1963
 jan Nasija Ekasu
-kama kulupu Ijoko lon tenpo sike 1968
-lipu Wasijemensi
 kama kulupu Ijoko lon tenpo sike 1989
+kama kulupu suli pi toki Epelanto lon tenpo sike 2020
 kulupu pi pana mani pi ma Elopa
-kulupu:sitelen tawa pi kalama musi
 kama kulupu Ijoko lon tenpo sike 1957
 kama kulupu Ijoko lon tenpo sike 1954
+kulupu:sitelen tawa pi kalama musi
 kama kulupu Ijoko lon tenpo sike 1996
 kulupu Sinte pi nasin Sanatana
-toki luka Seki
 toki Untuka
 kama kulupu Ijoko lon tenpo sike 1990
-kama kulupu suli pi toki Epelanto lon tenpo sike 2020
+toki luka Seki
+sitelen "!" (sitelen pi pilin suli)
+lipu Wasijemensi
+tomo nanpa 1 lon nasin Wall
 kama kulupu suli pi toki Epelanto lon tenpo sike 1997
 sitelen sitelen
 kama kulupu Ijoko lon tenpo sike 1981
@@ -6309,29 +6312,27 @@ linluwi lon ma Kanpusi lon ma Tawi
 toki luka Penesuwela
 jan Tan Kane
 poka telo Danco
-kule Pali pi soweli Peli Katu
 toki Ajuwi
 kama kulupu suli pi toki Epelanto lon tenpo sike 1979
+toki Mala Malasa
 kama kulupu suli pi toki Epelanto lon tenpo sike 1952
 kulupu:User rue
-jan Asalija
 musi Kimi Ga Shine
-lipu pi ma lawa
-toki Mala Malasa
+jan Asalija
 kulupu esun Pali Posi
 kalama musi Tuna Tuna Tun
-tomo nanpa 1 lon nasin Wall
-nanpa 142857
+lipu pi ma lawa
+kule Pali pi soweli Peli Katu
 kama kulupu suli pi toki Epelanto lon tenpo sike 1932
-kama kulupu Ijoko lon tenpo sike 1939
 Module:wawa kule/kule
-nena Pasasisi
+kama kulupu Ijoko lon tenpo sike 1939
 kama kulupu suli pi toki Epelanto lon tenpo sike 1965
-mun Supana
-soweli Maja
 jan Lajan Wesin
+soweli Maja
+mun Supana
+nena Pasasisi
+nanpa 142857
 ma Tonpe
-jan Tewi Ota
 kama kulupu Ijoko lon tenpo sike 1947
 toki luka Katemala
 kama kulupu suli pi toki Epelanto lon tenpo sike 1989
@@ -6340,6 +6341,7 @@ kama kulupu suli pi toki Epelanto lon tenpo sike 1914
 toki Lokutolo
 kama kulupu suli pi toki Epelanto lon tenpo sike 1948
 kama kulupu suli pi toki Epelanto lon tenpo sike 1954
+lemborexant
 ma tomo lili Tuse
 soweli Ponsi
 jan sewi Mikapajapino
@@ -6347,15 +6349,16 @@ kama kulupu suli pi toki Epelanto lon tenpo sike 1984
 jan Pate Petnan
 kulupu:monsuta
 kama kulupu suli pi toki Epelanto lon tenpo sike 1955
+jan Tewi Ota
 jan sewi meli Nunakawa
 jan sewi Pupanomosikunusunu
 nena ma Lapa
 toki luka Lomani
 kama kulupu suli pi toki Epelanto lon tenpo sike 1992
 kulupu:tok-2
+ma Sansun
 kama kulupu suli pi toki Epelanto lon tenpo sike 1971
 jan Jakelin Mepi
-ma Sansun
 kulupu:en-GB-N
 kulupu:tenpo lete
 meli Kikijete
@@ -6369,59 +6372,59 @@ kama kulupu suli pi toki Epelanto lon tenpo sike 1993
 kama kulupu suli pi toki Epelanto lon tenpo sike 1998
 lipu Anupitaka
 ilo Linu Tanika
+jan Simon Oloja
 jan sewi Nakisawame
-toki luka Kenja
-kama kulupu suli pi toki Epelanto lon tenpo sike 1924
-kulupu:ma kipisi pi ma Inli
-kulupu:User jbo
-kulupu:sitelen wan toki pi sitelen Elena
-kama kulupu suli pi toki Epelanto lon tenpo sike 2000
-kama kulupu Ijoko lon tenpo sike 2000
-kulupu:kulupu pi nasin loje
-sitelen இ
-kama kulupu suli pi toki Epelanto lon tenpo sike 1986
-kama kulupu suli pi toki Epelanto lon tenpo sike 1967
-kama kulupu suli pi toki Epelanto lon tenpo sike 1930
-jan utala li lanpan e lawa pi ma Pasiju lon tenpo sike nanpa 1964
-jan Eke Ka
 jan sewi meli Tamalu
 nasin misikeke Sita
-jan Simon Oloja
-jan sewi Ajakasikone
+toki luka Kenja
+jan utala li lanpan e lawa pi ma Pasiju lon tenpo sike nanpa 1964
+kama kulupu suli pi toki Epelanto lon tenpo sike 1924
+kulupu:ma kipisi pi ma Inli
+kulupu:sitelen wan toki pi sitelen Elena
+kama kulupu suli pi toki Epelanto lon tenpo sike 1930
+kama kulupu suli pi toki Epelanto lon tenpo sike 1986
+kama kulupu Ijoko lon tenpo sike 2000
+kama kulupu suli pi toki Epelanto lon tenpo sike 2000
+sitelen இ
+kulupu:kulupu pi nasin loje
+kama kulupu suli pi toki Epelanto lon tenpo sike 1967
+kulupu:User jbo
+jan Eke Ka
 kipisi:JULIANDAY
+toki luka Ilan
+jan sewi Ajakasikone
 kama kulupu Ijoko lon tenpo sike 1959
+kama kulupu Ijoko lon tenpo sike 1960
 kama kulupu suli pi toki Epelanto lon tenpo sike 1950
 kama kulupu suli pi toki Epelanto lon tenpo sike 1934
-kama kulupu Ijoko lon tenpo sike 1960
-toki luka Ilan
 Creampie
 kama kulupu suli pi toki Epelanto lon tenpo sike 1970
-kulupu:ma tomo pi ma Misikan
 lipu laso kiwen
 kama kulupu suli pi toki Epelanto lon tenpo sike 1972
 kama kulupu suli pi toki Epelanto lon tenpo sike 1939
 kipisi:lipu open la sitelen sin
+kama kulupu Ijoko lon tenpo sike 1967
 kama kulupu Ijoko lon tenpo sike 1997
 ma telo Nomuka
 jann Kamilo Sapalapalo
 toki Nijuwatoputapu
 sitelen ஐ
 telo Palin
-jan li toki e ni: mi wile ala awen lon kulupu
 nena seli Takana
-kama kulupu Ijoko lon tenpo sike 1967
+kulupu:ma tomo pi ma Misikan
+jan li toki e ni: mi wile ala awen lon kulupu
 jan olin nasa pi kulupu Konsantan
-lipu pu pi toki Inli
-kama kulupu Ijoko lon tenpo sike 2002
 kulupu:ma lili pi ma Malasija
-kama kulupu suli pi toki Epelanto lon tenpo sike 1915
+kama kulupu Ijoko lon tenpo sike 2002
 kama kulupu Ijoko lon tenpo sike 1964
-kama kulupu suli pi toki Epelanto lon tenpo sike 1920
 kama kulupu suli pi toki Epelanto lon tenpo sike 1988
-kama kulupu suli pi toki Epelanto lon tenpo sike 1949
-kulupu:tomo sewi pi nasin sewi Siki
 kulupu:tok-3
+kama kulupu suli pi toki Epelanto lon tenpo sike 1949
 kama kulupu suli pi toki Epelanto lon tenpo sike 1981
+kulupu:tomo sewi pi nasin sewi Siki
+lipu pu pi toki Inli
+kama kulupu suli pi toki Epelanto lon tenpo sike 1915
+kama kulupu suli pi toki Epelanto lon tenpo sike 1920
 kulupu jan Ilowa
 kama kulupu Ijoko lon tenpo sike 1961
 kulupu nimi "jan pi wile ike li pilin ike"
@@ -6432,28 +6435,29 @@ jan sewi Otonosi
 kama kulupu suli pi toki Epelanto lon tenpo sike 1936
 toki luka Sanpija
 kama kulupu suli pi toki Epelanto lon tenpo sike 1922
-toki luka Aja
 jan Ani Wawata
 kama kulupu Ijoko lon tenpo sike 2001
 toki luka Papuwanijukini
 kama kulupu Ijoko lon tenpo sike 1976
 jan sewi Moleja
+toki luka Aja
 kama kulupu suli pi toki Epelanto lon tenpo sike 1975
 kama kulupu Ijoko lon tenpo sike 1982
 jan sewi Amanami
-toki luka Kolonpija
-Module:Convert
 kama kulupu suli pi toki Epelanto lon tenpo sike 1966
 jan Enwi Anta
 kalama musi ma ale pi pini tenpo
 kama kulupu suli pi toki Epelanto lon tenpo sike 1995
 kama kulupu suli pi toki Epelanto lon tenpo sike 1990
+jan sewi Supisini
+jan Pi Wasu
 toki luka Sasali
 sitelen pi palisa mama mun
 ma telo Kajo
-jan Pi Wasu
-jan sewi Supisini
+toki luka Kolonpija
+Module:Convert
 kama kulupu suli pi toki Epelanto lon tenpo sike 2021
+tenpo ijo
 jan Tuwi Tona
 toki Nejo
 sitelen ஓ
@@ -6469,12 +6473,11 @@ kama kulupu Ijoko lon tenpo sike 1999
 jan Palelijo
 ilo Sulon
 soweli Juwenjuwen
-tenpo ijo
+toki pona luka
 kipisi:nanpa ISSN
 kala len laso
 nasin nanpa sitelen Jusisa
 sitelen Puta
-toki pona luka
 jan sewi Kuepiko
 palisa Wa
 cum shot
@@ -6484,9 +6487,9 @@ nasin telo Palan
 Vector
 nena Sumanli
 Module:Namespace detect
-waso lili li tawa suli wawa, li mama ma, li kon Pasiju, li waso pi ma ale, li lukin pona e jan ale, li kulupu pona e jan ale, li lon poka pi jan open Eto Ole
 telo Liwela
 jan lili Mansukin
+sitelen ஆ
 sitelen ஆ
 toki Pantan
 ante kalama
@@ -6494,33 +6497,33 @@ lipu Oto Tome
 toki Lo
 jan sewi Tunukuwi en Ikukuwi
 nena ma Selete
+jan Uli Kasentan
 tomo sewi suli Kikosan
 tenpo pini pi ma Tona
 kulupu:toki Ekematula
-jan Uli Kasentan
+jan sewi meli Konopanasilu
 toki Osan
 akesi pi ma End
-jan sewi meli Konopanasilu
 jan utala tan ma Palata li utala e ma Sinkapo lon tenpo sike nanpa 1915
 jan sewi Kajanalumi
-sitelen Ȝ
-kalama musi Kalameletansen
-tomo sewi Sinpukusi
-jan sewi Jatakalasu
-sitelen Ɗ
 toki luka Lawi
-toki luka Ontula
-kulupu:toki pi kulupu toki Mon-Mijen
+kalama musi Kalameletansen
+jan sewi Jatakalasu
+sitelen Ȝ
+tomo sewi Sinpukusi
+sitelen Ɗ
+ma Molosija
 toki luka Pilipina
+kulupu:toki pi kulupu toki Mon-Mijen
 Martin Tychsen
 tenpo suno pi len pi loje jelo
-jan sewi Tenasusi
-jan sewi Umasijsikapipikosi
 toki luka Sinita
 jan Kitopa Pali
 jan sewi Iwasaku en Nesaku
 ma Satonja
-ma Molosija
+jan sewi Tenasusi
+jan sewi Umasijsikapipikosi
+toki luka Ontula
 toki Elopanto
 jan Mewesi Witeka
 jan Sokonsi
@@ -6528,11 +6531,11 @@ jan Malija Pita
 jan sewi Totoli
 sitelen ꙮ
 jan sewi putunomitama
+jan sewi Tolinowiwakusupuneno
 toki luka Panama
-pali:lipu nasa
 esun Apama
 toki luka Kanpusi
-jan sewi Tolinowiwakusupuneno
+pali:lipu nasa
 kipisi:ma Kana
 tawa mun Atemi nanpa tu
 jan Jen Su
@@ -6540,9 +6543,9 @@ jan Esin li moli ala e ona sama
 kulupu:toki Elina
 kulupu:tok-N
 ma tomo Pinli
+Sulochana Gadgil
 mun Kasa
 telo Tuse
-Sulochana Gadgil
 kipisi:ma Kosiwa
 nena ma Misela
 jan sewi suli Utusipikanasaku
@@ -6550,42 +6553,42 @@ kulupu Studio 54 pi pana weka pi kalama musi
 toki luka Nepalu
 kulupu:tok-1
 jan sewi punosuno
-jan sewi Kinatelinukatapisijowikosini
 kulupu:toki pi kulupu toki kulupu Tupi-Kalani
 toki luka Lipija
 toki luka Lijatuwa
-jan Lopin
 Module:wd
+jan sewi Kinatelinukatapisijowikosini
+jan Lopin
 Module:i18n
 kulupu:toki Intelinwe
 jan Ma Opa
 jan Elin
 kulupu Lani
-sitelen tawa "ma tomo Tunpa"
 ma End
 Module:Fallbacklist
+sitelen tawa "ma tomo Tunpa"
 sitelen tawa "utala pi telo linja Peta"
-kulupu:tl-1
-jan Mako Otema
-kulupu:jan pi ma Kinejekatolija
 toki luka Mowisi
+kulupu:jan pi ma Kinejekatolija
+jan Mako Otema
 lipu ku
-kulupu Kinsi
 mun Juju
-wile
 jan sewi Pukapusinomisujalepana
+kulupu Kinsi
+wile
+kulupu:tl-1
 toki luka Ekato
-ma telo Nijuwatoputapu
-Module:ante mute
 jan sewi Apasima
 jan Elo won Panu
 toki luka Palakawi
 kulupu:telo suli pi ma Amelika lete
 jan sewi suli Mispokutuomi
 kulupu:jaki lili
+El Bluff
 jan Insi Palen
 toki Pilasin
-El Bluff
+ma telo Nijuwatoputapu
+Module:ante mute
 Module:Namespace detect/config
 kulupu:ma tomo pi ma lili Inan
 kulupu Samawa
@@ -6594,45 +6597,42 @@ kama kulupu Ijoko lon tenpo sike 1938
 kalama musi pi linja utala sama
 jan sewi suli Isupajao
 telo suli pi telo mama
+ilo Bereal
 ma telo Iju
 nena Pintan
-mi pilin la mi lon
-ilo Bereal
 ilo ChatGPT
+mi pilin la mi lon
 lipu open
 jan sewi suli Mimatupikowiloto
+kama kulupu Ijoko lon tenpo sike 2023
 nena ma Lala
 jan Sosin Pepa
 jan Liju Pun
 ma telo Topuwa
-kama kulupu Ijoko lon tenpo sike 2023
 tomo pi ma tomo A Noje
 tomo sewi Kanamulawakekatusi
-toki utala pi lipu walo lon ma Sonko
 waso suli Susijokamelu pi ma Alapi
+toki utala pi lipu walo lon ma Sonko
 kulupu:jan pi ma Santapiken
 jan sewi Kulamitupa
 toki luka Monko
 toki luka Sajusi
-pan kili poki pi ma Italija
 ma Lokutolo
 mun Sipunsun 2-18
 ijo musi pi ma Pali
+pan kili poki pi ma Italija
 jan sewi suli Kamujatatepime
 nasin Inso
 ma tomo Kiliwani
 jan Ke Newen
-tomo sewi suli Kokato
 kulupu:kijetesantakalu
 jan sewi Asinasusi
 Module:poki poka
 kipisi:lipu musi
 jan An Usen
 sitelen tawa pi kulupu jan meli lili pi ma nasin tomo Alupi
-tomo nanpa tu wan ale mute mute luka lon nasin Pa
-kulupu:tok-4
+tomo sewi suli Kokato
 jan sewi Asinasusi en Tenasusi
-lipu pi jan Eja Nasi
 lipu Diff
 kulupu:lete
 jan sewi Amenotutoesine
@@ -6643,85 +6643,88 @@ tomo sewi suli Tejosen
 kipisi:Both
 kipisi:ma kipisi pi ma Tona
 Module:Category handler/data
+kulupu:tok-4
+tomo nanpa tu wan ale mute mute luka lon nasin Pa
+lipu pi jan Eja Nasi
 kipisi:ma Sesesele
 kulupu Miwi
 kulupu:zh-Hans-3
 sewi Osaka
-tawa ma pi ma Samowa lon tenpo sike nanpa 2009
 jan Sapana Pon
 toki pilin pi ma Pali
 tomo sewi suli Kinokuma
 jan sewi Asinataka
 kama kulupu suli pi toki Epelanto lon tenpo sike 2023
 toki Wala
+tawa ma pi ma Samowa lon tenpo sike nanpa 2009
 nanpa pi sewi pini ala
 jan Kan Senlo
+toki Mini
 ilo leko en ilo sike
 tomo sewi Awasisipukanon
 jan Matelin
 jan Inapakumoli
-toki Mini
+nasa Isowalewinotosisan
+nasin pi soweli sama jan pi pini ala
 jan sewi Kunato
 jan sewi meli Jakami
-nasin pi soweli sama jan pi pini ala
-nasa Isowalewinotosisan
 kulupu Solitalisi pi ma Juke
 jan Son Li Ja
 sitelen ஔ
 jan sewi suli Jasinomi
-jan sewi Okotosijonokami
-ma lili Kalula Note Satenja
 toki luka Maketonija
 sitelen J
 jan sewi Katakulokusin
 jan Kowisumi Sesuko
+ma lili Kalula Note Satenja
+jan sewi Okotosijonokami
 suno pi jan 80 ale ale ale ale
 jan Niki Pali
 kulupu Tokijo Losi
-kipisi:poki ike
 toki luka Kinepisa
-kulupu:mama pi toki sin
-tenpo sike nanpa 1917 la seli suli lon ma tomo Tesaloniki
 toki luka Malawi
+kulupu:mama pi toki sin
+kipisi:poki ike
+tenpo sike nanpa 1917 la seli suli lon ma tomo Tesaloniki
 jan lon lupa
 jan Tun Si Lanan
-ma tomo Kanapu
 Module:Namespace detect/data
+ma tomo Kanapu
 jan Po Te
-jan Tuwi Kanokupolu
 jan Oku pi ma Molawa
-ma lili Susi Ikesijente
 jan sewi meli Aisu
-ma Loten
-12345
-Hamster & Gretel
+ma lili Susi Ikesijente
+jan Tuwi Kanokupolu
 jan Amanta Ama
 kulupu Wamesa
+Hamster & Gretel
 nena Ketatan
 ma esun pi jan monsuta Kolin
+ma Loten
+12345
 sitelen tawa Manka
 kulupu:nasin pi kulupu utala
 ilo Palasijon
 tomo sewi Atako en tomo sewi Jasaka
 jan Sunsaku Tamija
-jan Ikalisijujo
 lipu Hovno hoří
-kulupu:nasin soweli
 jan Simon Kije
 kipisi:ma Konko pi ma tomo Pasawi
 jan Wasili Temitenko
 jan sewi suli Isusijamawe
 jan Luka Pinelo Paten
-toki luka Kanpija
 jan Pijo Kise
 kulupu Tulipulesu
 ma tomo Poto San Palo
-jan Ilotata Ototake
+toki luka Kanpija
+kulupu:nasin soweli
+jan Ikalisijujo
 kulupu "sona ma pi tenpo lon"
-kipisi:ma Utun
 jan Kesi Waseman
+kipisi:ma Utun
 ma tomo Seneke
 ma telo Ano
+jan Ilotata Ototake
 nasin nanpa ma GF(2)
 kulupu:rue-1
 kipisi:nanpa ISBN
@@ -6735,9 +6738,9 @@ jan sewi Molitaku
 jan sewi Tajimamolosuku
 kipisi:lipu li seme
 toki Enken
+jan Penisitu Sileka
 kipisi:NUMBEROF
 toki Lomanitu
-jan Penisitu Sileka
 lipu lon
 kulupu:jan pi toki Intelinwe
 ma tomo Akila pi tomo lawa
@@ -6749,114 +6752,113 @@ jan sewi Nakasilapanono
 jan sewi suli Kikokamiwake
 kulupu:ma kipisi pi ma Pasiju
 jan sewi Amatumikaposi
-jan Tani Konsale
-kulupu Pali Nan
 jan sewi mije Kajakitu
 jan Tasijana Kolosisikowa
-ilo Piwili
-nasin mama meso
+misikeke pi pini pali pi ilo pi ijo Olekin
+jan Tani Konsale
+kulupu Pali Nan
+kulupu:ijo
 jan Nujuli
+ilo Piwili
 kulupu:ma tomo pi ma Pilipina
 toki Upula
 kalama Disco pi nasa ala
 lipu monsuta
 lipu open:ma Tona
 toki luka Luwanta
-kulupu:ijo
+nasin mama meso
 len pi ma Ensi
 Module:Category handler/blacklist
-jan Wini Sawi
 jan sewi Molitasi
 kulupu:jan pi ma Loma pi tenpo pini
-lipu pu pi toki Epelanto
+jan Wini Sawi
 kulupu kalama musi jan lili pona
 jan sewi Kanon
 sitelen Onima
 kulupu:ijo pali pi tenpo pini
-ma tomo Kaso
-soweli pan pi ma Jewe
-nasin sewi Isilan lon ma Ukanta
 jan sewi meli Kikawa
+soweli pan pi ma Jewe
+ma tomo Kaso
+nasin sewi Isilan lon ma Ukanta
+lipu pu pi toki Epelanto
 jan sewi suli Amanosakitama
-lipu Lackadaisy
-jan Atan Sesi
-ma Sisi pi jan ala
-jan sewi suli Katakulape
-jan Sijo
-jan Ate Alijan
 jan Son Pawa Mino
 kulupu Pimeson pi ma Italija
+jan Atan Sesi
 jan sewi Suisin
+jan sewi suli Katakulape
+jan Ate Alijan
+jan Sijo
+lipu Lackadaisy
+ma Sisi pi jan ala
 kulupu:ma kipisi Kin
-jan sewi suli pulutama
 toki Ulopi
 kulupu:ma pi nasin loje
-kule Pali pi soweli Pantela Siki Sontawika
 Module:Val
-unpa pi palisa unpa tu
-toki luka Kiposi
 lipu Puka
 telo Kopola
 jan Su Enlison
+toki luka Kiposi
+unpa pi palisa unpa tu
+kule Pali pi soweli Pantela Siki Sontawika
+jan sewi suli pulutama
 tomo sewi Ukijotuka
 kulupu:kulupu Nintento
-supa walo sitelen
-Colorless green ideas sleep furiously
 kipisi:kule pona
 tomo sewi Katulakinimasuponowikatusi
+supa walo sitelen
+Colorless green ideas sleep furiously
+Module:wd/i18n
+jan sewi suli Kusu
 telo Miki
 kalama namako pi kepeken sike
-jan sewi suli Kusu
-Module:wd/i18n
 ante Mikolelijela
 jan sewi mije Amenopisasa
 jan sewi suli Itupajapime
-sitelen tawa "ma Pali"
+monsuta Pukasali
+toki Wapili Lanpaku
 tomo sewi Awekuni
 80 jan sewi
-toki Wapili Lanpaku
 jan ale li sama tan open
+jan sewi meli Tanapata
 ma tomo Pali lili
 awen ale
 kipisi:kulupu Juniko pi sitelen Pali
 ilo kon Plasma
 pali:UuU
 jan li alasa pona e ijo li pakala e ona
-monsuta Pukasali
-jan sewi meli Tanapata
 jan Ilaki Manketa
 sitelen Kuntalija
 telo Situpi
 ma Kanka (tenpo pini)
 jan Tamin Sotuli
+sitelen tawa "ma Pali"
 sitelen க்
 tomo sewi Atuma
 jan Sotan Pali
-kulupu pi musi pi sike noka pi ma kipisi Seki
-jan sewi meli Onote
-jan Layan Mano
 jan Ijowa
+kulupu pi musi pi sike noka pi ma kipisi Seki
+jan Layan Mano
+kipisi:cladogram
 jan Wensi Api
 kipisi:ma tomo pi ma kipisi lili Solija
-kipisi:cladogram
-toki Wakilu
 jan Pali Lawatalija
+toki Wakilu
+jan sewi meli Onote
 nasin nanpa Pipi
-jan Lon Kepesu
 tomo sewi Itotupasiman
 toki Ninija
 toki luka Kuwasi
 kulupu:wan pi ijo lili
-sitelen ஞ்
-jan An Maki Pali
+jan Lon Kepesu
 jan Tewo Wenpo
+jan An Maki Pali
+sitelen ஞ்
+jan Selemi Tesi
 jan Pa Susuki
 tomo sewi Ikatusi
-jan Selemi Tesi
 tomo sewi suli Mijosin
-toki Anli
-toki Lipulali
-tomo sewi Apeno
+jan Nawila Punama
 tomo sewi Apusina
 sitelen ச்
 tomo sewi Otu
@@ -6864,9 +6866,11 @@ toki luka Samowa
 musi Lopaken
 jan Kala Jelemijasen
 kulupu Ensiwi pi ma Intonesija
-jan Nawila Punama
-tomo sewi Tutuleko
+toki Lipulali
+tomo sewi Apeno
 toki luka Lunpan
+tomo sewi Tutuleko
+toki Anli
 jan Josan
 kulupu Tama
 jan sewi Amasukume
@@ -6877,63 +6881,63 @@ tomo sewi Katukasi
 jan sewi suli Tojokumono
 tomo sewi Katulakisitolinimasuwamenopakatusinomikoto
 sitelen tawa "moli sewi"
-kulupu:nasin
 kipisi:lon
+kulupu:nasin
 kulupu Silimo
-jan Elisa Lan
+jan Masa Pulo
 kulupu:jan pi toki pona
 tomo sewi suli Kijosu
-toki Mansi
-nena ma Ilu
+tomo sewi Itusan
+jan Nise Pon
 kulupu:toki Awawi
+toki Mansi
+tomo sewi Awe
+tomo sewi Itumotasijasakamipunsi
+jan sewi meli Sapo
+lipu Tokipona.info
+jan Inke Ose
 jan Esi Eke
 toki ilo Natesiko
-tomo sewi Itumotasijasakamipunsi
-tomo sewi Awe
-jan sewi meli Sapo
-jan Nise Pon
-tomo sewi Itusan
-lipu Tokipona.info
+jan Elisa Lan
+nena ma Ilu
 kulupu:lipu 1984
-jan Inke Ose
-jan Masa Pulo
 moku Kajopinto
 tomo sewi Kotopila en tomo sewi Otoli
 ilo Pukase
 tomo sona Pajotenkolosi
+ma tomo Asuwa
 kipisi:toki sin
 kulupu Kemensipu
 tomo sewi Asi
 jan Ona Ka
-ma tomo Asuwa
-tawa lon kon Precision Air nanpa 494
-kulupu pi nasin Ma lon ma Sonko
 kulupu ma Alije
+kipisi:lipu open la seme li sin lon ma
 kulupu Atan
 kipisi:kule tu pi kipisi sitelen
 tomo sewi Ikatusi
 toki luka Ilakija
 ShangKuan Liang-chih
+tawa lon kon Precision Air nanpa 494
 pipi ike pi wawa nasa
-kipisi:lipu open la seme li sin lon ma
+kulupu pi nasin Ma lon ma Sonko
+moku kala Majuntan
+sitelen ண்
 jan Silan Le Konte
 toki Lanpeta
 sitelen Palemona
 jan sewi suli Sasikuni
-jan sewi suli Misakusi
 sitelen tawa "tenpo kama pi jan Jesu lon nena ma pi telo loje"
-ilo 15.ai
 tomo sewi Sinotu
 sitelen அ
 toki Kopasa
-moku kala Majuntan
-sitelen ண்
+jan sewi suli Misakusi
+ilo 15.ai
 jan sewi suli Okamusumi
 tomo sewi Isitu
 sitelen Okina
-Lapani
 toki luka Mijama
 jan sewi Isunome
+Lapani
 pilin ante suli pi lipu Pipija
 jan Ulan Tuja
 jan sewi Jasimamusi
@@ -6943,38 +6947,38 @@ mun monsuta
 ma tomo Kasijanaka
 telo loje waso en pan linja kepeken kili lon telo namako
 jan Jeko Lewi
-tomo sewi Kutupasimanku
+sitelen tawa "soweli Aki en pipi"
+esun Antelo
+tomo sewi Takatupime
 pali:ma mi lon ilo Siko
 tomo sewi Watatumi
 ma sona Powilan
-tomo sewi Takatupime
-sitelen த்
-sitelen tawa "soweli Aki en pipi"
-kulupu Tonpu
 tomo sewi Kunisatusi
+kulupu Tonpu
 tomo sewi Sono en tomo sewi Kala
 tomo sewi Amatelasumikamitakakula en tomo sewi Iwato
-esun Antelo
-ma tomo Tako
+tomo sewi Kutupasimanku
+sitelen த்
 tomo sewi Apulapi
-kulupu Kipotosijon
+jan Kosali Sipuwa
 tomo sewi Ojosami
 toki luka Eliteja
 soweli musi Akapeko
-ma Keke
-jan Kosali Sipuwa
 Strč prst skrz krk
 ma Kanpitanu
+ma Keke
 toki Pasiki
 ma tomo Wesapu
+kulupu Kipotosijon
 tomo sewi Apasili
-SWEET16
 jan Ota Jukijo
 jan Pen To
-jan Kuwi Li
 kulupu mama Opekin
-toki musi pi kalama kon pi ma tomo Jelewan
 kulupu:ilo pi kalama uta
+SWEET16
+toki musi pi kalama kon pi ma tomo Jelewan
+jan Kuwi Li
+ma tomo Tako
 sitelen ட்
 ma tomo Muta Malija
 tomo sewi Awetopasipime
@@ -6982,10 +6986,10 @@ tomo sewi Apejosi
 kulupu:zh-Hant-1
 kulupu:ilo pi kalama musi
 kipisi:'s
-kama sin nanpa tu: kulupu lawa pi tawa sewi
-nena ma Osinin
-jan Pita Soto
 jan Sapina Losata Kape
+nena ma Osinin
+kama sin nanpa tu: kulupu lawa pi tawa sewi
+jan Pita Soto
 kule seli en kule lete
 toki luka Jamanija
 sitelen "jan pi wile lawa li toki e lon"
@@ -6995,45 +6999,45 @@ kulupu:kulupu jan Wa lon ma Intonesija
 toki luka Somalija
 ilo Kamata
 jan Ten Wesu
-toki luka Kata
 tomo sewi Apo
+toki luka Kata
 suno pi tenpo sike ale
 tomo sewi Otukitasija
-jan Panate Mijan
-moku Towito
 kulupu Kupu en jan Kasa
 toki luka Tuku
 kulupu Upula
-nena ma Pinten
-toki pi ma Aman
 kalama Pani Atan
 kulupu:ma tomo pi ma Unan
-kulupu Pali pi sitelen tawa weka
+jan Panate Mijan
 toki Epanja pi ma Pilipina
+kulupu Pali pi sitelen tawa weka
+toki pi ma Aman
+nena ma Pinten
 lipu pu pi toki Kanse
+moku Towito
 toki Polijepo
 tomo sewi Kitukitasija
 kulupu:tok-0
 sitelen ந்
-kule Pali pi soweli Eku Pelu Kapalu
 tomo sewi Ikatusi
+kule Pali pi soweli Eku Pelu Kapalu
 kipisi:Tree chart/start
 jan Tewi Maja
-toki luka Asepajan
 Module:Clade
 toki Sintu
 sitelen Ekaja
-jan Payan Son
 jan Natali A
 jan Sesilija Sinele
 nena ma Tapen
 kasi Wepisi Pali
-lipu pu pi toki Tosi
-toki luka Pukinapaso
 jan Ajo Etu
+utala pi ma Kakajan
 kulupu Wala
 tenpo musi Ponikon
-utala pi ma Kakajan
+toki luka Asepajan
+lipu pu pi toki Tosi
+jan Payan Son
+toki luka Pukinapaso
 jan Sijosimowi Masi
 ma La Palta Te Pasi
 tomo sewi Atu
@@ -7053,10 +7057,10 @@ toki luka Katelo
 nena Pilinsi
 tomo sewi Iwasitu
 tomo sewi Takalatuka
-musi Kowikowi
 tomo sewi Kosaki en tomo sewi Komoli en tomo sewi Alasaka
-tomo sewi Jutulupa
+musi Kowikowi
 sitelen lape sama
+tomo sewi Jutulupa
 tomo sewi Kapasansaenatumi
 tomo sewi Itutonoku
 tomo sewi Asipajo
@@ -7069,13 +7073,23 @@ toki Pali pi ma Naselija
 sitelen ங்
 jan sewi Kikosasikatawake
 jan sewi Amanokantama
-ma Pala
-jo
-mu
-paka
-waje
-topo
-namako
+Ruttkaý-Nedecký
+Lalchhandama
+Aowphol
+Jillings
+Tsi
+Sadoshima
+jan Kontansino Pali
+pipo
+tenpo pona
+ilo oko
+mun
+lanpan
+jan I Sisi
+tomo sewi Takemikatusi
+tomo sewi Apito
+Glasswell
+ko suwi
 tomo sewi Enkisiki
 tomo sewi Enkisiki ale lon ma Sikuko
 tomo sewi Enkisiki ale lon ma Kaka
@@ -7086,28 +7100,31 @@ te
 wawa tenpo
 wowujiti
 toki sin
-van der Meel
 Elhadad
-jan Kontansino Pali
+van der Meel
+jan sewi meli Tamajala
+kipisi:nimi lon toki pona
+Zahido
+Oosterlaan
+tomo sewi Enkisiki ale lon ma Sakami
 McAra-Couper
 Van Wagner
-linja lipamanka
 tomo Usu Santuwalijun pi ilo tawa
 tomo M Boutique Station 18
-kulupu Wikimenija pi tenpo sike nanpa 2024
 tomo sewi Osima en tomo sewi Okitusima
 tomo sewi Enkisiki ale lon ma Pinko
 ma Isale en ma Ilan li utala
-Carrazza
-Lobiņš
-Ratima
-ilo pana PA-15 pi sike lili tan ma pali pi ilo utala pi ma lili Pameto
+Hekera
 tun
 ijo poki
 ko lili
 tonpite
 wan luka
 nutan
+ilo pana PA-15 pi sike lili tan ma pali pi ilo utala pi ma lili Pameto
+Ratima
+Lobiņš
+Carrazza
 jan Matelike
 jan sewi Sukane
 ijo akesi
@@ -7126,10 +7143,8 @@ Allamanda
 Kincha
 vivi
 kijosin
-Speliotes
 jan Mewi Neson
 Tigano
-ma ko Sintu
 jan sewi Simata
 jan Salo Penton Pi
 tomo pi mun lili laso
@@ -7140,117 +7155,120 @@ kasi pimeja
 kulupu:tomo sewi Enkisiki lon ma Aki
 toki Nukolo
 Millton
-jan Alesante Neponijasi
 De Simeis
-jan Asi Samenson
-jan sewi Amatumala
-jan Lowa Sa
-sitelen Kinsi
-tomo sewi Kasiman en tomo sewi Kasuka
-Māhina-Tuai
-jan Tako
-Naeemah
-ilo poki seli pi kasi
-lipu Linku
-tomo sewi Apito
-tomo sewi Takemikatusi
-jan sewi meli Tamajala
-kipisi:nimi lon toki pona
-mun
-lanpan
-pipo
-tenpo pona
-ilo oko
-jan I Sisi
-Zahido
-Oosterlaan
-tomo sewi Enkisiki ale lon ma Sakami
-Statnikov
-sitelen pi ken suli
-Divvala
-kulupu pali pi sitelen pona
-Zechiedrich
-Steyerberg
-Yaldwyn
-Kobilarov
-Jeyaraney
-De-Regil
-Sakthithasan
-Ellaway
-Oupický
-Chien-Chia
-Soejarto
-Khaykovich
-oko
 tenpo musi Ewepi Nowe
 opasan
 kiki
 wawajete
+oko
+jan sewi Amatumala
+jan Lowa Sa
+sitelen Kinsi
+tomo sewi Kasiman en tomo sewi Kasuka
+jan Juli Ose
+Māhina-Tuai
+jan Tako
+Naeemah
+Farren-Dai
+jan Pe Lewa
+Birmili
+jan Lesisija Sata
+Anenburg
+lipu Linku
+ilo poki seli pi kasi
+Stasia
+sitelen pi ken suli
+Statnikov
+Yaldwyn
+kulupu pali pi sitelen pona
+Steyerberg
+Zechiedrich
+Divvala
+Kobilarov
+Jeyaraney
+Moisan-De Serres
+Ruhberg
+Soejarto
+Oupický
+Khaykovich
+Chien-Chia
+Ellaway
+Sakthithasan
+De-Regil
 Managua
 tomo sewi Enkisiki ale lon ma Mutu
 Terezow
-Ruhberg
-Hekera
-Moisan-De Serres
-Birmili
-Anenburg
-Stasia
-Farren-Dai
-jan Pe Lewa
-jan Juli Ose
-jan Lesisija Sata
-Glasswell
-Jillings
+Zeggini
 tawa ma lon ma palisa Kansaka lon tenpo sike nanpa mute ale mute luka
-Sadoshima
-Lalchhandama
-Aowphol
-ko suwi
-Ruttkaý-Nedecký
+von Mehren
+kulupu Wikimenija pi tenpo sike nanpa 2024
+Kais
 jan Winton Ten
-Tsi
+Ashgar
+Chiarcos
+jan Alesante Neponijasi
+linja lipamanka
+Tschürtz
+jan Asi Samenson
+jo
+mu
+topo
+paka
+namako
+waje
+ma Pala
+Crnjak
+Speliotes
+ma ko Sintu
+Majounie
 Duarah
-Marelise
-kulupu:th-2
 luka wan
 kamalawala
 ijo sina
+Rujirawan
+Ampai
+Jagamaya
+Gladenkova
+Charoenphol
+jaki lawa pi ma Italija
+Blanco-Soler
+Te Rerekohu
 Umair
 Hawrylowicz
 Weibiao
-Charoenphol
+Gebreluel
+Charl
+Thomas-Oates
+van der Geize
+Derom
 tepo
 jan ike
 kiwen laso
 tasun
-linja suwi
 luka luka
+linja suwi
 Libarkin
-Charl
-Thomas-Oates
-Gebreluel
-Andersson-Engels
-Thues
-jan sewi mije Unosi
-Hermisson
-van der Geize
-Derom
-toki Sunta
+Hutiri
+O'Hallahan
+tomo sewi Enkisiki ale lon ma Wakasa
+Xirocostas
+lupa Sintu
+Lea-Anne
 jan sewi suli Apulahi
 Plymley
 Odirachukwu
 Balachowsky
-Mandui
 nasin lawa li lon ma Juke li lon ma Juwese
 Esmay
 tomo musi Palini
-jan Kana Kesi
 Chunara
+jan Kana Kesi
 jan An Aso
-Hutiri
-O'Hallahan
-tomo sewi Enkisiki ale lon ma Wakasa
 Linares-Barranco
+Hermisson
+Thues
+Andersson-Engels
+jan sewi mije Unosi
 ko kasi
 tawa sona
 molusa
@@ -7264,13 +7282,6 @@ opa
 pomotolo
 sitelen sitelen
 jan Sulija Aman
-nimi Patatuna
-mulapisu
-kijan
-saja
-sowoli
-ma kasi
-nena
 sitelen lon tomo Kinlin
 tomo sewi Ituka
 Bartoševičius
@@ -7293,82 +7304,95 @@ jan kasi
 tomo unpa
 Migler
 Gauri
-teje
-san
-jan Alana Sanpon
 kalama musi
 len noka
+teje
+jan Alana Sanpon
+san
 Belghit
 kalama musi Petotakonikapokalisotanopatananatananajaletonopanetasantapekininkomasiletanesin
-38457
 kulupu:uk-5
 Barbraud
 tomo sewi lili Enkisiki
+38457
 kulupu:hu-1
+kulupu:th-2
+Sakuishi
+Skarsgard
+Jubelin
+Grassucci
+Hemmati-Brivanlou
+Thilak
+Wigge
+kulupu:sitelen pona
+Deneke-Gerth
+Marelise
 nasin
 tomo sewi Asi
-Siim-Kaarel
-kulupu:sitelen pona
-Gladenkova
-jaki lawa pi ma Italija
-lupa Sintu
-Lea-Anne
-Blanco-Soler
-Te Rerekohu
 Module:NUMBEROF/rank
 jan Son Alan Kin
 tomo sewi Kotumi
 jan Sijeko Si Masija
+Sidny
 kulupu jan Wa lon ma Tona
 Jymmys
 Priantoro
-Xirocostas
-Sidny
+Hasenpusch
 Aakrosh
-Klokmose
+Dorleta
+Hummelshoj
+sike akesi suwi
+Venigalla
+kulupu:ma pi ma Epanja
+Fomison-Nurse
 Deepesh
 Ciccarino
-Sim-Smith
-Hongyu
-Hasenpusch
-Hummelshoj
-Fomison-Nurse
-Venigalla
 Yaping
-Chia-chien
-Dorleta
-Ündar
 Luinge
-kulupu Kensisisawinte
-jan Elisa Kanka
+Ündar
+Chia-chien
+Klokmose
+Hongyu
+Sim-Smith
 masu
 kalijopilale
 kelo
 mije unpa
 sijesuwa
-sike akesi suwi
-kulupu:ma pi ma Epanja
-Rujirawan
-Ampai
-Jagamaya
+kulupu Kensisisawinte
+mulapisu
+ma kasi
+kijan
+sowoli
+saja
+nena
+Mandui
+jan Elisa Kanka
+Siim-Kaarel
+toki Sunta
+nimi Patatuna
 pilin seme
 token
 sona toki
 jonke
 sin
 Astrid Olsdatter Skreå
-tomo sewi Ojamatumi
-tomo sewi Ojamatumi
-tomo tawa Kote Sante
-kala Asi
-e
-na
-ijo pilin
-to
-jan ni
 Parvex
 jan Vami_IV
 toki soweli tan jan Beatrix Potter
+lipu Anna's Archive
+Zhaoping
+Yuanjian
+Katrak
+Amirrasoul
+Sendhil
+sitelen tawa "olin mute nasa"
+jan Jenewi Nole
+Anang
+Lasek-Nesselquist
+Webala
+jan sewi Pansiku li moli
+kala Asi
 lenlen
 jan wawa
 masalo
@@ -7394,7 +7418,6 @@ waleja
 utala
 tomo sewi Asiko
 kama kulupu suli pi toki Epelanto lon tenpo sike 2024
-Matanuku
 tomo sewi Atasi
 Teplitskiy
 Marilize
@@ -7407,7 +7430,6 @@ Trubuhovich
 tomo sewi Enkisiki ale lon ma Ijo
 Strandhag
 Amlund
-lipamanka
 telo Mase
 jen
 lun
@@ -7419,14 +7441,12 @@ luka
 tan
 Tarren-Sweeney
 soweli lili tomo pi ma Mesiko
-jan sewi Pansiku li moli
 jan sewi meli Tatenui
 ijo kalama
 ike lili
 tomo ni
 wakalito
 kulupu Mikapesi
-toki pona
 jan Paka
 jan Sosi Kalake
 Gardner-Gee
@@ -7444,7 +7464,6 @@ Tzoulaki
 pali pi lon ala tan jan Sema
 jan Tana Tuki
 Tavakilian
-sitelen tawa "olin mute nasa"
 jan sewi Kuninosatusi
 Nemchin
 van Hoogenhouck Tulleken
@@ -7471,42 +7490,48 @@ Tassia
 Batish
 nasin Enpeke
 Oscier
+Nagasuma
+Evfimievski
+Andreiwid
+Nylandsted
+Nylandsted
+Tse-Heng
+nasin Enpeke
+Harrison-Kirk
 Cubrinovski
 jan sewi Amenopipalosinatomi
-Harrison-Kirk
-Nikfar
-Raihani
-Nylandsted
-Nylandsted
-Andreiwid
-Evfimievski
-Astea
+Tassia
+Batish
 Glenroy
-Daschek
-Mourato
-jan sewi meli Ajonumamasimayo
-tomo sewi Asiwase
-jan Ilo Pali
-tomo sewi Enkisiki ale lon ma Kosuke
-Stageldoir
-Nagasuma
-jan Ilo Pali
-tomo sewi Asiwase
-jan sewi meli Ajonumamasimayo
+Astea
 Stageldoir
 Estair
-Tearikivao
+tomo sewi Asiwase
+jan sewi meli Ajonumamasimayo
+jan Ilo Pali
+kasi kule
+ijo alasa
+ijo mu
+sona lili
+sisa
+owe
+Pavett
+Dancberga
 Mourato
-Fideli
-tomo sewi Enkisiki ale lon ma Kosuke
+Tearikivao
 telo Masi
-Odiseo
-Zhaoping
-Anang
-lipu Anna's Archive
-jan Jenewi Nole
+tomo sewi Enkisiki ale lon ma Kosuke
+tomo tawa Kote Sante
+toki pona
+jan ni
+ijo pilin
+to
+e
+na
+kala Asi
+lipamanka
+jan sewi Pansiku li moli
 Atalay
-jan sewi suli Awasima
 jan sewi suli Ijonusi
 ma tomo Seli Ikanta
 su pi soweli palisa
@@ -7535,116 +7560,29 @@ itomi
 ke
 kun
 nimi
+Lapidot
+Gymrek
+ilo Tuwita
+Idawati
+Spalis
+Sinkēvičs
+Cláudio
+Onditi
+Pérez-Consuegra
+Trujillo-Arias
+Lingford-Hughes
+Tektonidou
+Umbrello
+toki a, jan Jonatan!
+jan Kipin
 Rabinstein
 lupa meli
 tomo sewi Nisijalakaminali
 sitelen telo
-Spalis
 Arumugam
-Brandizi
-leko nimi
-Sookee
-Gearner
-Ashray
-Meagher-Lundberg
-jan Musija Suma
-pun
-mije
-kili suwi
-kepi
-yupekosi
-siwan
-sen
-meli tonsi
-nimi sin
-anpa
-ijo mije
-ilo open
-kalu
-mimuki
-wan Tansin
-ilapa
-nano
-men
-pakala
-kijetesantakalu
-Every-Palmer
-Coralanne
-Faloutsos
-Porter-Bolland
-Mavrogenes
-Ankolekar
-Geyle
-Shizuru
-Orlati
-Harminder
-Samantara
-tomo sewi Kumano
-tomo sewi pi mani pana tawa tenpo musi sewi mun en tenpo musi sewi Niname
-tomo sewi Molinatuma
-jan sewi meli Ijosu
-Modestinus
-jan JanKaKo
-Remediakis
-Nekaris
-Raisbeck-Brown
-Lewycka
-Module:lipu
-Gebrekirstos
-nena Kopole
-toki Paseju
-tomo sewi Enkisiki ale lon ma Tasima
-tomo sewi Enkisiki ale lon ma Pitu
-kipisi:poki pona
-toki a, jan Jonatan!
-Han-Jou
-jo
-ijo waso
-loje jelo
-panke
-ansu
-mama mije
-masenta
-Theadom
-kama kulupu Ijoko lon tenpo sike 2024
-Sukritthira
-de la Brethoniere
-ilo Tuwita
-Sinkēvičs
-Pohe
-Gulumian
-suli
-Yánez-Muñoz
-Van Uitregt
-Kardailsky
-Doolan-Noble
-Tumkur
-Frédou
-Khand
-Bohøj
-Ekomadyo
-Maoate
-Postaire
-ijo tawa
-ijo Stella
-ijo lukin
-ilo moli
-unikijetesantakalu
-ju
-jan sewi Mase
-kute
-jan Sape Panosijan
-Labudina
-tomo sewi Enkisiki ale lon ma Jamato
-tomo sewi Enkisiki ale lon ma Inapa
-Colega
-van Bolhuis
-Afdhal
-tomo sewi Enkisiki ale lon ma Sima
-jan Kipin
+kulupu AISI
 apeja
 jelo
-Klevebring
 iki
 ijo lupa
 luka wan tu
@@ -7653,10 +7591,115 @@ ijo pana
 ijo olin
 nena mama
 tenpo ni
+Klevebring
 non
-kulupu AISI
+Sookee
+tomo sewi Molinatuma
+tomo sewi pi mani pana tawa tenpo musi sewi mun en tenpo musi sewi Niname
+jan JanKaKo
+jan sewi meli Ijosu
+Colega
+Afdhal
+van Bolhuis
+tomo sewi Enkisiki ale lon ma Sima
+Ashray
+Meagher-Lundberg
+pun
+mije
+kili suwi
+kepi
+yupekosi
+siwan
+wan Tansin
+ilapa
+nano
+men
+pakala
+kijetesantakalu
+Every-Palmer
+Coralanne
+Shizuru
+Ankolekar
+leko nimi
+Modestinus
+Samantara
+Brandizi
+Orlati
+Harminder
+Faloutsos
+Nekaris
+Raisbeck-Brown
+Geyle
+Remediakis
+Mavrogenes
+Porter-Bolland
+tomo sewi Kumano
+Lewycka
+Module:lipu
+Gebrekirstos
+nena Kopole
+kipisi:poki pona
+kama kulupu Ijoko lon tenpo sike 2024
+Han-Jou
+jo
+Theadom
+ijo waso
+loje jelo
+panke
+ansu
+mama mije
+masenta
+Sukritthira
+de la Brethoniere
+Gearner
 Anaíra
+Krapp-Schickel
+Te Waru
+Jaghoori
+Al-Abdul-Wahid
+Aliaga-Alcalde
+Handesten
 Mengran
+Frédou
+Kardailsky
+Tumkur
+Yánez-Muñoz
+Van Uitregt
+Gulumian
+suli
+Pohe
+Khand
+Ekomadyo
+Bohøj
+jan sewi Mase
+ijo tawa
+ijo Stella
+ijo lukin
+ilo moli
+unikijetesantakalu
+ju
+tomo sewi Enkisiki ale lon ma Jamato
+tomo sewi Enkisiki ale lon ma Inapa
+toki Paseju
+tomo sewi Enkisiki ale lon ma Tasima
+tomo sewi Enkisiki ale lon ma Pitu
+Labudina
+Doolan-Noble
+Maoate
+Postaire
+kute
+jan Sape Panosijan
+jan Musija Suma
+anpa
+jan sewi suli Awasima
+kalu
+ijo mije
+ilo open
+mimuki
+meli tonsi
+nimi sin
+sen
+Gebenini
 Angsana
 Beheregaray
 jan sewi Silo Sentai
@@ -7666,19 +7709,16 @@ kisa
 ma tomo Palewa
 Brédas
 tomo sewi Ipetukanali
-Module:lipu la seme
 tomo sewi Kanajamapiko
 Vlierboom
-sama
-pilin
-jan JoKa
-ijo ma
-ijo ona
-kiwen walo
-aja
-sona tenpo
-musi lili
-ilo musi
+sitelen unpa pi soweli Poni
+jan Pite Kato en telo mama soweli
+Tuhi
+Wiltshaw
+Boyina
+Chorghe
+Module:sitelen nanpa pan
+Ruiz-Morales
 Griesche
 jan sewi suli Jasulao
 jan sewi meli Kimekoso
@@ -7697,20 +7737,48 @@ Moussavi-Harami
 jan Kasepi
 Yurchenco
 Jekő
-Szepesvári
-Simperl
+Jouanguy
 von Deimling
-loje
-ma Pelu
-tomo sewi Punatama
-Nollenberger
+Simperl
 Shazeer
-Tsakanikos
+Nollenberger
+loje
+ma pona
+sisi
+ijo lete
+jan mute
+ijo weka
+antepan
+koni
+ma Pelu
 Gruenpeter
+Szepesvári
 telo Enanata
 jan sewi Upotosi
 jan sewi suli Miposusumi
+sama
+pilin
+ilo musi
+ijo ma
+ijo ona
+kiwen walo
+aja
+sona tenpo
+musi lili
+jan JoKa
+esun Amason
+Heru
+Module:lipu la seme
 lupa pakala
+Maia Neto
+Himabindu
+jan sewi meli Wakatukus
+kulupu Wake
+Shenbrot
+Ditor
+Garcia-Retamero
+Prezoto
+Maunders
 kulupu Pankiko
 majuna
 epikule
@@ -7720,25 +7788,22 @@ uka
 suno sama
 Shengjing
 Mirkku
-Maunders
 jan Umijotalu
 Mark-Shadbolt
 tomo sewi Enkisiki ale lon ma Sikusen
 jan Eli Kikila
 Gezahegn
-esun Amason
 jan sewi Susensi
+jan sewi Tunukuwi
 jan sewi Ikukuwi
 jan sewi Ipika
-jan sewi Tunukuwi
-Smollan
-jan sewi Kipisatumi
-jan Sen Wemupo
-jan Tan Ikijo li moli e jan
-tomo sewi Kotumolijaso
-tomo sewi Enkisiki ale lon ma Jamasilo
-Fox-Turnbull
-Techatassanasoontorn
+Tsakanikos
+Baumketner
+soweli Pasisa Tason
+jan Lese Ro
+Igelese
+tomo sewi Punatama
+kulupu:jan lawa pi ma Mesiko
 Vidwans
 tomo sewi Tojotumi
 Naggie
@@ -7746,38 +7811,48 @@ Timpany
 kiwen loje
 Szyld
 Stosh
-jan sewi Amenomikakeno
+Fox-Turnbull
+Techatassanasoontorn
 tomo sewi pi mani lawa ma
-kulupu Enken
-ijo pi pona kulupu
+jan sewi Amenomikakeno
 pilin ala
 kili jelo
 pimeja loje
 kalamARR
 tomo lape
 pika
+kulupu Enken
+jan Tan Ikijo li moli e jan
+tomo sewi Enkisiki ale lon ma Jamasilo
+tomo sewi Kotumolijaso
+jan Sen Wemupo
+jan sewi Kipisatumi
+Smollan
+ijo pi pona kulupu
 Schoenbohm
 Xinhuai
 Oberschneider
 jan Wesi LePana
 toki nasa la jan Jesu li unpa e mije lon sitelen tawa
-jan sewi meli Wakatukus
 ma sona Sensa
-kulupu Wake
-Sheffer
-kulupu Moto
-sitelen "mije li toki e lon nanpa wan"
-Rilka
 Semprebon
-Bissan
+Sheffer
+Rilka
+kulupu Moto
 sitelen pi toki pona
-Jin-Kyung
+Bissan
 Puente-Lelièvre
+Jin-Kyung
+Qingyu
+tomo
+jan sewi Nako
+jan Nalupi
 no
 mu
-linja telo Sinulu
-jan sewi Nako
-tomo
+Chtanova
+Hikaka
+tomo sewi Ojamatumi
+len lawa
 ijo en
 tomo mani
 kikolo
@@ -7785,33 +7860,10 @@ hD
 tonsi lili
 tenpi
 linluwi
-len lawa
-Chtanova
-Hikaka
-tomo sewi Ojamatumi
-jan Nalupi
-Qingyu
-ma pona
-sisi
-ijo lete
-jan mute
-ijo weka
-antepan
-koni
-Igelese
-jan Lese Ro
-soweli Pasisa Tason
-Jouanguy
-Baumketner
-kulupu:jan lawa pi ma Mesiko
-Chorghe
-Module:sitelen nanpa pan
-sitelen unpa pi soweli Poni
-Tuhi
-Boyina
+sitelen "mije li toki e lon nanpa wan"
+linja telo Sinulu
 Saouter
-Wiltshaw
-jan Pite Kato en telo mama soweli
+Pieribone
 nan
 nimisin
 sitelen pona
@@ -7828,21 +7880,51 @@ kekanSan
 ijo lon
 Fallini
 jan sewi Tanikuku
+Shrestha-Ranjit
+Fadyl
+Foissner
+Yongqing
+Holinski
+kipisi:toki nimi
+Vengosh
+Tryapitsyn
+Seham
+Dobrotworsky
+Gâteblé
 Makapedua
 Graybiel
 Trudgill
 Wallace-Bell
 Shabir
-Klopfstein
-tomo sewi Enkisiki ale lon ma Iki
-ilo Deepseek
+Kolokesa
+Modestine
+sijelo tonsi la nimi
+Sarigiannis
+Meyer-Wieser
+kule mun
+kikulo
+ijo telo
+sewi
+jan sewi meli Kulosimawisonomiki
+jan sewi meli Kinalasi
+Bähr-Mahmud
+Petschenka
+kulupu:kalama musi pi nasin loje
+Deanfield
+Avouris
+jan Ita Pijo
+Gärtner-Roer
+Zaganjor
+Subar
+Chornock
+Pattabiraman
+Shibom
+Bowern
 ilo suno lupa
 kalama musi Otemojan
 Guerrina
 len lawa
 nasin sitelen
-Caicci
-Jayakaran
 toki sona
 lisana
 Rosanowski
@@ -7852,17 +7934,6 @@ tomo pali
 ijo lipu
 jan alasa
 silapa
-kule mun
-kikulo
-ijo telo
-sijelo tonsi la nimi
-Modestine
-jan sewi meli Kinalasi
-jan sewi meli Kulosimawisonomiki
-sewi
-Burighel
-Stuphorn
-Matoe
 pakola
 ijo supa
 siwala
@@ -7871,24 +7942,13 @@ jan sewi meli Sakitama
 tomo sewi Enkisiki ale lon ma Aki
 tomo sewi Take
 jan O Amu
-Reuchamps
-Shivade
-jan sewi Silapiwake
-Čagdurovna
-kijetesantakalu Simasi
 Tilli
-Emstovich
+kijetesantakalu Simasi
+Reuchamps
 Exworthy
-Fadyl
 jan Makasu Nikolaje
-tenpo sike #2025 la wawa suno li weka tan ma Elopa
 tomo sewi Sisimituka
-Styrkarsdottir
 Delchef
-Mellanie
-jan Latosa Pisiwi
-lipu Lapo
-nin
 ijo jelo
 jonatan
 lan sin
@@ -7896,60 +7956,61 @@ neja
 tonsi wawa
 alente
 kon
+nin
 tenpo nanpa mute mute mute mute pi ma ale pi sitelen tawa lon ma Wenesija
+jan Latosa Pisiwi
+Styrkarsdottir
+Mellanie
 Mwim
-14285
+lipu Lapo
 ijo wile Kami
+Weersma
 Haifeng
 Anne-Ruxandra
-Weersma
-Gärtner-Roer
-Zaganjor
-Meyer-Wieser
-jan Ita Pijo
-Avouris
-Bowern
-Sarigiannis
-Chornock
-Subar
-Pattabiraman
-Shibom
-Kolokesa
-kulupu:kalama musi pi nasin loje
-Petschenka
-Bähr-Mahmud
-Deanfield
 moku
-sitelen tawa Tankumen
 jan Nowenpa Keli
-sitelen pilin pi toki ma
-tomo tawa kon Pali
-lon
-Module:Lua lexer
-laso sewi
-ilaje
-seka
-jan sewi suli Kumanomusupi
-Lamsdell
-Kahkeshani
-Triemer
-jan Lin Ruwe
-Kleinpaste
-jan sewi suli Kusimasi
+Klopfstein
+tomo sewi Enkisiki ale lon ma Iki
+ilo Deepseek
 merchi.ai
-moli pi jan Osali Moni
+jan sewi suli Kumanomusupi
+Damian-Serrano
+Catovsky
 jan sewi suli Kisili
+Murgiano
 jon
 sun
 jan lili
-Murgiano
 tomo sewi Atuma
-Damian-Serrano
+Kahkeshani
+jan Lin Ruwe
+Kleinpaste
+jan sewi suli Kusimasi
+Lamsdell
+Triemer
+moli pi jan Osali Moni
+Murgiano
+jan Lin Ruwe
+Kleinpaste
 Catovsky
-Yongqing
-Shrestha-Ranjit
-Foissner
-kipisi:toki nimi
+merchi.ai
+moli pi jan Osali Moni
+sitelen tawa Tankumen
+Jayakaran
+sitelen pilin pi toki ma
+lon
+laso sewi
+seka
+ilaje
+Caicci
+Matoe
+Speizer
+Djangala-Fall
+14285
+tenpo sike #2025 la wawa suno li weka tan ma Elopa
+Module:Lua lexer
+tomo tawa kon Pali
+Adaikalavan
 tomo sewi Senken en tomo sewi Kasimanku
 ijo ken
 mijomi
@@ -7958,37 +8019,46 @@ kiwen pimeja
 ijo tan
 ijo seme
 meli sama
-jan Isale Apulukami Asakan
-luka tu wan
-ijo utala
-len luka
-meli lili
-walo jelo
 ton
 Herculina
 Vanderschantz
+jan li moli e jan Pijan Tonson
+Pett-Ridge
+Salicini
+Natee
+Kholhring
+Renner
+Lundeg
+Ayeb-Karlsson
+Pleydell-Pearce
+Dayrat
+Kahhala
+jan Oka Sin
+O’Dempsie
+Akbarirad
+jan Isale Apulukami Asakan
 Boccas
 Noeleen
-Brichi
-Kalev-Zylinska
-Bilgmann
-ma lili Lejuwa
+jan sewi Nunoputomitolinalumi
 toki Kumi
+ijo awen
+supa moku
+ijo kiwen
+nena kon
+Brichi
+Bilgmann
+Kalev-Zylinska
+ma lili Lejuwa
 soweli
 pake
 awen
 jaki
-nena kon
-ijo awen
-supa moku
-ijo kiwen
-jan sewi Nunoputomitolinalumi
+Egino
+Rangsi
 Makanaka
 luka luka tu
 ijo leko
 kita
-ijo musi
-lipu majuna
 ijo musi
 lipu majuna
 je
@@ -7997,9 +8067,6 @@ ijo toki
 luka luka luka tu tu
 meso
 tomo sewi Kotumi
-toki Kotawa
-kon
-nu
 kan
 ijo kama
 pona ala
@@ -8017,7 +8084,6 @@ Soengas
 Mangat
 Yom-Tov
 Reutzel-Edens
-jan Pewi Meton
 tomo sewi Josinojamakusi en tomo sewi Takapoko
 moku pi ma tomo Anpu pi mani Tala 100
 tomo sewi Osesenken
@@ -8030,7 +8096,6 @@ Saglani
 Bradlyn
 tomo sewi Ape
 Stewart-Withers
-jan Oka Sin
 toki sin tan toki pona
 jan sewi Sikato
 de Regnier de Guerchy
@@ -8050,7 +8115,6 @@ kijete
 tomo moku
 soweli Sami
 jan Jani Makawi Pali
-Tsundoku
 Salija
 tomo sewi Enkisiki ale lon ma Kasusa
 tomo sewi Enkisiki ale lon ma Osumi
@@ -8063,7 +8127,6 @@ Teevale
 Shahan
 Entiauspe-Neto
 kiwen pi jan lawa Pitowija
-Daxon
 toki Epelanto lon ma Malasija
 luka tu tu
 kule ma
@@ -8088,17 +8151,20 @@ Cannadine
 Dellapé
 Hitij
 Je
-jan li moli e jan Pijan Tonson
-Pett-Ridge
-Salicini
-Natee
-Kholhring
-Renner
+jan Pewi Meton
+toki Kotawa
+nu
+kon
+luka tu wan
+ijo utala
+len luka
+meli lili
+walo jelo
+Tsundoku
+Daxon
 jan Alesante Tatarnikow
-lipu pu pi toki Pasi
 Loskutova
 tomo sewi Asitumi
-jan sewi suli Takejuki
 linuwi
 ijo ni
 selo
@@ -8156,15 +8222,6 @@ lete
 eki
 ijo vivi
 meli mije
-len
-jan suli
-jules
-lan
-moli kepeken ilo pana pi sike lili lon ma tomo Nujo lon tenpo sike nanpa mute ale mute luka
-telo linja Sena
-linja pona
-sama ko
-jan Pajanwasa li moli e jan Anawasa
 kulupu jan Jenwansisun
 jan Ema Lamatan
 jan sewi suli Takepikoneno
@@ -8191,7 +8248,6 @@ ona
 wile
 Claeskens
 Hills-Johnes
-Häggberg
 Neelum
 Baranwal
 kala
@@ -8209,6 +8265,15 @@ ilo toki
 soto
 nimi ali pu n a
 waso Siwa
+Somak
+Nayebagha
+Ouissam
+Melle-Franco
+Dinglmaier
+Fumiki
+Lorryn
+Ladroit
+Titchen
 ma tomo Seli Ikanta
 tomo sewi Atasi
 Meenken
@@ -8236,19 +8301,34 @@ ilo kipisi
 ma Akan en ma Pakisan li utala
 nasin nanpa pona
 Tao-Hsin
-Lorryn
-Ladroit
-jan Luwisi Mansijone
-Fumiki
+telo linja Sena
 d'Andrezel
 Daniachew
-jan sewi Odu
+jan Luwisi Mansijone
+jan Pajanwasa li moli e jan Anawasa
+linja pona
+sama ko
+jan suli
+jules
+lan
+len
+Dezhman
+moli kepeken ilo pana pi sike lili lon ma tomo Nujo lon tenpo sike nanpa mute ale mute luka
+Häggberg
+lipu pu pi toki Pasi
+jan sewi suli Takejuki
 tomo sewi Jama
 jan sewi Kikosasi
-un
+jan sewi suli Takejotomo
+Mateo-Alonso
+Wongkaew
+ilo Utane Uta
+jan Jasin Muni
+Depauly
+Sreymony
+sitelen tawa Nesa nanpa tu
 Obolonkin
 tomo sewi Wamonosowinali
-jan sewi suli Takejotomo
 lipu unpa
 oki
 ipawi
@@ -8261,29 +8341,30 @@ Awhina
 jan sewi Iwaosiwakunoko
 Thiers
 Jayanthi
-Fidelie
-tomo sewi Ojamatumi
-Cidny
 musi pi pini ike
-Module:Sitelen
-Leversha
-Luthans
+Cidny
+Fidelie
 Keyhani
-sona ma
+jan sewi Ametusisatusi
+tomo sewi Ojamatumi
+Module:Sitelen
 kiwen jelo
 kewe
 majeka
 iseja
-a
-jan sewi Ametusisatusi
+sona ma
 Opeolu
 Lallu
 Horcajadas
 Regev-Yochay
 ma Tasemotonwi
-Frazer-Carroll
-jan En Pajo
-toki Sitasama
+de Regnier
+Bastow
+Hammerlindl
+Silberwald
+Glasswell
+Yifei
+Narlikar
 kulupu:ma tomo pi ma Tuson
 tomo Kituri Royal Annex
 lipu open:toki pona
@@ -8291,18 +8372,17 @@ kala pona
 losupan
 mije pi lipu ma
 tomo sewi Asije
-Bulled
 Kálai
 Rigneault
+Bulled
 jan Popo Lokapele
-Hanareia
-Simner
-Asase
-Supatto
 Siahrostami
 Guilderson
+Asase
 Stringhetti
+Supatto
 Omokoko
+Simner
 jan sewi Misupo Ijojolipime
 jan sewi meli Okinakanomisujoli
 telo misikeke
@@ -8321,58 +8401,58 @@ onono
 lansan
 tomo sewi Ituta
 Spiliakos
-mako
-antikontitutonelema
-tonsi pona
-nan
-jan Jasin Muni
-kulupu:sitelen lili pi sitelen Tami
-Kriķe
-pan
-n
-jan sewi mije Mikemunusi
-musi "musi li lon anu seme"
-telo pan Malo
-musi Balatro
-Moringo
-Nizkorodov
-Sanjukta
-Yet-Ming
-Pelvin
-Cunmei
-Suharjono
-Borrelle
-Hasmiandy
-Ricaldo
-sitelen tawa Nesa nanpa tu
-Cheng-Chu
-Westrop
-Fernandez-Leborans
-Braga-Ribas
-Raihani
-Tryfona
-Carvunis
-Sripirakas
-Cleynen
-Pinpimai
-jan sewi meli Wakaki
-sike
-Corkeron
-Wanyoto
 ijo uta
 poki lete
 ijo ale
 laso mun
 selo soweli
+Corkeron
 kulupu:jan pi toki sin
-Hammerlindl
-Bastow
-de Regnier
-Glasswell
-ilo Utane Uta
-Silberwald
-Narlikar
-Yifei
+jan En Pajo
+Wanyoto
+toki Sitasama
+Frazer-Carroll
+sike
+jan sewi meli Wakaki
+Pinpimai
+kulupu:sitelen lili pi sitelen Tami
+pan
+n
+jan sewi mije Mikemunusi
+telo pan Malo
+musi "musi li lon anu seme"
+Nizkorodov
+Moringo
+musi Balatro
+Sanjukta
+Yet-Ming
+Cheng-Chu
+Braga-Ribas
+Suharjono
+Hanareia
+Carvunis
+Cunmei
+Westrop
+Fernandez-Leborans
+Tryfona
+Raihani
+Pelvin
+Sripirakas
+Cleynen
+Leversha
+Luthans
+a
+Ricaldo
+Borrelle
+Hasmiandy
+tonsi pona
+antikontitutonelema
+nan
+mako
+un
+Wetzlar-Peters
+Kriķe
+jan sewi Odu
 sitelen ma
 ko seli
 nasulin
@@ -8382,7 +8462,17 @@ jan sewi suli Sipuminosukune
 Grīviņa
 jan sewi Kajamikenotakekasajanosunumi
 Module:CallAssert
-van Logtestijn
+Lucun
+nimi pi kulupu mama pi kulupu jan Wa lon ma Intonesija
+Nachtnebel
+Chazara
+Termprayoon
+Ampai
+Elnatan
+Renall
+Rajni
+Farryl
+Keschrumrus
 toki Suma
 telo lete
 akesi kon
@@ -8396,12 +8486,6 @@ koko
 Module:Docbunto
 Mirrakhimov
 nasin nanpa Katowi
-tu
-ijo sin
-sikomo
-unu
-kulupu Wano
-Bristoe
 tomo sewi Apumitakituki
 tomo Te Pawiju
 kulupu:ijo wile ante pi lawa insa
@@ -8412,38 +8496,47 @@ kijetesantakalu soweli
 Jenny-Ann
 telo Mentanise
 Kerdemelidis
-jan Sesi Wo
 Lopez-Villalobos
 Azarpeykan
 nena ma Kelo
-ijo luka
-luka luka luka wan tu
-toki pona rare words
+Eamus
+Komkiew
+toki Epelanto nanpa tu
 suli
+jan mama
 kipisi Kalulawan
 Module:Entrypoint
 tomo sewi Katoli en tomo sewi Kasiman
-Komkiew
-Eamus
-toki Epelanto nanpa tu
+ijo luka
+luka luka luka wan tu
+toki pona rare words
 tomo sewi Atatala
-tomo sewi suli Pujo
-jan sewi meli Kajasasula
-tomo sewi Enkisiki ale lon ma Tanpa
-Rajni
-jan sewi Asuminowisola
-Pinotsis
-Nann
+Ermilova
 Mayorkinos
-Chiratidzo
-Todgham
+jan sewi Asuminowisola
+tomo sewi Enkisiki ale lon ma Tanpa
+Pinotsis
 toki Sisin
-Merimeri
+Todgham
 kijetesumikyoku
-li
+alasa
 tomo monsuta
 iseki
-alasa
+li
+tomo sewi Enokitu
+tomo sewi Enkisiki ale lon ma Noto
+ilo tenpo Kasijo F-91W
+Kasinitz
+Charmantier
+Stufkens
+Mor
+jan sewi meli Jametu
+jan Kewin Kukan
+Carrillo-Barragan
+Chiratidzo
+Nann
+Veretennicoff
+Merimeri
 Kar
 jan sama
 ko jelo
@@ -8453,63 +8546,61 @@ ijo sama
 telo monsuta
 Podgorodnichenko
 poka telo Pa Powin
-toki Kijasinki
+Hyrich
 Uthaya
-tomo sewi Enokitu
-tomo sewi Enkisiki ale lon ma Noto
-ilo tenpo Kasijo F-91W
-jan sewi Amasukunitama
-Kasinitz
-jan sewi nanpa tu wan pi open
-Charmantier
-Stufkens
-Mor
-jan Kewin Kukan
-Veretennicoff
-Carrillo-Barragan
-jan sewi meli Jametu
-Eteuati
-Hakiwai
-Gumbley
-Fidelina
-Roalson
-Waharte
+De Avila
+Ailabouni
 Al-Lazikani
 Kontschán
-Knopp-Schwyn
-Clayson
+toki Kijasinki
 jan Nawajonotepo
-Nanajkar
 Mesyanzhinov
+Waharte
+Clayson
 Beuzenberg
-jan mama
-De Avila
-Hyrich
-Punta Casa Vieja
-Ailabouni
-soweli len pi ma Itaka
+Knopp-Schwyn
+Nanajkar
+linja lili
+kapa
+Roalson
+Fidelina
 lipu "pali e pipi waso"
-lipu "pali e pipi waso"
+Gumbley
 Eteuati
 Hakiwai
-Gumbley
-ma Kanpusi en ma Tawi li utala lon tenpo sike nanpa 2025
 kepeken
 sijelo
 pana
-Fidelina
-Renall
-Lucun
-nimi pi kulupu mama pi kulupu jan Wa lon ma Intonesija
-Termprayoon
-Ampai
+tomo utala
+supa monsi
+ma Kanpusi en ma Tawi li utala lon tenpo sike nanpa 2025
+tomo sewi suli Pujo
+soweli len pi ma Itaka
+kulupu Wano
+Valennia
+Punta Casa Vieja
+Alayda
+Brouerius van Nidek
+Rewiri
+Te Waru Rewiri
+Thilak
+Lobato-Vila
+Fraenze
+Kulakoğlu
+Bampoulis
+jan sewi Amasukunitama
+jan sewi meli Kajasasula
+jan Sesi Wo
+tu
+ijo sin
+unu
+sikomo
+Bristoe
+van Logtestijn
+jan sewi nanpa tu wan pi open
 jan Pijan Tonson
-Elnatan
-Nachtnebel
-Keschrumrus
-Farryl
-Chazara
-Pamatatau
+Nanewa
+Ryžyčenka
 moku Jupesi
 ja
 Anna-Sofia
@@ -8524,37 +8615,31 @@ kulupu:tok-5
 tomo sewi Lasa Nalin Sa pi nasin sewi Isilan
 Huigenia
 Rexer-Huber
-jan sewi Amenopinomitama
-Cerling
-Nothman
+Januka
+Meltzer-Brody
+Shirlaine
 Segelov
-Adya
-Fuller-Quinn
-Brattseva
-tomo musi wawa insa ilo
-lipu Wikisitelen pi toki pona
-Hatsagortsyan
-tomo sewi Sumetaliponomikoto en tomo sewi Suwa
-kili
-pilin pakala
-soni
-kili lili
-kemu
-taki
 Eniola-Adefeso
+Fuller-Quinn
+Module:If preview
+Adya
+Brattseva
 pe
 kipisi:JD
 Gorbalenya
-tomo sewi Utukumalu
-kasi lili
-toki ala
-lokoso
-tu tu
-awase
-pasila
-waso
 van Cranenburgh
 Mangan-Walker
+lipu ma E751
+kulupu
+Waireka
+Zabula
+Tekola-Ayele
+Alderton-Moss
+Kusumbe
+Hywel-Jones
+Khunti
+Aléon
+Ketu
 Tantirigama
 jan Julija Kopinen
 Chakrit
@@ -8570,76 +8655,93 @@ kapilu
 jan sewi Kukamiminomikasa
 tomo sewi Atasi
 tomo sewi Enkisiki ale lon ma Owali
-Joan-Emma
-Januka
-Shirlaine
-Meltzer-Brody
-Chiggiato
-tomo Station Eight
-Module:If preview
+lipu Wikisitelen pi toki pona
 Yubuki
-kulupu:lipu lon nimi pi kon mute
-jan sewi Kuninusi
-jan sewi meli Mitu
+jan sewi Amenopinomitama
+tomo sewi Sumetaliponomikoto en tomo sewi Suwa
+pilin pakala
+soni
+kili lili
+kemu
+taki
+Cerling
+kili
+Nothman
+tomo Station Eight
+Hatsagortsyan
+Joan-Emma
+Chiggiato
 Farina
+pilin ike
+tu
 kulupu pi toki pona pi ma Anku
 mije sama
 ijo soweli
 len laso
-tu
-pilin ike
+jan sewi Kuninusi
+jan sewi meli Mitu
 Faatoese
 Rozenbergas
 Thompsett
-Andjelkovic
-de Kieviet
-tomo sewi Kinatulu
 jan Sen Tamula
+de Kieviet
 Carlswärd
+tomo sewi Kinatulu
 toki Nosa
 kulupu:ilo pi toki pona
 kama pona
 api
-jan sewi meli Atakajanusitakiki
 ijo ante
 tomo 1969 Business
 Yazdan
 jan sewi meli Usi
 jan sewi meli Usitu
-jan sewi meli Tomikija
 je
 tomo sewi Inali en tomo sewi Susin
 ijo pini
 pensa
 mono
 lipamanka
-Jahyun
-Naichao
-Dimila
-Jie-Bin
-Zebrowitz
-Klētnieks
 kulupu:kulupu Ansopi
+Klētnieks
+tomo sewi Owinetuka
+Muireann
+laso kasi
 pi
 lipu toki
-laso kasi
-Tigano
-Kathlene
+kalama musi "mama pona Kin Sonun"
 nasin nanpa
 jan Kita
 jan sewi Kijosu
 tomo sewi Aduma
+Tigano
+Kathlene
+Jahyun
+Jie-Bin
+Dimila
+Naichao
 Lingzi
-Muireann
-kalama musi "mama pona Kin Sonun"
-Baudoin
 Longdell
-tomo sewi Owinetuka
-lipu ma E751
-Waireka
+Zebrowitz
+Baudoin
 Takaha
-kulupu
-Zabula
+kulupu:lipu lon nimi pi kon mute
+Vaca-Puente
+Mostaque
+Lakkaraju
+jan sewi meli Atakajanusitakiki
+tu tu
+kasi lili
+pasila
+toki ala
+lokoso
+awase
+waso
+tomo musi wawa insa ilo
+jan sewi meli Tomikija
+tomo sewi Utukumalu
+Andjelkovic
+Pamatatau
 kulupu esun Pali
 tomo tawa telo Pali
 kije
@@ -8652,28 +8754,28 @@ jan sewi Totujamisakitala
 jan sewi Nawi
 Module:Docbunto/references
 kokosila
-Chia-Sin
-Neshev
+Derkarabetian
+tomo sewi Apesinso
 Rotti
 Paretas-Martínez
-Yaldwyn
-Chandurvelan
-Fermanis
-jan Lepeka Poke
-Derkarabetian
-akesi seli Su
-jan pi kulupu pali sama
+Prawiradilaga
+jan sewi mije Kotama
+sitelen pilin
 Osindero
-jan Jon Anu
-Riesto
+jan Se Kape
+Bulik-Sullivan
+Molofsky
+Verdaguer-Casadevall
+Martill
+Roketskyi
 satun
 wikipesija
-Saše
+Riesto
+Ovenden-Hope
 tomo sewi Takeminakata en tomo sewi Minomikotopikokamiwake
-Sinel'nikova
-tomo sewi Atuma
-jun
-a suli
+jan pi kulupu pali sama
+akesi seli Su
+Saše
 lupa monsi
 pilin pona
 ijo mani
@@ -8685,21 +8787,20 @@ Ward-Hartstonge
 tomo sewi Onatuka
 jan Isale La
 lupa
-tomo sewi Apesinso
+o
+ki
+mon
 tomo sewi Sintotakijowitumo
 jan sewi mije Ijosu
-Lilkendey
+kulupu:toki pi kulupu toki Apika Asija
+poki lili
 ijo taso
 ta
 tonsi ike
 snoweli
 jan Tala Onpe
-o
-ki
-mon
-kulupu:toki pi kulupu toki Apika Asija
-poki lili
-sitelen lape sona
+Lilkendey
+Surbhi
 tenpo pi suno suli meso lon ma Sensa
 Wöllenstein
 jew
@@ -8718,24 +8819,18 @@ Hemi
 jan Juli Pukako
 Bozalek
 Khashram
-kasi pimeja
 Tyler-Merrick
 kulupu Pewapoli
 insa
-sitelen pilin
+Karokora
 Hausenloy
 Leviston
-tomo sona
 Tsatsakis
 Cetina-Heredia
 Konevega
-Bulik-Sullivan
-Ovenden-Hope
-Molofsky
-jan Se Kape
-Martill
-Roketskyi
-Verdaguer-Casadevall
+tomo sona
+Oluwatoosin
+VandenSpiegel
 ilo
 Beratz
 jan Kekan San
@@ -8744,36 +8839,48 @@ tomo sewi suli Enkisiki
 jan
 ijo mute
 inta
-Milė
 jan sewi Milonami
 tomo sewi Ojamatumi
 ko
-Meimuna
-tomo sewi Enkisiki ale lon ma Kalima
-jan sewi mije Kotama
-Tolaney
+Sinel'nikova
+Korkhwan
+Suessenguth
+Jeerasak
+Owsianiak
+Annarik
 Cydni
-Surbhi
+Meimuna
+suno
 Sapsworth
-kala Positasela
 ijo len
 jami
 panpan
-suno
-Prawiradilaga
-Karokora
-VandenSpiegel
-Oluwatoosin
+kala Positasela
+Tolaney
+Neshev
+Chandurvelan
+Fermanis
+jan Lepeka Poke
+Yaldwyn
+Chia-Sin
+tomo sewi Enkisiki ale lon ma Kalima
 Dezaki
-Mikiyasu
-Korkhwan
-Moys
-jan Luwi Wikensan
-Owsianiak
-Jeerasak
-Annarik
-Bagousse
 soweli Costasiella kuroshimae
+Bagousse
+Moys
+jan Jon Anu
+Rico-Sotomayor
+Mikiyasu
+Ouari
+jan Luwi Wikensan
+Carmignotto
+kasi pimeja
+Milė
+a suli
+jun
+tomo sewi Atuma
+sitelen lape sona
+Plokhy
 ali
 Kuchroo
 pipi Akopila Ata
@@ -8783,13 +8890,23 @@ apelo
 jan suwi
 amelin
 Kailo
-tomo sewi Enkisiki ale lon ma Isumo
-Kimberi
+Humility
+pu
+Ravnholt
+pona lukin
+ilo lukin
+kala lete
+ki
+luka luka luka luka
+we
+Saunia
+Pouarii
+soweli Mu Ten
+Cruz-Cabeza
 Rudolpho
 jan Selina Pepa
 pipi Anelosimu Pali
 Pacevičius
-sewi Pejenete
 ijo selo
 luka luka luka tu wan
 ja
@@ -8807,55 +8924,41 @@ ijo sijelo
 ijo monsi
 ijo lape
 Šablauskas
-Saunia
-Pouarii
-pu
-Ravnholt
-pona lukin
-ilo lukin
-kala lete
-ki
-luka luka luka luka
-we
+Polosukhin
+Carmala
+Elcoro
+Bayla
+Ploghaus
 Morane
-Humility
-soweli Mu Ten
-Cruz-Cabeza
 Gantayat
 Casamassina
-kulupu:User pt-BR
-sitelen pi poki jaki Kipisi
+tomo sewi Enkisiki ale lon ma Isumo
+Kimberi
 Floerl
-jan Wasimi Mulase
 jan sewi mije Kipisakamitaka
 Frīnberga
 jan Takan Su
-Waipara
-Hadzibabic
-kama kulupu Ijoko lon tenpo sike 2025
-tomo sewi Mikatuki
-Riekstiņa
 Farghaly
+jan sewi suli Sino
+tomo sewi Mikatuki
 nanpa Pulimu
+Hadzibabic
 ipi
 lepeka
 ijo wile
 jan lawa
 sitelen toki
-Bonshek
-Puroku
 Bongkoch
+kama kulupu Ijoko lon tenpo sike 2025
+Riekstiņa
+Puroku
 Handjani
-jan sewi suli Sino
+Bonshek
+Waipara
 kulupu Mise
 jan Emisio Pepe
 Brawarsky
-Bayla
-Elcoro
 Paranhos-Baccalà
-Carmala
-Polosukhin
-Ploghaus
 tomo sewi Kajatani
 mi
 ijo pimeja
@@ -8868,16 +8971,24 @@ ko
 sinpin pi pilin ala li sama jan jaki
 Berenjian
 kiwen ike
-tomo sewi Katusawano
-sin
-lipu kule
-kiwen lete
-lupa jaki
+sewi Pejenete
+jan Nikola Kalo Lawijole
+El-Khadra
+Trancik
+jan Wasimi Mulase
+Belwafi
+Shalene
+Hsin-kuo
+Garcia-Cuetos
+Rorden
+kulupu:User pt-BR
+Sobrin
+sitelen pi poki jaki Kipisi
 Levett-Jones
 Aguilar-Gaxiola
 tomo sewi Enkisiki ale lon ma Tanko
 tenpo nanpa mute mute mute mute tu pi ma ale pi sitelen tawa lon ma Wenesija
-tomo sewi Kala
+tenpo nanpa mute mute mute mute tu pi ma ale pi sitelen tawa lon ma Wenesija
 Everatt
 Amosa
 tomo sewi Enkisiki ale lon ma Kisen
@@ -8918,9 +9029,13 @@ Sánchez-Pinto
 kala pi moku anpa
 Ferveur
 Pernecky
-Sobrin
-Shalene
-jan Nikola Kalo Lawijole
+lipu kule
+lupa jaki
+kiwen lete
+tomo sewi Katusawano
+sin
+tomo sewi Kala
+Kalmis
 Muide
 tomo pi awen jan pi ma Wesipi
 sinpin
@@ -8935,24 +9050,27 @@ lipu nanpa
 jan Ale Wan Lantekem
 palisa
 ike lukin
-Punta Troza Quemada
 lu
-Achariya
+ta
+jan Sipen Makola
+kipisi:sitelen
+Feygenson
 pi
+tomo sewi Ikadusi
+ma tomo
 lokon
 ijo nasin
 mije ike
 tonyu
 wa
-ta
-ma tomo
-jan Sipen Makola
-kipisi:sitelen
-suno
-Sujii
+Achariya
 kipisi:ilo li kepeken e ni
-tomo sewi Ikadusi
-Feygenson
+Sujii
+suno
+McMillan-Major
+Derhovanessian
+Schiffelers
+Ansar
 Sserunga
 soweli pi ona sama
 ijo anpa
@@ -8960,34 +9078,28 @@ oni
 ojuta
 pilin sama
 ko jaki
-luka pona
 jan sewi meli Tamula
-lipu su
-Grīnbaums
-Katani
-Mahbubl
-Ansar
-Schiffelers
-Budiyalil
-Bracebridge Wilson
 Pincoe
 Toeg
+Mahbubl
+Katani
 linja
 Yan-Shih
 Yogeeswaran
 Rayén
 jan Topiku Wosuman
 Kihirini
-van Hoogenhouck-Tulleken
-Fleete
-jan Potope Ane
-Mourato
+Kathirithamby
+Farsiu
+Arnja
+Vlek
+Říčanová
+Divesh
+Bardin-Mikolajczak
 Jeries
 Le Nedelec
-Bardin-Mikolajczak
+Pär-Ola
 tomo sewi Enkisiki ale lon ma Suluka
-Éadaoin
-Rowlingson
 Éadaoin
 Rowlingson
 Wolfgramm-Foliaki
@@ -8997,13 +9109,6 @@ pimeja
 seli
 jan ala
 jan Ton Mason
-sike lili
-me
-ijo suno
-poki seli
-tomo nasin
-leko
-po
 luka luka wan
 ma ale
 Yirgu
@@ -9012,70 +9117,90 @@ Thanduanlung
 Nalau
 Givon-Lavi
 van Hoogenhouck-Tulleken
-Mai-Prochnow
 Selecka
-tomo sewi pi mani pana tawa tenpo musi sewi mun en tenpo musi sewi Niname en tenpo musi sewi Ajaname
-tomo sewi Ikatusi
-tomo sewi Wasitu
+Chasmine
+tomo sewi Enkisiki ale lon ma Nakato
+Mai-Prochnow
 kipisi
+le
 luka tu
 ijo ala
 kolo
 umesu
 ijo nanpa
 keTami
-le
+tomo sewi Wasitu
+tomo sewi pi mani pana tawa tenpo musi sewi mun en tenpo musi sewi Niname en tenpo musi sewi Ajaname
+tomo sewi Ikatusi
 jan Tesi Mujasi
-Chasmine
 Karailiev
 Module:Gapnum
-tomo sewi Enkisiki ale lon ma Nakato
 ma sona meso nanpa wan lon ma tomo Lilin
-kulupu:th-3
 kulupu nanpa Tesima
-Yosadara
-Afshin
-Oudeyer
-Bennik
 musi suli
-Derhovanessian
-suno
+Afshin
+Bennik
+Oudeyer
+Yosadara
+Sikhakhane
+Docheva
+Nuku
+Werdenhagen
 Lawitz
-Koļendoviča
 Houssami
 tomo sona kulupu Samuwele Te Sanpen
-Bardin-Mikolajczak
+Sallow
+Engreitz
+Sirokman
+Betsholtz
+Montenegro-Burke
+kulupu:th-3
+kala Sakapanpapi
+Gurdasani
+jan Kalesa Tajupan
+Sezier
+Kollmannthaler
+Navas-Acien
+Bracebridge Wilson
+Budiyalil
+Inche
+musi Openpon
+jan Ana Lowa
 Yendle
-wawa
-Chesmer
-ma pona
-len
-len lili
-jan Wason Nikoson
 Araiza-Calahorra
 Sidni
 Ketharnathan
 jan Atasi Le
 Vesere
 Schmidt-Busby
-Vlek
-Farsiu
-Kathirithamby
+Juan-Juan
+Chesmer
+jan Wason Nikoson
+len
+ma pona
+len lili
+wawa
 Meerow
 Schachat
+Fleete
+Mourato
+Erenstrom
+lipu su
 jan Potope Ane
-Arnja
-Jeries
-Le Nedelec
-jan Ana Lowa
-Katani
-musi Openpon
-Sallow
-Toeg
-Pincoe
-Navas-Acien
-Kollmannthaler
-kala Sakapanpapi
+sike lili
+me
+ijo suno
+poki seli
+tomo nasin
+leko
+po
+Grīnbaums
+Punta Troza Quemada
+Schernhammer
+luka pona
+Koļendoviča
+Shaadi
+Dyhrman
 Grīviņš
 len noka
 tomo sewi Enkisiki ale lon ma Isu
@@ -9083,9 +9208,19 @@ ijo ilo
 aka
 misa
 kiwen lili
+ilo Telo
+Lilley-Woolnough
+Szlowik
+Ramírez-Chaves
+Andino-Madrid
+musi Verity
+Tinirau
+Tama-ki-te-Rangi
+de la Fleurière
+Fairweather-Tait
+soweli Brachylagus idahoensis
 jan sewi suli Anawa
 jan sewi Niwatume
-de la Fleurière
 Tidriķis
 van Duivenbode
 jan Sosuwa Wata
@@ -9103,114 +9238,107 @@ kama
 lupa
 kon
 jan lawa Oliki
-Fairweather-Tait
+Guiguemde
+Marotte
+Habisreutinger
+Kibowski
+Afantitis
 Beljonne
 d'Orgeville
-Module:sona li ala la
 Prokina
-Hawkeswood
+Module:sona li ala la
+Cruz-Barraza
 Crayn
 suno pi toki pona
-Rützler
-Cruz-Barraza
 Anai
+Rützler
 Rems
 Tasileta
 Gazano
-Tinirau
-ilo Opa Pin
-soweli Brachylagus idahoensis
-isipin
-mije lili
-amanka
 jan Osilo
-Tama-ki-te-Rangi
 kani
 ni
 wi
 nimi Κλεοπάτρα
-Edbrooke-Childs
-Schluenzen
-Arri
-soweli pona tan ma Ponopekase
-tomo sewi Oseki
-u
-kili palisa
-Nagarjun
-mije wawa
-len loje
-matula
+Krzątała
+de Izarra
+ilo Atasi Le
 Cerrano
 Vasikaran
-Satzke
-Sandomir
-Berkenblit
-Djaja
-Jostins
-soweli Welonika
-tomo sewi Telatupasimansija
-tomo sewi Ojamatumi
+Williamsa
+Dankfelds
+musi Liso Kanpani
 kiwen pona
 fairfax
 ijo noka
 jan kulupu
 jan pona
 ma ali
+Prasath
+Sinkevičs
+tomo sewi Ojamatumi
+tomo sewi Telatupasimansija
 ilo YM2149
 Rejlander
+Berkenblit
+soweli Welonika
+Jostins
 lipu "jan Lama laso"
-musi Liso Kanpani
-Williamsa
-Dankfelds
-Sinkevičs
-Prasath
+Djaja
+Satzke
+Sandomir
 tomo sewi Misima
-ilo Atasi Le
-Krzątała
-de Izarra
-ilo Telo
-kulupu:jbo-1
-tomo sewi Enkisiki ale lon ma Esisen
+Daymond-King
+Ostrach
+Schluenzen
+Arri
+mije wawa
+len loje
+matula
+kili palisa
+Nagarjun
+u
+soweli pona tan ma Ponopekase
+tomo sewi Oseki
+Hawkeswood
 tomo sewi Enkisiki ale lon ma Ki
-Gaharwar
+tomo sewi Enkisiki ale lon ma Esisen
 jan Kise Kosi
+Gaharwar
+Esam
 Weihong
-lipu
-sapelipope
+Sydnie
 mama tonsi
 poki kon
 kili laso
-Sydny
-Sydnie
+lipu
+sapelipope
+kulupu:jbo-1
 Skalská
 pan pi pan tu
-Esam
-Ostrach
+Sydny
+Edbrooke-Childs
 Françisco
-Daymond-King
-Lilley-Woolnough
-musi Verity
-Marotte
-Guiguemde
-Habisreutinger
+Giannakis
+Ipsita
+ilo Opa Pin
+mije lili
+amanka
+isipin
+Übach
 jan sewi Amenosukino
-jaki
 ma sona Powilan
-jan Ama Ali Kawin
-Alpcan
-melome
-ijo pona
+Dispenzieri
 lipu pi ma tomo lon ma Malasija kepeken mute jan pi kulupu jan Wa
 Swichtenberg
-meli pi olin meli
 Volkenandt
-Dispenzieri
-a, pilin mi o
-kiwen kasi
-kala lili
-luka luka luka tu
-ijo kule
-lin
+Awaja
+Zervides
+Caill-Milly
+jaki
+melome
+ijo pona
+jan Ama Ali Kawin
 ilo lukin
 nimi pu
 soweli Sinija
@@ -9221,19 +9349,20 @@ jan olin
 sona utala
 Module:Unindent
 tomo sewi Enkisiki ale lon ma Tewa
+Lamarck
+tomo sewi Tojokejamatumi
 lape
 sewi
-sitelen
-Larhed
-Beletskaya
-poka open
-tomo sewi Tojokejamatumi
 votgil
 kiwen ike
 su
+poka open
+Beletskaya
+Larhed
+sitelen
 tomo sewi Enkisiki ale lon ma Isumi
 Θεόδωρος Π. Ζαφειρίου
-Lamarck
+Fanrong
 kulupu:User zh-Hans-SG
 poka
 Oldewage-Theron
@@ -9245,34 +9374,28 @@ sipi
 kaken
 lupa meli
 León-Quezada
-Vaioleti
 Papakyriakopoulos
 jan sewi Sikijamanusi
-Pokaia
 Palitha
 kasi jelo
 nena meli
 lipu sewi
 ku
 jan Alesanta Kamano
-jan sewi Odu
-ma Nijon li pana e misikeke seme tan ala e ''ike Nijon''?
 toki Muntese
-Caill-Milly
-Awaja
-Sodeik
-Riet-Correa
-Mélès
-Maslin-Prothero
-Hirnstein
-Kisakye
-Zervides
-Raafat
-jan Nasija Sonwi
 lipu Tepipulu
 Martrou
-Rodés-Guirao
+Sodeik
+Maslin-Prothero
+Riet-Correa
+Mélès
+Hirnstein
+Kisakye
+Raafat
+jan Nasija Sonwi
 Schmuki
+Alpcan
+Rodés-Guirao
 tenpo sike nanpa 2026 la jan pakala tan jaki sijelo Epola lon ma Apika
 Kulupu pi sitelen tawa "A1 Film Company"
 jan Esijen Pasi
@@ -9289,75 +9412,88 @@ siiilapa
 suke
 te
 kulupu Laselo
+jan Ma Pisa
+musi Manka la lipu pini
+lipu ma E752
+von Dürrheim
+Elliott
+Salathia
+Nongnoot
+Mahwash
+Zonderland-Thomassen
 Dhana
-Malonza
 Tashyreva
 Carryl
-Daczko
+Malonza
+nimi pi toki pona
 Dumesic
 Porscha
-nimi pi toki pona
-Skogsfors
+Daczko
+Homziak
 tomo sewi Enkisiki ale lon ma Mikawa
 tomo sewi Enkisiki ale lon ma Mino
+Skogsfors
+kulupu:eo-2
+kulupu:bm-N
+Pilskalns
 Bautisse
+Easteal
 Theophilius
 Petoe
-kulupu:bm-N
-Homziak
-Djendoel
-Fanrong
-Barker-Clarke
-Easteal
-tawa
 supa pali
 pulaso
 lupa tomo
 vriska
 tawa ma lon ma Mijama lon tenpo sike nanpa 2025
-Pilskalns
-kulupu:eo-2
-musi Manka la lipu pini
-lipu ma E752
-jan Ma Pisa
-Zonderland-Thomassen
-Elliott
-von Dürrheim
+tawa
+Barker-Clarke
+Djendoel
+Mosyak
+Rycroft-Malone
+Ardert
+Parlindungan
+ma Nijon li pana e misikeke seme tan ala e ''ike Nijon''?
+Safieh
+Siahsarvie
+a, pilin mi o
+kiwen kasi
+kala lili
+luka luka luka tu
+ijo kule
+lin
+jan sewi Odu
+meli pi olin meli
+Vaioleti
+Pokaia
+Croen
 jan Pije Nikola Male
 lipu nimi
 eni
 nlsn
 lon
-Gorno-Tempini
-Bueno-Orovio
-Bakeera-Kitaka
-Spooncer
+Pureza
 tomo sewi Otupasimanku
-pin
-ju
 jans
 ma ike
 kapesi
 tensi
 nuwa
-Jiale
-en
+pin
+ju
 jan Pije
-Prasath
+Jiale
 Rangsiruji
+en
+Prasath
 Giorgi-Coll
 Beable
-Nuwayhed
-Abderraouf
-Martin Ginis
-Tomshine
+tomo sewi Kubijamakanon
+Prasath
+Giorgi-Coll
 jan sewi Amaniwatowakanokami
 jan sewi Kamunayopi
-tomo sewi Asiko
 Opeolu
 kipisi Kota
-mani
-kulupu:zh-Hans-2
 Mahawish
 Benseman
 jan tawa ike
@@ -9365,14 +9501,18 @@ asu
 jan sewi Kamopa
 Bodicoate
 Tapita
+ma Antasika
+Katlev
+Katawut
 Cyrendoržievna
 Manley-Harris
-Katawut
-Katlev
-ma Antasika
-tomo sewi Kubijamakanon
-tomo sewi Kituki
-Pureza
+pin
+ju
+jans
+ma ike
+kapesi
+tensi
+nuwa
 oko pi ale
 ijo
 kepa
@@ -9405,30 +9545,21 @@ Laromaine
 anu
 toki Kokanu
 tomo sewi Asipesopeno
-po
+Hagvall
+Sivamanoj
 jan sin
-Kleinewietfeld
-Leali'ie'e
-Samosorn
 Di Lecce
 Suppalakpanya
 Boudker
 Wildwater
 Giske
 Patston
-Wokje
-Koungoulos
-Hassaram
-Shekoufeh
-ijo kepeken
-jan seme
-Gravier-Bonnet
-jan Alonola
-laso
-pata
+Tearikivao
+Daizy
+Yırık
+tomo sewi Enkisiki ale lon ma Awa
 tawa pini tan pilin ante lon ma Mewika lon tenpo sike nanpa 2025
 Jelley-Gibbs
-kulupu:sk-3
 ijo jaki
 supa lawa
 ijo pake
@@ -9436,36 +9567,42 @@ jan unpa
 nowi
 mute
 telo
-sitelen pona pi toki sike
 tomo sewi Ojunopala en tomo sewi Ama
 tomo sewi Enkisiki ale lon ma Esiko
 tomo sewi Enkisiki ale lon ma Kitasi
-kulupu pi kule olin unpa tonsi
-Daizy
+Shekoufeh
+Hassaram
+Koungoulos
+Wokje
 ma tomo Linu
-tomo sewi Enkisiki ale lon ma Awa
-Tearikivao
-Yırık
-Hagvall
-Sivamanoj
-Haiwen
-Shiqiang
-Balabanova
+ijo kepeken
+jan seme
+Gravier-Bonnet
+laso
+pata
+jan Alonola
+kulupu pi kule olin unpa tonsi
 Tuterangiwhiu
+Balabanova
+kulupu:sk-3
+Shiqiang
+Haiwen
+Glasstone
+Perfit
+Yasen
+Canadelli
+Kurinov
 Bochdalofsky
-sina
-noka
-kin
-open
-kijetesantakalu Konla
-ijo pu
-linku
-jasun
-lipu kasi
-ijo lawa
-kulupu:zh-Hans-SG-2
+sitelen pona pi toki sike
+Samosorn
+Kleinewietfeld
+Leali'ie'e
+Miriame
+tomo sewi Asiko
+po
+mani
+kulupu:zh-Hans-2
 nena ma Melawan
-lipu Pinpisen
 Klemun
 tomo sewi Enkisiki ale lon ma Ise
 tomo sewi Enkisiki ale lon ma Satuma
@@ -9488,18 +9625,10 @@ sona ike
 temi
 kutopoma
 tomo sona
-ma ni
-ni
-ken
-sona ike
-temi
-kutopoma
-tomo sona
 ma
 o
 sama pi ilo tenpo
 Sinkeviča
-Ateljevic
 ke
 jan Kwinten Telal
 sona ala
@@ -9513,19 +9642,31 @@ lu
 juniko
 waken
 tomo sewi Enkisiki ale lon ma Musasi
+Wynford-Thomas
+Grabrucker
+nasin Pantula
+tomo sewi Enkisiki ale lon ma Pusen
+Oni
+Gavriilidis
+Ayuketah
 telo Pikasi
-kulupu Nalun
 jan sewi Nijemotunoko
 Wouldes
 Vandenesch
 Sidjabat
-kulupu:toki sin tan toki pona
-Pencis
-pali len kepeken palisa tu
-jan Osu pi wawa nasa
-jan Mamu Kali
-Motha
+Najmul
+Shiran
+Nik-Zainal
 Hasán
+jan Mamu Kali
+Lukhoba
+Schmidt-Kittler
+Motha
+jan Osu pi wawa nasa
+Coomarasamy
+tomo pi kama sona
+Carlbring
+Pitt-Francis
 jan nasa
 kasi laso
 kiwen suno
@@ -9534,53 +9675,50 @@ tawa pona
 ijo kon
 ijo suli
 wan tu
-Jens-Jorgen
-peta
-mama
-Lukhoba
-Coomarasamy
-Schmidt-Kittler
 Varder
+Iwashima
+Meiyappan
+Keiluweit
+Bunnefeld
+Chandrakumar
+Lena-Christin
+nanpa pi anpa len (sitelen tawa)
+kulupu:toki sin tan toki pona
+Jens-Jorgen
+Embi
+Mokievsky
+Mekhova
+Budaeva
+Brodwin
+nimi ale pi nasin Iso nanpa 3166
+Siriporn
+Attapol
 tomo sewi Enkisiki ale lon ma Tosa
 tomo sewi Enkisiki ale lon ma Awasi
 kijetesantakalu
-nanpa pi anpa len (sitelen tawa)
-insa lawa
-sewi monsuta Sula
-Embi
-Mekhova
-Mokievsky
-Budaeva
+peta
+mama
+Pencis
 Purity
-Module:WikidataIB/nolinks
-Gibson-Hill
+Corluyt
 Ereskovsky
 Bradon
+Gibson-Hill
 Valynets
-jan sewi meli Tama
+Module:WikidataIB/nolinks
 Jabaily
+jan sewi meli Tama
+Ho-Eckart
+Irham
+Irham
 sewi Nanawe
-Beisson
-Abpeikar
-nena ma Topenkaki
-e
-moli
-jan Ke
-on
-kin
-se
-kama sona
-nena kute
-kala ike
-sokeli
-tu luka
-Schinckus
 Emme
+Beisson
+nena ma Topenkaki
 Tago
 pilin ante tan ma tomo Losansele lon tenpo mun nanpa luka wan pi tenpo sike nanpa mute ale mute luka
-mi ken moku e kiwen lukin. ni li pakala ala e mi.
-mama meli sin
 jan Alan Esijen
+mama meli sin
 ijo poka
 meli unpa
 kule kili
@@ -9590,27 +9728,50 @@ jan Tan San
 nanpa
 akesi
 soko
-Ho-Eckart
-Irham
-Irham
+mi ken moku e kiwen lukin. ni li pakala ala e mi.
+Abpeikar
+jan Ke
+e
+moli
+kama sona
+nena kute
+kala ike
+sokeli
+tu luka
+on
+kin
+se
+Schinckus
 Ngareta
-Najmul
-Carlbring
-Pitt-Francis
-Shiran
-Nik-Zainal
-tomo pi kama sona
-Brodwin
-Siriporn
-Attapol
-Corluyt
-Chandrakumar
-Iwashima
-nimi ale pi nasin Iso nanpa 3166
-Lena-Christin
-Meiyappan
-Bunnefeld
-Keiluweit
+DeCourten
+Chupas
+Seers
+Berdyugina
+Baringbing
+kulupu Nalun
+Guijas
+Heffeter
+Antreas
+insa lawa
+Nguéagni
+sina
+Sileno
+Ateljevic
+lipu Pinpisen
+kijetesantakalu Konla
+kulupu:zh-Hans-SG-2
+noka
+kin
+open
+Peata
+ijo lawa
+lipu kasi
+ijo pu
+linku
+jasun
+pali len kepeken palisa tu
+sewi monsuta Sula
+Platisa
 jan Nawin Nilola
 tomo sewi Otu
 telo Anata
@@ -9621,30 +9782,30 @@ tomo sewi Amajo
 Hodliffe
 Leurgans
 Module:Docbunto/i18n
-tomo sewi Apetosinmeku
-ante Pankisita
 kulupu
+ma Suja
+Baeumner
+Widge
+kulupu:jan sewi suli tu wan pi nasin sewi Sanatana
 supa
 keli
 ijo palisa
 nalanja
 ten
 santa
-ma Suja
-Mitrovica
-kulupu:jan sewi suli tu wan pi nasin sewi Sanatana
-jen Wena Senle
-Ceisha
 Rohini
-tomo sewi Atuma
-Baeumner
-Widge
+Ceisha
+jen Wena Senle
 ko kule
 lato
 siilapa
 pimeja jelo
 len jelo
 manka
+Mitrovica
+tomo sewi Atuma
+tomo sewi Apetosinmeku
+ante Pankisita
 soweli Poni
 ike
 uta
@@ -9659,18 +9820,9 @@ Bartosevičius
 Wicking
 kulupu:ma kipisi pi ma Mewika
 Márquez-Ramírez
-musi Kalito
-nili
-ijo mun
-kili loje
-jan pali
-sona pona
-tan
-wan
 Frinbergs
-ma pi kulupu tu
-ryuupekosi
-tomo sewi Ojamatumi
+Kamouchi
+Chanjief
 tomo Muwananjamala
 Perese
 Marsoof
@@ -9679,27 +9831,23 @@ jan sewi Kokemusume
 Snelgrave
 jan sewi suli Otokasusi
 telo suli Pejeta
-Reuter-Lorenz
-Appay
-Kuurne
-Tafireyi
 Alves-Lopes
 Jan-Bernd
 Ballard-Barbash
-jan Ju Koni
-Kamyar
-Siochi
-Gassensmith
-Nedwell
-Débarre
+Reuter-Lorenz
+Kuurne
+Appay
+Tafireyi
 jan Kene La
-Delitia
 mila
 omekapo
 jule
 an
-Kass-Hout
+Delitia
 jan Wamisa Wan Muwama
+kulupu Pentani
+Débarre
+Humilidad
 musi pi wile sona pi meli sewi
 jan sewi mije Owasa
 Taleni
@@ -9712,22 +9860,31 @@ kili pimeja
 ijo open
 mamasi
 toki sike
-jan Api Kaman
-Kote-Jarai
-tomo sewi Enkisiki ale lon ma Mimasaka
 Elenitoba-Johnson
+jan Api Kaman
+tomo sewi Enkisiki ale lon ma Mimasaka
+Kote-Jarai
+kulupu:jan lawa
+Nedwell
+Siochi
+Kamyar
+nasin
+tonsi
+Li Sanpeji
+Kass-Hout
+lipu suno soweli
+Gassensmith
+Papaelias
+Amutah-Onukagha
+tomo sewi Jatu
 Ratanawilai
 Chin
 Heslewood
 tomo sewi Asisukino
 Nurumbetov
-Mharapara
 tomo sewi Enkisiki ale lon ma Kawasi
-Razuma
-Emplit
-Olierook
 Issobella
-jan Mota Samasata
+Mharapara
 kama kulupu Etoso
 kijetesantakalu monsuta
 Wihapi
@@ -9741,53 +9898,64 @@ pami
 jan utala
 Upsdell
 Tuwe
-Kusabs
-sitelen pona pi jan Mimoku
-Martinez-Biarge
-Module:NUMBEROF/other
 Xin-Ru
+Gonzalez-Cordero
 Darpan
-Soehaimi
-deRenzy
-Fournier-Viger
-Paolotti
-jan Pejasi Sosa
-Hongming
-Asterios
-Ohla
-toki Mila
+Kusabs
+Module:NUMBEROF/other
 ijo nasa
 ijo jo
 loje walo
 kulu
 loka
 wiki
-kulupu:lipu monsuta
 pona
+palisa mije
 jan Wali Kipon
 jan sewi Tejokipoi
 jan sewi suli Mulopiko
-palisa mije
+Olierook
+Razuma
+Emplit
 kulupu Asian News International li utala e kulupu Wikimesija
-Gonzalez-Cordero
+Soehaimi
+deRenzy
+toki Mila
+kulupu:lipu monsuta
+sitelen pona pi jan Mimoku
+Martinez-Biarge
+Asterios
+Ohla
+jan Pejasi Sosa
+Hongming
+Fournier-Viger
+Paolotti
 ma tomo Wapowa
-Humilidad
-kulupu Pentani
-nasin
-tonsi
-Li Sanpeji
-tomo sewi Jatu
-Amutah-Onukagha
-Papaelias
-lipu suno soweli
-kulupu:jan lawa
-Kamouchi
-Chanjief
-jan Isapela Mila
+jan Mota Samasata
 Emmelinda
-Hinnot
-Gottgtroy
 Chazdon
+Raychaudhury
+jan Isapela Mila
+Domingo-Almenara
+sike waso namako
+Migdia
+Tsvee
+Gottgtroy
+Hinnot
+Doostmohammadi
+ma pi kulupu tu
+tan
+wan
+ijo mun
+kili loje
+nili
+jan pali
+sona pona
+tomo sewi Ojamatumi
+jan Ju Koni
+musi Kalito
+ryuupekosi
+Shafaeipour
 Kihirini
 ijo meli
 luke
@@ -9795,24 +9963,12 @@ Cooper-Thomas
 jan Atan Selinki
 sitelen tawa Jan Pona Li Wawa Nasa
 mije
-jan lili li jo e palisa seli lili (sitelen tawa)
-ipu nanpa tomo sewi lon tomo sona Kokusakuwin
-kule pilin
-ijo kala
-ijo ike
-konsi
-wiwi
-luka luka luka
-me
 jan Tantaku
 tomo sewi Isita
-Soresby
 Burdíková
 jan Kamelija
 Simán
-tenpo 1967 la jan mute li moli lon telo Ili tan sewi
 jan sewi Amanomikapali
-esun
 Sulaiman-Hill
 tomo sewi Ono en tomo sewi Japiko
 Veria
@@ -9832,159 +9988,3 @@ Tiemeijer
 tomo sewi Enkisiki ale lon ma Suwo
 tomo sewi Enkisiki ale lon ma Iwami
 jan Tejowa Si
-taso
-ken
-ijo seli
-jan toki
-weko
-Yirgu
-pali
-Mostoslavsky
-Encinas-Viso
-Neboiss
-Pourbohloul
-Wretö
-Rodnina
-Sjöros
-soweli ilo Potosen
-Namdee
-Erickcek
-jan 15
-jan Ke Tami
-kule telo
-kulupu linja
-Linetto
-Aline-Wendy
-jan Olipija
-Etges
-Silas Santos Silva
-jan sewi suli Misuponomawaka
-Tamarapa
-pen
-wiju
-asuki
-sijala
-wan
-kulupu:kule lawa
-Apetoh
-Brenssell
-Sirvid
-Demeler
-nasin Malijopolo
-kulupu:ma tomo pi ma Mulitanja
-tomo sewi Puluwe en tomo sewi Mijata
-tomo sewi Osepikawa
-Šablauskaitė
-ka
-lupa kiwen
-mute mute
-kasi loje
-ijo linja
-pe
-Mark‐Shadbolt
-Ashari
-Yilun
-Crandall-Stotler
-Szito
-Doelken
-Farzaei
-Pendall
-Ēķe
-ijo oko
-jan ante
-lijokuku
-Astell-Burt
-Sydni
-Schleip
-kulupu Sinkensemi
-kuntu
-linja sike
-anpa lawa
-jan Meli Telisa Sinson
-Esirkepov
-Koffas
-Hanukoglu
-ilo Ken
-ko
-Gaardhoje
-sitelen pilin
-Potzger
-kipisi:JULIANDAY.JULIAN
-kulupu Ansopi
-Ramilan
-Chobtang
-Leijtens
-jan Sewenson Sawa
-Merikangas
-tomo sewi Apilomi
-De Greyt
-Baümler
-Bhakdi
-lili
-ipu nanpa maujna tomo sewi lon tomo sona Kokusakuwin
-Rutherfurd-Markwick
-tomo pi wawa telo
-ilo tan kulupu KDE
-suwi
-poki len
-kulepiku
-yutu
-Córdoba-Aguilar
-tonsi sama
-nun
-we
-lipu "sona pona"
-ma Pulo
-Razums
-Pekepo
-ijo tenpo
-ijo nena
-ko nasa
-ike ala
-kinute
-ijo kijetesantakalu
-pipolo
-jan kala
-omen
-sitelen ma
-tomo sewi Enkisiki ale lon ma Kita
-Casanovas-Massana
-jan sewi Tapilikisimalumi
-pilin sewi tawa kiwen
-epiku
-misikeke
-kalama
-ijo tomo
-kule suno
-len jan
-poman
-pu
-musi O OPEN SIN
-toki Kijukiju
-sona pi toki tawa pana pona
-unpa
-jan sewi suli Tojopiwake
-tomo sewi Enkisiki ale lon ma Punko
-tomo sewi Enkisiki ale lon ma Sato
-Murshid
-toki Tapankale
-Zalota
-jan Lepeka
-telo pi jan suli
-a
-monsi
-man
-alu
-pa
-ijo sike
-Ehleringer
-kipisi:ante sitelen
-Graham-Harrison
-Gil-Azevedo
-jan Sitalu Ilan
-jan sewi meli Sanatula
-Orlitzky
-tomo sewi Enkisiki ale lon tomo Kejankijo
-Alù
-jan Pen Lase
-tomo sewi Enkisiki ale lon ma Kiko

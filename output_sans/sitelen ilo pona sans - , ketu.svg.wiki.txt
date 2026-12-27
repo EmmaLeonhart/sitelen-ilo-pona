@@ -1,0 +1,6 @@
+Representation of "Ketu" in sitelen ilo pona (syllables in the Sitelen Kalama Pona Sans style).
+Sources: ke: Sitelen Kalama Pona Sans (https://github.com/EmmaLeonhart/sitelen-ilo-pona); tu: Sitelen Kalama Pona Sans (https://github.com/EmmaLeonhart/sitelen-ilo-pona)
+
+[[Category:Sitelen kalama pona]]
+[[Category:Toki Pona text containing sound symbol Ke]]
+[[Category:Toki Pona text containing sound symbol Tu]]
