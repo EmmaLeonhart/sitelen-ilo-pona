@@ -701,7 +701,7 @@ def generate(text):
         filename_text = f', {sound_name.lower()}'
     else:
         filename_text = text
-    prefix = f'sitelen ilo pona {STYLE}' if STYLE else 'sitelen ilo pona'
+    prefix = f'sitelen ilo pona {STYLE or "handwritten"}'
     output_name = f'{prefix} - {safe_filename(filename_text)}.svg'
     output_path = output_dir / output_name
     with open(str(output_path), 'w', encoding='utf-8') as f:

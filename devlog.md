@@ -189,3 +189,11 @@ name). The serif and sans sets made earlier had used a stale 2,994-label list. R
 With Emma's yes (NE-2), `generate-svgs.yml` also runs `batch_generate_svgs.py --style serif` and
 `--style sans` and commits `output_serif/` and `output_sans/`. First run: success, 9,990 of 9,990
 labels in each set. Rename of the existing output asked as NE-4 (which naming she means).
+
+## 2027-01-01 — Hand-drawn set renamed to "handwritten"
+
+NE-4 went unanswered, so I took its default: `output/` files are now `sitelen ilo pona handwritten -
+<label>.svg`, to match the serif and sans names. All 19,570 files (SVGs and sidecars) are pure renames.
+Generator, gallery, QuickStatements and index updated to the new name. QuickStatements was rewritten
+from the workflow's version, not regenerated on Windows, where case-insensitive file checks add 14
+wrong lines. The commit carries [skip ci], so it starts no workflow run.

@@ -13,7 +13,7 @@ OUTPUT_DIR = ROOT_DIR / 'output'
 OUTPUT_FILE = ROOT_DIR / 'gallery.html'
 INDEX_FILE = ROOT_DIR / 'data' / 'output_index.json'
 
-PREFIX = 'sitelen ilo pona - '
+PREFIX = 'sitelen ilo pona handwritten - '
 
 
 def display_label(raw_label):
@@ -30,7 +30,7 @@ def main():
             index = json.load(f)
 
     svgs = sorted(
-        f for f in OUTPUT_DIR.glob('sitelen ilo pona - *.svg')
+        f for f in OUTPUT_DIR.glob(f'{PREFIX}*.svg')
         if not f.name.endswith('.wiki.txt')
     )
 

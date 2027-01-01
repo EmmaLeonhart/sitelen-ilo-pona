@@ -38,8 +38,19 @@
 - **blocks:** Renaming output/ (permission given 2026-12-20)
 - **where:** output/ (hand-drawn set, files named 'sitelen ilo pona - <label>.svg')
 - **raised:** 2026-12-20
-- **status:** open
+- **status:** done 2027-01-01
 - **needs:** attention
 - **question:** You gave me permission to rename the existing output files. Do you want the hand-drawn set to say its style in the name (for example 'sitelen ilo pona handwritten - jan sewi, amatelasu.svg', to match the serif and sans sets), or do you want names that spell out what the sentence says (for example 'sitelen ilo pona - jan sewi Amatelasu (deity Amaterasu).svg')?
 - **default:** Add 'handwritten' to the hand-drawn names, to match the serif and sans sets
 - **notes:** Emma, 2026-12-20: 'for the existing output, I give you the permission to rename all of it to ones that emphasize the serif, or to ones that make it clear what the sentence is, basically.'
+
+## NE-5: Role of this project: servant, worker or manager
+- **kind:** decision
+- **do:** Say which role this project has
+- **blocks:** Nothing; with no answer it becomes a worker within the hour
+- **where:** .claude/ROLE
+- **raised:** 2027-01-01
+- **status:** open
+- **needs:** attention
+- **question:** Is sitelen-ilo-pona a servant (does nothing until told), a worker (does a job you gave it) or a manager (watches over something)? I think it is a worker, because you gave it the font styles and the Wikidata SVG sets to make.
+- **default:** worker
