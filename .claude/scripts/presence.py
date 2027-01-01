@@ -20,7 +20,10 @@ decide what a session may do:
             (2026-12-14: a session reported "not in the chat" while Emma
             was writing to it). A session's opening message counts as
             theirs, whoever's launcher sent it: "a session only starts
-            because I have turned it on" (Emma, 2026-12-14).
+            because I have turned it on" (Emma, 2026-12-14). Except in a
+            worker (.claude/ROLE): opening one is "putting them to work"
+            (Emma, 2026-12-23), so there only a message they write after
+            the opening counts.
   location  home or away, from a log of home-enter/home-exit lines, if the
             project names one in .cleanvibe.json ("location_log") or the
             machine does (~/.cleanvibe/config.json, `cleanvibe config
@@ -113,17 +116,28 @@ def _live_transcripts(root):
         return []
 
 
+def is_worker(root=ROOT):
+    """Whether .claude/ROLE says worker ("task" was its name in 2.0.37)."""
+    try:
+        words = (root / ".claude" / "ROLE").read_text(encoding="utf-8").lower().split()
+    except (OSError, UnicodeDecodeError):
+        return False
+    return words[:1] in (["worker"], ["task"])
+
+
 def scan(root=ROOT):
     """(last own message, the session's latest reply to it, reply gaps).
 
     Reads the saved sessions/*.jsonl and the live transcripts. The first
-    user entry of each session counts whatever it says (the session start).
+    user entry of each session counts whatever it says (the session start),
+    except in a worker, where it never counts.
     The reply is the newest assistant entry after that message, before a
     prompt that starts someone else's turn (a cron, another session).
     A gap is minutes from the session's last entry to the user's answer.
     """
     last = reply = None
     gaps = []
+    worker = is_worker(root)
     logs = sorted((root / "sessions").glob("*.jsonl")) + _live_transcripts(root)
     for log in logs:
         try:
@@ -152,6 +166,8 @@ def scan(root=ROOT):
             first = opening and not entry.get("isMeta")
             if first:
                 opening = False
+                if worker:
+                    continue
             else:
                 text = _blocks_text((entry.get("message") or {}).get("content")).strip()
                 if text.startswith(_TURN_STARTS) and not _own_text(text):

@@ -18,8 +18,9 @@ overnight, while they are away), set up **one** local `CronCreate` job:
   the new first item: work it the same way, one at a time, until the queue is
   empty or about 25 minutes have passed. Never look past the current first
   item for another one; if it is stuck on a question, make the call yourself
-  and record why. If the queue is empty, refill it
-  from the open questions. Re-read INTENT.md and update it if
+  and record why. If the queue is empty and the job in INTENT.md is done, finish as the
+  session-procedures skill says; if it is not done, refill the queue from what
+  is left of it. Re-read INTENT.md and update it if
   your understanding has changed; fill in README.md if the purpose is now
   clear. Check the clock before writing any time down.`
 
@@ -61,7 +62,11 @@ That's the whole loop. Each time it fires:
    it. On 2026-10-15 one session closed about forty items overnight, most by
    parking the hard part at the end, and six in twelve minutes that afternoon,
    shipping work it knew was wrong.
-3. **When the queue is empty, refill it before idling.** In a research project,
+3. **When the queue is empty, a worker is finished or not.** If its job
+   still has open parts, refill the queue from them. If the job is done, stop
+   as `session-procedures` says ("A worker finishes"): don't look for more
+   work, and don't idle. The rest of this step is for a **manager**, and for a
+   worker whose job is open-ended. In a research project,
    take the top open question in `research/SUMMARY.md` and plan it into
    `queue.md`. Otherwise take the next `todo.md` item that is bounded and
    checkable. If there is truly nothing, the tick is **idle**, which is
@@ -119,7 +124,8 @@ work.
 These are how the work is done, not reasons to stop the loop.
 
 ## Keep it running
-- **Do not turn the cron off yourself.** Not because the queue is empty, not
+- **Do not turn the cron off yourself**, except as a worker whose job is
+  done. Not because the queue is empty, not
   because a tick failed, not because something looks risky, and not at the
   end of a burst of work. Only the user stops it (directly, or through the
   `emergency-stop` skill).
@@ -145,12 +151,13 @@ These are how the work is done, not reasons to stop the loop.
   message from the user or another session or on its own, first checks with
   `CronList` that the loop cron is there and starts it if not; the same after
   answering any message. The loop is also what keeps the transcript saved.
+  A session that has stopped gracefully is the exception: another session's
+  message never restarts its loop. It saves the message to `queue.md` word for
+  word and tells the sender it has stopped (`session-procedures`).
 - If something goes wrong, say so plainly in your next message and carry on
   with whatever is still safe to do.
-- In a cleanvibe project, the switch to work mode in CLAUDE.md decides when
-  the loop starts: the user says to start working, or an hour passes without
-  a message from them. Elsewhere, start it when the user asks for autonomous
-  work.
+- In a cleanvibe project `.claude/ROLE` decides: a servant never runs the
+  loop. Elsewhere, start it when the user asks for autonomous work.
 
 **Why one cron:** earlier versions ran separate hourly work, flush and status
 crons. In practice the flushes and status reports weren't useful, and one

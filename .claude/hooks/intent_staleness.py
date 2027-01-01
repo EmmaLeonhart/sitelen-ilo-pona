@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """cleanvibe UserPromptSubmit hook: say how stale INTENT.md is on loop ticks,
-and whether a newer cleanvibe release is out (since 2.0.12). In conversation
-mode (.claude/MODE says "conversation") it blocks loop ticks (since 2.0.22).
+and whether a newer cleanvibe release is out (since 2.0.12). It blocks the loop
+ticks of a servant (.claude/ROLE), and settles an undecided role after an hour.
 
 Only for prompts that start with "[cleanvibe cron]"; anything else gets no
 output. What it prints is added to the agent's context. Always exits 0.
@@ -88,34 +88,63 @@ def private_ci_guard(root):
         )
 
 
-# Cron prompts that still run in conversation mode: the checks that decide
-# the mode itself (since 2.0.22).
-MODE_EXEMPT = (
-    "[cleanvibe cron] Thirty-minute intake",
-    "[cleanvibe cron] Mode check",
-    "[cleanvibe cron] Conversation check",
-)
+# The intake still runs for a servant: it only tidies the first session's files.
+ROLE_EXEMPT = ("[cleanvibe cron] Thirty-minute intake",)
+ROLE_ASK_SECONDS = 3600
 
 
-def project_mode(root):
-    """First line of .claude/MODE: "conversation" or "work"; "" if absent."""
+def _first_words(root, name):
     try:
-        with open(os.path.join(root, ".claude", "MODE"), encoding="utf-8") as f:
-            return f.readline().strip().lower()
+        with open(os.path.join(root, ".claude", name), encoding="utf-8") as f:
+            return f.readline().strip().lower().split()
     except OSError:
-        return ""
+        return []
 
 
-def conversation_block(root, prompt):
-    """In conversation mode the work loop must not run at all (Emma,
-    2026-12-02): block every "[cleanvibe cron]" prompt except the mode
-    checks. The cron stays registered; its ticks just never reach the model."""
+def project_role(root):
+    """First word of .claude/ROLE: servant, worker, manager or undecided. A
+    project without the file has the role its old .claude/MODE meant:
+    conversation was a servant, anything else keeps its loop ("")."""
+    words = _first_words(root, "ROLE")
+    if words:
+        return words[0]
+    return "servant" if _first_words(root, "MODE")[:1] == ["conversation"] else ""
+
+
+def servant_block(root, prompt):
+    """A servant has no loop (Emma, 2026-12-22): block every
+    "[cleanvibe cron]" prompt except the intake. The tick never reaches the
+    model."""
     prompt = prompt.lstrip()
-    if not prompt.startswith("[cleanvibe cron]"):
+    if not prompt.startswith("[cleanvibe cron]") or prompt.startswith(ROLE_EXEMPT):
         return False
-    if prompt.startswith(MODE_EXEMPT):
-        return False
-    return project_mode(root) == "conversation"
+    return project_role(root) == "servant"
+
+
+def settle_role(root):
+    """An undecided project asks for an hour, then becomes a worker. The
+    hour starts when a session first sees it, not when the update landed."""
+    words = _first_words(root, "ROLE")
+    if words[:1] != ["undecided"]:
+        return
+    path = os.path.join(root, ".claude", "ROLE")
+    try:
+        since = float(words[1])
+    except (IndexError, ValueError):
+        since = time.time()
+        with open(path, "w", encoding="utf-8") as f:
+            f.write(f"undecided {since:.0f}\n")
+    left = ROLE_ASK_SECONDS - (time.time() - since)
+    if left <= 0:
+        with open(path, "w", encoding="utf-8") as f:
+            f.write("worker\n")
+        print("[cleanvibe] The user did not say which role this project has within an "
+              "hour, so it is now a worker (.claude/ROLE). Commit that, tell them in "
+              "one line, and carry on. They can change it at any time.")
+        return
+    print(f"[cleanvibe] This project's role is undecided, with {left / 60:.0f} minutes left to "
+          "ask: is it a servant, a worker or a manager? Follow \"An undecided role\" in "
+          "the session-procedures skill.")
 
 
 def main():
@@ -124,15 +153,19 @@ def main():
     except Exception:
         return
     root = os.environ.get("CLAUDE_PROJECT_DIR") or data.get("cwd") or os.getcwd()
-    if conversation_block(root, str(data.get("prompt", ""))):
+    if servant_block(root, str(data.get("prompt", ""))):
         print(json.dumps({
             "decision": "block",
-            "reason": "cleanvibe: conversation mode, loop tick skipped.",
+            "reason": "cleanvibe: this project is a servant, loop tick skipped.",
             "suppressOutput": True,
         }))
         return
     try:
         private_ci_guard(root)
+    except Exception:
+        pass
+    try:
+        settle_role(root)
     except Exception:
         pass
     if not str(data.get("prompt", "")).lstrip().startswith("[cleanvibe cron]"):

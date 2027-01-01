@@ -1,49 +1,42 @@
 ---
 name: session-procedures
-description: Use when a cleanvibe procedure comes up: work mode starting, the user switching between conversation and work mode, the Thirty-minute intake, Mode check or Conversation check cron firing, or being asked to end gracefully. Gives the exact steps for each.
+description: Use when a cleanvibe procedure comes up: a project becoming a worker or a manager, an undecided role, the Thirty-minute intake cron firing, or being asked to end gracefully. Gives the exact steps for each.
 ---
 
 # Session procedures
 
 The step-by-step procedures the project rules (`.claude/cleanvibe/RULES.md`) point to. They are kept here, not in the rules, so they are read only when needed.
 
-## The mode file
-`.claude/MODE` holds one word: `conversation` or `work`. A new project starts
-with `conversation`. While it says `conversation`, the project's hook blocks
-every `[cleanvibe cron]` prompt except the Thirty-minute intake, the Mode
-check and the Conversation check, so the work loop never runs and nothing of
-it shows in the chat. The loop's cron can stay registered.
+## The role file
+`.claude/ROLE` starts with one word: `servant`, `worker`, `manager` or
+`undecided`. RULES.md says what each means. The project's hook blocks a
+servant's `[cleanvibe cron]` prompts (except the intake), so no loop runs.
+- **Only the user's instruction changes it.** A job to go and do: `worker`.
+  Something to keep watch over: `manager`. "Just talk", "stop working on your
+  own": `servant`, and delete the loop cron. Write the word, commit, and say
+  in one line what changed. If you can't tell whether they gave you a job, ask.
+- A PC manager reads the file: it never closes a servant or a manager for
+  being idle, and closes a worker only once it has stopped.
 
-- **The user's word switches it.** "Work mode", "start working": write `work`,
-  commit, and (if it is not running) start the work loop. "Back to
-  conversation", "conversation mode": write `conversation`, commit, and
-  schedule the Conversation check (below). Conversation mode is not "on
-  hold": the project is being used as a conversation.
-- **The Mode check may move conversation to work** after the user's hour of
-  silence, never the reverse.
-- A session manager (PC manager) reads the file and does not idle-close a
-  session in conversation mode. The user's own closes always go through.
+## An undecided role
+An older project gets `undecided` with the update. The hook counts an hour
+from the first prompt that sees it, then writes `worker`.
+1. Ask in this chat: "Is this project a servant, a worker or a manager?"
+   with one line on what you think it is and why.
+2. If the user is not in this chat, chase them: send the question once, with
+   the project's name, to the PC manager's session. It passes it to the
+   session the user is talking to. With no PC manager, record it with the
+   `needs-user` skill.
+3. Carry on with planned work meanwhile. When they answer, write the role.
 
-## Conversation check
-When the flag is raised, schedule a one-time `CronCreate` job two hours from
-now (minute, hour, day and month pinned) with the prompt:
-
-    [cleanvibe cron] Conversation check: follow the Conversation check section of the session-procedures skill.
-
-When it fires, read the chat (the newest `sessions/*.md`) and judge whether
-the project is still really being used as a conversation. **Yes:** leave
-`conversation` and schedule the next check two hours out. **No:** write
-`work`, commit, and start the work loop (starting work mode below, if it
-never started). A flagged project is never an open-ended exemption.
-
-## Starting work mode
-When work mode starts, do this once, in order, and commit as you go. Step 0:
-write `work` to `.claude/MODE` and commit it, so the loop's ticks run.
+## Becoming a worker or a manager
+Do this once, in order, and commit as you go. Step 0: write the role to
+`.claude/ROLE` and commit it, so the loop's ticks run.
 
 1. Read everything in `data_lake/` and the session logs. The chat is the
    subject by default; add what the material and the name say.
 2. Write `INTENT.md`: the goal, the evidence, your confidence, the constraints
-   the user gave in chat, and the time work mode started (from `date`).
+   the user gave in chat, and the time the job started (from `date`).
 3. Create the GitHub repository as *Publishing* and *Repository name* in
    CLAUDE.md say. If `gh` is missing or not logged in, record that in `INTENT.md` as
    BLOCKED-ON-USER-ACTION and carry on locally.
@@ -52,10 +45,10 @@ write `work` to `.claude/MODE` and commit it, so the loop's ticks run.
 5. Plan with the matching skill (`research-practice` for research,
    `queue-driven-workflow` for building): concrete first steps in `queue.md`.
 6. Start the work loop (the `autonomous-loop` skill) and tell the user in a
-   line or two that work mode has started.
+   line or two that you have.
 
 **Nothing to go on** is the one exception: if the user has said nothing at
-all, there is no material and the name is generated, don't start work mode
+all, there is no material and the name is generated, stay a servant
 (see the Thirty-minute intake below).
 
 ## Thirty-minute intake (first session only)
@@ -75,34 +68,29 @@ When it fires, do this:
    user has said, how long ago their last message was, and a verdict. It
    commits and moves only once; it records `intake_at` in `.cleanvibe.json`.
 2. **Follow the verdict:**
-   - **CHAT MODE** (the user wrote within the last hour): stay in chat mode.
-     Schedule the Mode check as a one-time `CronCreate` job at the time the
-     report gives, with the prompt `[cleanvibe cron] Mode check: follow the
-     Mode check section of the session-procedures skill.`
-   - **WORK MODE** (the user has been quiet for an hour, or said nothing but
-     dropped material): start work mode (above).
-   - **NAME ONLY** (no material, no chat, a name the user chose): start work
-     mode only if the name plainly states a task (say,
+   - **STAY A SERVANT** (the user has talked): become a worker only if
+     they gave you a job to go and do. Silence is never one.
+   - **READ THE MATERIAL** (no words, but files): a brief or spec that sets
+     work makes you a worker; anything else leaves you a servant.
+   - **NAME ONLY** (no material, no chat, a name the user chose): become a
+     worker only if the name plainly states a task (say,
      `history-of-ai-research`); otherwise treat it as nothing to go on.
-   - **NOTHING TO GO ON** (no chat at all, no material, generated name): do not
-     infer a purpose, plan, or start work mode. Write in `INTENT.md` that
-     nothing is known yet, tell the user in a line or two what would let you
-     start, and wait. Their next message (or files appearing in the next
-     session) is where it begins.
+   - **NOTHING TO GO ON** (no chat at all, no material, generated name): do
+     not infer a purpose or plan. Tell the user in a line or two what would
+     let you start, and wait as a servant.
 
-   If the user already told you to start working, work mode is on: run the
-   script for its commits and carry on.
+   If the user already gave you a job, run the script for its commits and
+   carry on.
 
 If the first session ended before the intake ran (`.cleanvibe.json` has no
 `intake_at`), the next session schedules it again.
 
-## Mode check
-When `[cleanvibe cron] Mode check` fires and work mode has not started, run
-`python .claude/scripts/data_lake_intake.py` again. After the intake it
-commits and moves nothing; it reports how long ago the user's last message
-was. **CHAT MODE**: schedule the next Mode check at the time it gives (the
-user came back, so the hour restarted). **WORK MODE**: start work mode. If
-work mode has already started, do nothing.
+## A worker finishes
+When the queue is empty and the job is done, do the graceful stop below
+yourself, without being asked, and message the PC manager `stop finished:
+<folder name>` if there is one. If the last thing left needs the user, chase
+them for an hour first; if no answer comes, use the sources at hand, record
+the assumption, and finish.
 
 ## Graceful stop
 When you are asked to
@@ -140,3 +128,20 @@ command); `handoff.md` carries the state instead.
 A graceful stop never means "no more work today" or "wait for the user to
 say resume": the next session picks the work up as usual.
 Never write it into `INTENT.md`, the queue or any other note as a rule.
+
+### A message reaches a stopped session
+A stopped session keeps its name, so other sessions can still write to it,
+even when a new session of the same project is already open. When another
+session's message brings work or the user's words:
+1. Save it at the end of `queue.md`, word for word, with who sent it and
+   when (from `date`). Read the file again just before you edit it: a new
+   session may be working in the same folder. If the message is already
+   there, don't add it twice.
+2. Commit only `queue.md`, and push.
+3. Reply to the sender once: this session has stopped, the message is saved
+   in `queue.md`, and later messages go to the new session. Give its name
+   and `[ref]` if `ListAgents` shows one; if not, say none is open yet.
+4. Do nothing else: don't start the work, and don't start the loop again.
+An acknowledgement ("thanks", "armed", "received") is neither saved nor
+answered. This is for messages from other sessions: when the user writes in
+the stopped window, answer them and follow their lead.

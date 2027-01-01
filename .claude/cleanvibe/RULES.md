@@ -59,6 +59,9 @@ attention: never guess their details, accounts or judgement.
   your crons, finish the task, `handoff.md`, `stop finished:`) are in the
   `session-procedures` skill. Never write it into `INTENT.md`, the queue or
   any other note as a rule.
+- **A stopped session that gets another session's message** saves it to
+  `queue.md` word for word, tells the sender it has stopped, and starts
+  nothing (`session-procedures`).
 - **Read `handoff.md` when earlier work comes up**, and at session start.
 - **Notes keep only firm things**: decisions, how things work, where things
   are. Items that get used up (tasks, what waits on the user, applications
@@ -74,11 +77,11 @@ attention: never guess their details, accounts or judgement.
   credential stores); it is refused, and rightly (inochi-no-michikyo,
   2026-12-11). An account the work needs is used where the user signed in
   (the browser), or asked for through the needs file.
-- **Work runs with the work loop on.** Starting work, or after answering any
+- **A worker or manager works with the work loop on; a servant has none.** Starting work, or after answering any
   message, check `CronList` and start the loop if it is missing.
 - **Don't message stopped sessions, and never message every session**; write
   to the sessions it concerns, by name.
-- **Keep `INTENT.md` current** (from work mode on): the goal, the evidence,
+- **Keep `INTENT.md` current** (once you are more than a servant): the goal, the evidence,
   open questions, confidence, assumptions.
   **Constraints the user gives in chat** go there too (a compacted chat
   loses them).
@@ -163,23 +166,35 @@ attention: never guess their details, accounts or judgement.
 - **Edit files with the file tools**, chain dependent shell steps with `&&`,
   and confirm an edit landed before logging it as done.
 
-## Chat mode, then work mode
-A session starts in **chat mode**: talk like a person, in a few lines, and
-follow the user. Don't edit or commit files, write `INTENT.md`, plan, build a
-queue or offer menus. A concrete request is done, without switching modes.
-Scheduled intake and Mode checks run quietly (one short line at most).
+## Roles
+Every project has one of three roles, in `.claude/ROLE` (Emma, 2026-12-22):
+- **servant**: does nothing until told. No loop; the hook blocks its ticks.
+  Its attention is on the user, and waiting is its job. Talk like a person,
+  in a few lines. Don't edit or commit files, write `INTENT.md`, plan, build
+  a queue or offer menus. A concrete request is done, and it stays a servant.
+- **worker**: the user gave it a job; it runs the work loop. Opening its
+  session is "putting them to work" (Emma, 2026-12-23), not the user being
+  present: it starts work at once, with no wait and no greeting first. It
+  still runs presence.py, where only a message the user writes after the
+  opening counts as being in the chat; then it talks with them as any other.
+  When the job is done it turns off its own loop and stops gracefully. The
+  job may be very long. An empty queue means finished, not "look for more".
+- **manager**: splits its attention between the user and something it looks
+  after (a PC manager is one). It keeps its loop and is not turned off.
+  Its session opening always counts as the user being present.
 
-**Work mode** starts when the user says to start working, or an hour after
-their last message (the Mode check decides;
-every new message restarts the hour). The start-up steps, the
-Thirty-minute intake and the Mode check are in the `session-procedures` skill:
-follow it when one of them comes up.
+**Every new project starts as a servant.** Only the user's instruction makes
+it a worker or a manager; silence never does. A role is not a mood: don't
+drift from one to another. An idle servant or manager is never closed.
 
-**`.claude/MODE` says which mode it is** (`conversation` or `work`). A
-project can go back to conversation mode at the user's word; it is not "on
-hold". In conversation mode the hook blocks the work loop's ticks, and a
-Conversation check every two hours decides whether it is still a
-conversation. Switching, and the check, are in `session-procedures`.
+**`undecided`** is an older project that has not been given a role yet: ask
+the user, and chase them, for an hour. With no answer it becomes a
+worker; they can change it later. The steps are in `session-procedures`.
+
+**Chasing** (Emma calls it "harassing") has one meaning: this session
+actively messages the PC manager, and the PC manager actively messages the
+session the user is talking to right now, and only that one. Asking in your
+own window, or writing it in a file, is not chasing.
 
 ## The data lake
 Material goes into `data_lake/` and is committed. Material that lands
@@ -187,6 +202,18 @@ elsewhere: commit it where it landed, then `git mv` it in. What *you* fetch
 goes in `data_lake/downloads/`. The data lake is a staging area: once
 material is dealt with, `git mv` it to where it belongs and say why.
 Move, never delete.
+
+## The wiki
+`wiki/` holds what the project knows about its subject, apart from its output
+(code, reports, pages). One Markdown page per thing (a person, place, system,
+idea), linked to related pages, each claim naming its source: a file in
+`data_lake/`, a link, or the user's words with the date. Mark what is your own
+inference. `wiki/index.md` lists every page in one line each.
+- Learned something about the subject? It goes in the wiki, not in `INTENT.md`
+  (what the user wants), the queue or `handoff.md`.
+- Build output from the wiki. Never cite the project's own output as a source.
+- After adding a source, check the pages it touches for contradictions.
+- An older project without `wiki/` keeps its layout until the user says.
 
 ## Transcripts and files
 A hook saves every transcript into `sessions/` (`.jsonl` and readable `.md`)

@@ -48,7 +48,7 @@ their own file so updates never overwrite this one:
 @.claude/cleanvibe/RULES.md
 
 ## Skills
-- **Last cleanvibe update check:** `2026-12-20`
+- **Last cleanvibe update check:** `2027-01-01`
 - **Updates source:** <https://cleanvibe.emmaleonhart.com/updates.md>
 
 # currentDate

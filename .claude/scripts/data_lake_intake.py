@@ -14,10 +14,9 @@ judgment, so the history is exact:
 3. Print a report for the agent: the two commits, what moved where, the files
    now in `data_lake/`, how much the user has said in the chat so far and how
    long ago their last message was (from the transcripts in `sessions/`), and
-   a verdict: stay in chat mode (with the time of the next Mode check) or
-   start work mode.
+   a verdict: stay a servant, or read what is there for a job.
 
-It records `intake_at` in `.cleanvibe.json`. Later runs (the Mode check) commit
+It records `intake_at` in `.cleanvibe.json`. Later runs commit
 and move nothing; they print only the chat report and the verdict.
 Stdlib only. Exit code 0 on success, 1 if a git step failed.
 """
@@ -25,7 +24,7 @@ Stdlib only. Exit code 0 on success, 1 if a git step failed.
 import json
 import subprocess
 import sys
-from datetime import datetime, timedelta, timezone
+from datetime import datetime, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -46,8 +45,6 @@ _NOT_USER = (
     "This is the first ever session in a new project",
     "This is a new session in an existing cleanvibe project",
 )
-# An hour without a message from the user means the chat is over: work mode starts.
-ABSENT_MINUTES = 60
 
 
 def git(*args):
@@ -146,39 +143,29 @@ def engagement():
 
 
 def chat_report(marker, lake_files, messages, chars, last):
-    """The chat part of the report and the verdict: chat mode or work mode."""
+    """The chat part of the report and the verdict on the role."""
     now = datetime.now(timezone.utc)
     print(f"- User engagement so far: {messages} message(s), {chars} characters "
           f"(not counting cleanvibe's own prompts)")
     print(f"- Material in {LAKE}/: {'yes' if lake_files else 'none'}; folder name: "
           f"{'generated (says nothing)' if marker.get('auto_named') else 'chosen by the user'}")
     if messages:
-        # A message without a timestamp counts as just now: stay in chat mode.
+        # A message without a timestamp counts as just now.
         age = (now - last).total_seconds() / 60 if last else 0.0
         print(f"- User's last message: {age:.0f} minute(s) ago")
-        if age >= ABSENT_MINUTES:
-            print(f"- Verdict: WORK MODE. The user has been quiet for {ABSENT_MINUTES}+ minutes, "
-                  "so the chat is over. Start work mode now, with the chat as the subject.")
-            return
-        check = (last or now) + timedelta(minutes=ABSENT_MINUTES)
-        check = max(check, now + timedelta(minutes=2)).astimezone()  # local time for CronCreate
-        print("- Verdict: CHAT MODE. The user was here recently: stay light and "
-              "conversational, and do not start work. Schedule the Mode check as a "
-              f"one-time job at {check:%H:%M} local (cron "
-              f"`{check.minute} {check.hour} {check.day} {check.month} *`, recurring: false), "
-              "unless the user tells you to start working first.")
+        print("- Verdict: STAY A SERVANT, unless the user has given you a job to go and do; "
+              "then become a worker. Silence is not a job, however long it lasts.")
     elif lake_files:
-        print("- Verdict: WORK MODE. The user has said nothing, but there is material. "
-              "Assume they are away and that the folder holds the context they meant to "
-              "give: start work mode now.")
+        print("- Verdict: READ THE MATERIAL. The user has said nothing. If a brief or spec in "
+              "it gives you a job, become a worker. Otherwise stay a servant and say in a "
+              "line or two what you found.")
     elif not marker.get("auto_named"):
-        print("- Verdict: NAME ONLY. No material and no chat. Start work mode only if the "
+        print("- Verdict: NAME ONLY. No material and no chat. Become a worker only if the "
               "folder name plainly states a task; otherwise treat this as NOTHING TO GO ON.")
     else:
         print("- Verdict: NOTHING TO GO ON. No material, no chat, and a generated "
               "name. Do not invent work from circumstance (a guess about why the project "
-              "exists is not a task), do not plan, do not start work mode. Say so in "
-              "INTENT.md and wait for the user.")
+              "exists is not a task), and do not plan. Stay a servant and wait for the user.")
 
 
 def free_name(name):
@@ -194,7 +181,7 @@ def free_name(name):
 def main():
     marker = load_marker()
     if marker.get("intake_at"):
-        print(f"# Mode check\n\n- Intake already done at {marker['intake_at']}; "
+        print(f"# Intake report\n\n- Intake already done at {marker['intake_at']}; "
               "nothing committed or moved.")
         lake_files = [p for p in git("ls-files", "--", LAKE).stdout.splitlines()
                       if not p.endswith(".gitkeep")]

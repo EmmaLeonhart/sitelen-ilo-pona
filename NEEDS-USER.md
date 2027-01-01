@@ -28,7 +28,7 @@
 - **blocks:** Getting the generated SVGs (and fonts) onto Commons
 - **where:** output/, output_serif/, output_sans/ (each SVG has a .wiki.txt description sidecar); she is signed into the wrong account until then
 - **raised:** 2026-12-20
-- **status:** hold until 2027-01-01
+- **status:** open
 - **needs:** body
 - **notes:** Emma via pc-manager, 2026-12-20: 'I am planning on doing a massive upload of the items we made. But on January 1, since I am currently signed into the wrong account to do this uploading.'
 
