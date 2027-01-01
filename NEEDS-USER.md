@@ -31,6 +31,7 @@
 - **status:** open
 - **needs:** body
 - **notes:** Emma via pc-manager, 2026-12-20: 'I am planning on doing a massive upload of the items we made. But on January 1, since I am currently signed into the wrong account to do this uploading.'
+- **checked 2027-01-01:** Today's labels give 9,523 files per set. Files not listed in data/output_index*.json are leftovers from older labels (262 hand-drawn, 192 serif, 192 sans): leave them out. 8 names per set contain '#', which Commons titles don't allow; those need renaming first. No name is over Commons' 240-byte limit.
 
 ## NE-4: Rename the existing Wikidata output files
 - **kind:** decision
@@ -54,3 +55,14 @@
 - **needs:** attention
 - **question:** Is sitelen-ilo-pona a servant (does nothing until told), a worker (does a job you gave it) or a manager (watches over something)? I think it is a worker, because you gave it the font styles and the Wikidata SVG sets to make.
 - **default:** worker
+
+## NE-6: QuickStatements file leaves out every label with a name
+- **kind:** decision
+- **do:** Say whether names should get image statements too
+- **blocks:** Image (P18) statements for up to 7,118 of 9,990 labels
+- **where:** scripts/generate_quickstatements.py, data/quickstatements.txt
+- **raised:** 2027-01-01
+- **status:** open
+- **needs:** attention
+- **question:** The QuickStatements file only adds images for 2,858 of the 9,990 Toki Pona labels, because the script never finds the files for labels with a name in them (such as 'jan sewi Amatelasu'). Do you want me to fix it so names get image statements too?
+- **default:** Leave the file as it is; nothing is submitted either way
