@@ -31,7 +31,7 @@
 - **status:** open
 - **needs:** body
 - **notes:** Emma via pc-manager, 2026-12-20: 'I am planning on doing a massive upload of the items we made. But on January 1, since I am currently signed into the wrong account to do this uploading.'
-- **checked 2027-01-01:** Today's labels give 9,523 files per set. Files not listed in data/output_index*.json are leftovers from older labels (262 hand-drawn, 192 serif, 192 sans): leave them out. 8 names per set contain '#', which Commons titles don't allow; those need renaming first. No name is over Commons' 240-byte limit.
+- **checked 2027-01-01:** Today's labels give 9,523 files per set. Files not listed in data/output_index*.json are leftovers from older labels (262 hand-drawn, 192 serif, 192 sans): leave them out. The 8 names per set that contained '#' (not allowed on Commons) are renamed. No name is over Commons' 240-byte limit.
 
 ## NE-4: Rename the existing Wikidata output files
 - **kind:** decision

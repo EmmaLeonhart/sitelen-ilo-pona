@@ -197,3 +197,8 @@ NE-4 went unanswered, so I took its default: `output/` files are now `sitelen il
 Generator, gallery, QuickStatements and index updated to the new name. QuickStatements was rewritten
 from the workflow's version, not regenerated on Windows, where case-insensitive file checks add 14
 wrong lines. The commit carries [skip ci], so it starts no workflow run.
+
+## 2027-01-01 — No '#' in the SVG names
+
+Commons titles can't contain '#'. The generator and QuickStatements script now drop it, and the
+8 affected SVGs in each set (with sidecars) are renamed, as pure renames with no collisions.

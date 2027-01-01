@@ -374,6 +374,8 @@ def safe_filename(name):
     """Make a Windows-safe filename segment."""
     # Replace invalid characters for Windows filenames.
     name = re.sub(r'[<>:"/\\\\|?*]', '_', name)
+    # Commons titles can't contain '#'.
+    name = name.replace('#', '')
     # Trim trailing dots/spaces which are invalid in Windows.
     name = name.rstrip(' .')
     if not name:

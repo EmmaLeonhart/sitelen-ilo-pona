@@ -24,14 +24,14 @@ COMMONS_BASE = 'https://commons.wikimedia.org/wiki/File:'
 
 def safe_filename(text):
     """Produce a filesystem-safe version of text (mirrors generate_sitelen_kalama_pona.py)."""
-    return re.sub(r'[<>:"/\\|?*]', '_', text)
+    return re.sub(r'[<>:"/\\|?*]', '_', text).replace('#', '')
 
 
 def commons_filename(label):
     """The expected Wikimedia Commons filename for a given label."""
     # SVG files are named 'sitelen ilo pona handwritten - {label}.svg'
     # Commons convention: capitalise first letter, underscores for spaces
-    name = f'Sitelen ilo pona handwritten - {label}.svg'
+    name = f'Sitelen ilo pona handwritten - {label}.svg'.replace('#', '')
     return name.replace(' ', '_')
 
 
