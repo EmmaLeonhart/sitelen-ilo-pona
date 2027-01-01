@@ -1,23 +1,16 @@
-# Handoff (session 9abe5d51, ended 2026-12-20 ~16:50 BCDT, graceful stop at Emma's word)
+# Handoff (session f47e3e22, ended 2027-01-01 ~10:50 BCDT, worker finished: queue empty)
 
 ## What this session did
-- Serif font (Times-like) and 8 extensions in the styles of the Toki Pona fonts on Commons, plus
-  Sitelen Kalama Pona Sans. All in `fonts/`, on the landing page and in the README.
-- Redrew the styled glyphs series by series to follow Emma's originals: p-t-k, j-w, then m/n/l/s
-  checked and fixed. The vowel row was approved by Emma.
-- Wikidata SVGs in three styles: `output/` (hand-drawn), `output_serif/`, `output_sans/`.
-  The generator takes `--style serif|sans`. Our own cartouche, `assets/cartouche.svg`, replaced
-  the template Emma deleted in February. That missing template had made every name label fail.
-- With Emma's yes, the weekly workflow now builds all three sets. First run (50696626972):
-  success, 9,990 of 9,990 in each set.
+- Renamed the hand-drawn set to `sitelen ilo pona handwritten - <label>.svg` and dropped `#` from
+  names in all three sets, ahead of Emma's Commons upload. Generator, gallery, QuickStatements and
+  indexes follow the new names.
+- Updated to cleanvibe 2.0.39. The role question got no answer in an hour, so `.claude/ROLE` is `worker`.
 
 ## Running or half done
 Nothing is running. The queue is empty.
 
 ## Next session first
-Open questions are in `NEEDS-USER.md` (`python .claude/scripts/needs.py ask`):
-- NE-4: how to rename the existing `output/` files.
-- NE-3: Emma's own big upload on January 1 (on hold until then).
+Run `python .claude/scripts/needs.py ask`: what waits on Emma is there, the upload first.
 
 ## Firm things learned
 - Styled glyphs: skeletons in `styles/skeletons.py`, pens in `scripts/skeleton.py`.
@@ -29,3 +22,8 @@ Open questions are in `NEEDS-USER.md` (`python .claude/scripts/needs.py ask`):
 - On Windows, one very long label goes past the path-length limit in the serif and sans sets.
   CI on Linux has no such problem. This clone has `git config core.longpaths true` so it can pull them.
 - `scratch/` and `__pycache__/` are gitignored.
+- The output folders also hold SVGs from older labels. The current files are the ones listed in
+  `data/output_index.json`, `data/output_index_serif.json` and `data/output_index_sans.json`.
+- Don't regenerate `data/quickstatements.txt` on Windows: file checks ignore case there and add 14
+  wrong lines. The workflow (Linux) gets it right.
+- Commits that touch the generator scripts start the SVG workflow unless they carry `[skip ci]`.
